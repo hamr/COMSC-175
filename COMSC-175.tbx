@@ -5310,30 +5310,575 @@ Balance cost of improvement vs benefits to users.</text>
 <attribute name="Ypos" >0</attribute>
 <item ID="1771792841" Creator="Robert Hamrick" proto="Markdown" >
 <attribute name="Created" >2026-02-22T12:40:40-07:00</attribute>
+<attribute name="DominantLanguage" >en</attribute>
 <attribute name="Height" >3</attribute>
-<attribute name="Modified" >2026-02-22T12:40:40-07:00</attribute>
+<attribute name="Modified" >2026-03-14T14:51:59-07:00</attribute>
+<attribute name="NLOrganizations" >API;IP;Lambda;TLS;UDP</attribute>
 <attribute name="Name" >10.1 Elastic Load Balancing</attribute>
+<attribute name="Sentiment" >-0.4578947472</attribute>
+<attribute name="Sentiments" >-0.6;-1;-0.6;-0.6;-0.4;-0.2;-0.8;0.6;-0.6;0.2;-0.6;-0.4;-0.6;-0.8;0.8;-0.4;-0.4;-0.4;-0.8;-0.4;-0.8;-0.8;-0.6;-0.6;0.4;-0.6;-1;-0.8;-0.4;-0.4;-0.8;-0.6;0.2;-0.2;-0.4;-0.6;-0.8;-0.6</attribute>
 <attribute name="Width" >5</attribute>
 <attribute name="Xpos" >75</attribute>
 <attribute name="Ypos" >0</attribute>
+<text >ELB distributes incoming application or network traffic across multiple targets (EC2 instances, containers, IP addresses, Lambda functions) in a single Availability Zone or across multiple Availability Zones.
+
+Scales load balancer a traffic to application changes over time.
+
+Types of load balancers:
+* application load balancer
+    * ideal for HTTP(S) traffic
+    * routes traffic to targets based on content of request
+    * provides advanced request routing targeted at delivery of modern application architectures, including microservices and containers.
+    * OSI layer 7 (application)
+    * security: latest SSL, TLS
+* network load balancer
+    * balances TCP, UDP, and TLS traffic where extreme performance is required
+    * routes traffic to targets based on IP protocol data
+    * can handle millions of requests per second, low latency
+    * optimized to handle sudden and volatile traffic patterns
+    * OSI layer 4 (transport)
+* classic load balancer (previous generation)
+    * balances HTTP, HTTPS, TCP, SSL traffic
+    * load balancing across multiple EC2 instances
+    * OSI layers 7 and 4
+
+A load balancer accepts incoming requests and routes requests to its registered targets in one or more AZs.
+Configure to accept incoming traffic by specifying one or more listeners.
+A listener is a process that checks for connection requests.
+A listener is configured
+* a protocol like HTTP and port number like 80
+* a protocol and port number for connections from the load balancers to the targets
+* health checks used to monitor registered targets so load balancer sends requests to healthy instances
+
+With an application or network load balancer, register targets in target groups and route traffic to target groups.
+With a classic load balancer, you register instances with the load balancer.
+
+Load balancer monitoring.
+* Amazon CloudWatch metrics:  ELB publishes data to CloudWatch for load balancers and targets; and retrieve as time series data
+    * verify that system is performing as expected
+    * create and alarm to initiate an action if a metric goes outside a acceptable range
+* access logs:  information about requests made to load balancer
+    * analyze traffic patterns
+    * troubleshoot problems between load balancer and backend applications
+* AWS CloudTrail logs:  information about calls made to load balancer API and store as log files in S3
+    * capture who, what, when, and where of API interactions with AWS services
+	</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC4tCwAAKwAAAAEAAAAlCwAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHg1NDBcdHgxMDgwXHR4MTYyMFx0eDIxNjBcdHgyNzAwXHR4MzI0MFx0eDM3ODBcdHg0MzIwXHNsMjg4XHNsbXVsdDFcc2I0MFxzYTQwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczMyIFxjZjIgRUxCIGRpc3RyaWJ1dGVzIGluY29taW5nIGFwcGxpY2F0aW9uIG9yIG5ldHdvcmsgdHJhZmZpYyBhY3Jvc3MgbXVsdGlwbGUgdGFyZ2V0cyAoRUMyIGluc3RhbmNlcywgY29udGFpbmVycywgSVAgYWRkcmVzc2VzLCBMYW1iZGEgZnVuY3Rpb25zKSBpbiBhIHNpbmdsZSBBdmFpbGFiaWxpdHkgWm9uZSBvciBhY3Jvc3MgbXVsdGlwbGUgQXZhaWxhYmlsaXR5IFpvbmVzLlwKXApTY2FsZXMgbG9hZCBiYWxhbmNlciBhIHRyYWZmaWMgdG8gYXBwbGljYXRpb24gY2hhbmdlcyBvdmVyIHRpbWUuXApcClR5cGVzIG9mIGxvYWQgYmFsYW5jZXJzOlwKKiBhcHBsaWNhdGlvbiBsb2FkIGJhbGFuY2VyXAogICAgKiBpZGVhbCBmb3IgSFRUUChTKSB0cmFmZmljXAogICAgKiByb3V0ZXMgdHJhZmZpYyB0byB0YXJnZXRzIGJhc2VkIG9uIGNvbnRlbnQgb2YgcmVxdWVzdFwKICAgICogcHJvdmlkZXMgYWR2YW5jZWQgcmVxdWVzdCByb3V0aW5nIHRhcmdldGVkIGF0IGRlbGl2ZXJ5IG9mIG1vZGVybiBhcHBsaWNhdGlvbiBhcmNoaXRlY3R1cmVzLCBpbmNsdWRpbmcgbWljcm9zZXJ2aWNlcyBhbmQgY29udGFpbmVycy5cCiAgICAqIE9TSSBsYXllciA3IChhcHBsaWNhdGlvbilcCiAgICAqIHNlY3VyaXR5OiBsYXRlc3QgU1NMLCBUTFNcCiogbmV0d29yayBsb2FkIGJhbGFuY2VyXAogICAgKiBiYWxhbmNlcyBUQ1AsIFVEUCwgYW5kIFRMUyB0cmFmZmljIHdoZXJlIGV4dHJlbWUgcGVyZm9ybWFuY2UgaXMgcmVxdWlyZWRcCiAgICAqIHJvdXRlcyB0cmFmZmljIHRvIHRhcmdldHMgYmFzZWQgb24gSVAgcHJvdG9jb2wgZGF0YVwKICAgICogY2FuIGhhbmRsZSBtaWxsaW9ucyBvZiByZXF1ZXN0cyBwZXIgc2Vjb25kLCBsb3cgbGF0ZW5jeVwKICAgICogb3B0aW1pemVkIHRvIGhhbmRsZSBzdWRkZW4gYW5kIHZvbGF0aWxlIHRyYWZmaWMgcGF0dGVybnNcCiAgICAqIE9TSSBsYXllciA0ICh0cmFuc3BvcnQpXAoqIGNsYXNzaWMgbG9hZCBiYWxhbmNlciAocHJldmlvdXMgZ2VuZXJhdGlvbilcCiAgICAqIGJhbGFuY2VzIEhUVFAsIEhUVFBTLCBUQ1AsIFNTTCB0cmFmZmljXAogICAgKiBsb2FkIGJhbGFuY2luZyBhY3Jvc3MgbXVsdGlwbGUgRUMyIGluc3RhbmNlc1wKICAgICogT1NJIGxheWVycyA3IGFuZCA0XApcCkEgbG9hZCBiYWxhbmNlciBhY2NlcHRzIGluY29taW5nIHJlcXVlc3RzIGFuZCByb3V0ZXMgcmVxdWVzdHMgdG8gaXRzIHJlZ2lzdGVyZWQgdGFyZ2V0cyBpbiBvbmUgb3IgbW9yZSBBWnMuXApDb25maWd1cmUgdG8gYWNjZXB0IGluY29taW5nIHRyYWZmaWMgYnkgc3BlY2lmeWluZyBvbmUgb3IgbW9yZSBsaXN0ZW5lcnMuXApBIGxpc3RlbmVyIGlzIGEgcHJvY2VzcyB0aGF0IGNoZWNrcyBmb3IgY29ubmVjdGlvbiByZXF1ZXN0cy5cCkEgbGlzdGVuZXIgaXMgY29uZmlndXJlZFwKKiBhIHByb3RvY29sIGxpa2UgSFRUUCBhbmQgcG9ydCBudW1iZXIgbGlrZSA4MFwKKiBhIHByb3RvY29sIGFuZCBwb3J0IG51bWJlciBmb3IgY29ubmVjdGlvbnMgZnJvbSB0aGUgbG9hZCBiYWxhbmNlcnMgdG8gdGhlIHRhcmdldHNcCiogaGVhbHRoIGNoZWNrcyB1c2VkIHRvIG1vbml0b3IgcmVnaXN0ZXJlZCB0YXJnZXRzIHNvIGxvYWQgYmFsYW5jZXIgc2VuZHMgcmVxdWVzdHMgdG8gaGVhbHRoeSBpbnN0YW5jZXNcClwKV2l0aCBhbiBhcHBsaWNhdGlvbiBvciBuZXR3b3JrIGxvYWQgYmFsYW5jZXIsIHJlZ2lzdGVyIHRhcmdldHMgaW4gdGFyZ2V0IGdyb3VwcyBhbmQgcm91dGUgdHJhZmZpYyB0byB0YXJnZXQgZ3JvdXBzLlwKV2l0aCBhIGNsYXNzaWMgbG9hZCBiYWxhbmNlciwgeW91IHJlZ2lzdGVyIGluc3RhbmNlcyB3aXRoIHRoZSBsb2FkIGJhbGFuY2VyLlwKXApMb2FkIGJhbGFuY2VyIG1vbml0b3JpbmcuXAoqIEFtYXpvbiBDbG91ZFdhdGNoIG1ldHJpY3M6ICBFTEIgcHVibGlzaGVzIGRhdGEgdG8gQ2xvdWRXYXRjaCBmb3IgbG9hZCBiYWxhbmNlcnMgYW5kIHRhcmdldHM7IGFuZCByZXRyaWV2ZSBhcyB0aW1lIHNlcmllcyBkYXRhXAogICAgKiB2ZXJpZnkgdGhhdCBzeXN0ZW0gaXMgcGVyZm9ybWluZyBhcyBleHBlY3RlZFwKICAgICogY3JlYXRlIGFuZCBhbGFybSB0byBpbml0aWF0ZSBhbiBhY3Rpb24gaWYgYSBtZXRyaWMgZ29lcyBvdXRzaWRlIGEgYWNjZXB0YWJsZSByYW5nZVwKKiBhY2Nlc3MgbG9nczogIGluZm9ybWF0aW9uIGFib3V0IHJlcXVlc3RzIG1hZGUgdG8gbG9hZCBiYWxhbmNlclwKICAgICogYW5hbHl6ZSB0cmFmZmljIHBhdHRlcm5zXAogICAgKiB0cm91Ymxlc2hvb3QgcHJvYmxlbXMgYmV0d2VlbiBsb2FkIGJhbGFuY2VyIGFuZCBiYWNrZW5kIGFwcGxpY2F0aW9uc1wKKiBBV1MgQ2xvdWRUcmFpbCBsb2dzOiAgaW5mb3JtYXRpb24gYWJvdXQgY2FsbHMgbWFkZSB0byBsb2FkIGJhbGFuY2VyIEFQSSBhbmQgc3RvcmUgYXMgbG9nIGZpbGVzIGluIFMzXAogICAgKiBjYXB0dXJlIHdobywgd2hhdCwgd2hlbiwgYW5kIHdoZXJlIG9mIEFQSSBpbnRlcmFjdGlvbnMgd2l0aCBBV1Mgc2VydmljZXNcCgl9AQAAACMAAAABAAAABwAAAFRYVC5ydGYQAAAAf9i1abYBAAAAAAAAAAAAAA==</rtfd>
 </item>
 <item ID="1771792848" Creator="Robert Hamrick" proto="Markdown" >
 <attribute name="Created" >2026-02-22T12:40:47-07:00</attribute>
+<attribute name="DominantLanguage" >en</attribute>
 <attribute name="Height" >3</attribute>
-<attribute name="Modified" >2026-02-22T12:40:47-07:00</attribute>
+<attribute name="Modified" >2026-03-14T15:13:06-07:00</attribute>
+<attribute name="NLOrganizations" >Amazon;ECS;Lambda;SNS;SQS</attribute>
+<attribute name="NLPlaces" >Kinesis</attribute>
 <attribute name="Name" >10.2 Amazon CloudWatch</attribute>
+<attribute name="Sentiment" >-0.4206896625</attribute>
+<attribute name="Sentiments" >0;-0.4;-0.8;-1;-0.8;-1;-0.6;-0.4;-0.8;-0.6;-0.8;0;0.2;-0.8;-0.4;-0.6;-0.6;-0.8;-0.8;0.4;-0.6;-0.2;-0.2;-0.2;-0.6;-0.8;0.6;0.6;-0.2</attribute>
 <attribute name="Width" >5</attribute>
 <attribute name="Xpos" >80.5</attribute>
 <attribute name="Ypos" >0</attribute>
+<text >insight into AWS resources
+* when to launch more EC2 instances?
+* performance or availability affected by lack of sufficient capacity?
+* how much of infrastructure is being used?
+
+CloudWatch:  monitoring and observability service
+* monitors AWS resources, applications
+* collects metrics: standard, custom
+* alarms:  send to SNS, perform autoscaling or other EC2 action
+    * EC2 instance CPU utilization
+    * ELB request latency
+    * DynamoDB table throughput
+    * Simple Queue Service queue length
+    * charges on AWS bill
+    * custom
+* rules:  match incoming events or changes in AWS environment and route them to targets for processing, like EC2 instances, Lambda functions, Kinesis streams, ECS tasks, Step Functions state machines, SNS topics, SQS queues, built-in targets in CloudWatch events
+
+Pay for what you use.
+
+Create a CloudWatch alarm based on
+* static threshold:  chose a metric and threshold, alarm state triggers when metric reaches threshold for specified number of evaluation periods
+* anomaly detection
+* metric math expression
+
+alarms have
+* namespace:  e.g. EC2
+* metric:  e.g. cpu utilization
+* statistic:  e.g. average, minimum, maximum
+* period:  period aggregated into one data point
+* conditions:  e.g. greater, greater or equal, lower or equal, lower
+* additional configuration:  e.g. number of datapoints in period to trigger alarm, how to treat missing data
+* action:  e.g. send notification to SNS topics, autoscale, or EC2 action
+</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC5KBwAAKwAAAAEAAABCBwAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHg1NDBcdHgxMDgwXHR4MTYyMFx0eDIxNjBcdHgyNzAwXHR4MzI0MFx0eDM3ODBcdHg0MzIwXHNsMjg4XHNsbXVsdDFcc2I0MFxzYTQwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczMyIFxjZjIgaW5zaWdodCBpbnRvIEFXUyByZXNvdXJjZXNcCiogd2hlbiB0byBsYXVuY2ggbW9yZSBFQzIgaW5zdGFuY2VzP1wKKiBwZXJmb3JtYW5jZSBvciBhdmFpbGFiaWxpdHkgYWZmZWN0ZWQgYnkgbGFjayBvZiBzdWZmaWNpZW50IGNhcGFjaXR5P1wKKiBob3cgbXVjaCBvZiBpbmZyYXN0cnVjdHVyZSBpcyBiZWluZyB1c2VkP1wKXApDbG91ZFdhdGNoOiAgbW9uaXRvcmluZyBhbmQgb2JzZXJ2YWJpbGl0eSBzZXJ2aWNlXAoqIG1vbml0b3JzIEFXUyByZXNvdXJjZXMsIGFwcGxpY2F0aW9uc1wKKiBjb2xsZWN0cyBtZXRyaWNzOiBzdGFuZGFyZCwgY3VzdG9tXAoqIGFsYXJtczogIHNlbmQgdG8gU05TLCBwZXJmb3JtIGF1dG9zY2FsaW5nIG9yIG90aGVyIEVDMiBhY3Rpb25cCiAgICAqIEVDMiBpbnN0YW5jZSBDUFUgdXRpbGl6YXRpb25cCiAgICAqIEVMQiByZXF1ZXN0IGxhdGVuY3lcCiAgICAqIER5bmFtb0RCIHRhYmxlIHRocm91Z2hwdXRcCiAgICAqIFNpbXBsZSBRdWV1ZSBTZXJ2aWNlIHF1ZXVlIGxlbmd0aFwKICAgICogY2hhcmdlcyBvbiBBV1MgYmlsbFwKICAgICogY3VzdG9tXAoqIHJ1bGVzOiAgbWF0Y2ggaW5jb21pbmcgZXZlbnRzIG9yIGNoYW5nZXMgaW4gQVdTIGVudmlyb25tZW50IGFuZCByb3V0ZSB0aGVtIHRvIHRhcmdldHMgZm9yIHByb2Nlc3NpbmcsIGxpa2UgRUMyIGluc3RhbmNlcywgTGFtYmRhIGZ1bmN0aW9ucywgS2luZXNpcyBzdHJlYW1zLCBFQ1MgdGFza3MsIFN0ZXAgRnVuY3Rpb25zIHN0YXRlIG1hY2hpbmVzLCBTTlMgdG9waWNzLCBTUVMgcXVldWVzLCBidWlsdC1pbiB0YXJnZXRzIGluIENsb3VkV2F0Y2ggZXZlbnRzXApcClBheSBmb3Igd2hhdCB5b3UgdXNlLlwKXApDcmVhdGUgYSBDbG91ZFdhdGNoIGFsYXJtIGJhc2VkIG9uXAoqIHN0YXRpYyB0aHJlc2hvbGQ6ICBjaG9zZSBhIG1ldHJpYyBhbmQgdGhyZXNob2xkLCBhbGFybSBzdGF0ZSB0cmlnZ2VycyB3aGVuIG1ldHJpYyByZWFjaGVzIHRocmVzaG9sZCBmb3Igc3BlY2lmaWVkIG51bWJlciBvZiBldmFsdWF0aW9uIHBlcmlvZHNcCiogYW5vbWFseSBkZXRlY3Rpb25cCiogbWV0cmljIG1hdGggZXhwcmVzc2lvblwKXAphbGFybXMgaGF2ZVwKKiBuYW1lc3BhY2U6ICBlLmcuIEVDMlwKKiBtZXRyaWM6ICBlLmcuIGNwdSB1dGlsaXphdGlvblwKKiBzdGF0aXN0aWM6ICBlLmcuIGF2ZXJhZ2UsIG1pbmltdW0sIG1heGltdW1cCiogcGVyaW9kOiAgcGVyaW9kIGFnZ3JlZ2F0ZWQgaW50byBvbmUgZGF0YSBwb2ludFwKKiBjb25kaXRpb25zOiAgZS5nLiBncmVhdGVyLCBncmVhdGVyIG9yIGVxdWFsLCBsb3dlciBvciBlcXVhbCwgbG93ZXJcCiogYWRkaXRpb25hbCBjb25maWd1cmF0aW9uOiAgZS5nLiBudW1iZXIgb2YgZGF0YXBvaW50cyBpbiBwZXJpb2QgdG8gdHJpZ2dlciBhbGFybSwgaG93IHRvIHRyZWF0IG1pc3NpbmcgZGF0YVwKKiBhY3Rpb246ICBlLmcuIHNlbmQgbm90aWZpY2F0aW9uIHRvIFNOUyB0b3BpY3MsIGF1dG9zY2FsZSwgb3IgRUMyIGFjdGlvblwKfQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAAHLdtWm2AQAAAAAAAAAAAAA=</rtfd>
 </item>
 <item ID="1771792858" Creator="Robert Hamrick" proto="Markdown" >
 <attribute name="Created" >2026-02-22T12:40:57-07:00</attribute>
+<attribute name="DominantLanguage" >en</attribute>
 <attribute name="Height" >3</attribute>
-<attribute name="Modified" >2026-02-22T12:40:57-07:00</attribute>
+<attribute name="Modified" >2026-03-14T16:06:57-07:00</attribute>
+<attribute name="NLOrganizations" >Amazon;ELB</attribute>
 <attribute name="Name" >10.3 Amazon EC2 Auto Scaling</attribute>
+<attribute name="Sentiment" >-0.505000012</attribute>
+<attribute name="Sentiments" >-0.8;-0.8;-0.6;-0.8;-0.6;0;-0.8;-0.6;-0.4;-0.6;-0.4;-0.8;-0.6;-0.6;0;-0.6;-0.8;-0.2;-0.8;-0.8;-0.4;-0.6;-0.6;-0.4;0.8;-0.6;0.2;-0.6;-0.8;-0.6;-0.4;-0.2;0.8;-1;-0.8;-0.6;-0.8;-0.4;-0.8;-0.8</attribute>
 <attribute name="Width" >5</attribute>
 <attribute name="Xpos" >86</attribute>
 <attribute name="Ypos" >0</attribute>
+<text >reduce or increase the compute capacity of your application
+
+automatically add or remove EC2 instances according to conditions that you define
+
+fleet management features
+
+add or remove instances manually, on a schedule, dynamically in response to changing demand, predictive with Auto Scaling
+
+An autoscaling group is a collection of EC2 instances that are treated as a logical grouping.
+Configure number of instances is desired capacity.
+Adjust number manually or with automatic scaling.
+
+* Specify the minimum number of instances.
+* Specify the maximum number of instances.
+* If specify desired capacity, autoscaling with adjust size of group so it has specified number.
+* If specify autoscaling policies, EC2 autoscaling can launch or terminate.
+
+For example, configure autoscaling group:
+* minimum size: 1
+* maximum size: 4
+* desired capacity: 2
+Policies adjust number of instances.
+
+* scaling out:  launch instances
+* scaling in:  terminate instances
+
+To launch instances, auto scaling group uses a launch configuration (a template).
+* AMI id
+* instance type
+* IAM role
+* security groups
+* EBS volumes
+
+Specify where to scale:
+* define minimum, maximum, desired capacity
+* launch auto scaling group in subnet within VPC
+* integrate with load balancing:  attach load balancer to auto scaling group; load balancer automatically registers instances in group
+
+Specify when to scale:
+* health check:  terminate instance and replace
+* manual, scheduled
+* dynamic:  define parameters.
+    * use CloudWatch to check for CPU utilization
+* predictive:  use Auto Scaling with AWS Scaling.  capacity scales with predictive demand.  uses ML learning models.
+
+One common scenario for dynamic scaling:
+* create a CloudWatch alarm based on performance data from instances or load balancers, e.g. 60% cpu utilization for 5 minutes
+* trigger an automatic scaling event to scale instances out or in
+* Auto Scaling makes a call to ELB to register instances
+* load balancer  health checks, distributes traffic
+
+</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC5sCQAAKwAAAAEAAABkCQAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHg1NDBcdHgxMDgwXHR4MTYyMFx0eDIxNjBcdHgyNzAwXHR4MzI0MFx0eDM3ODBcdHg0MzIwXHNsMjg4XHNsbXVsdDFcc2I0MFxzYTQwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczMyIFxjZjIgcmVkdWNlIG9yIGluY3JlYXNlIHRoZSBjb21wdXRlIGNhcGFjaXR5IG9mIHlvdXIgYXBwbGljYXRpb25cClwKYXV0b21hdGljYWxseSBhZGQgb3IgcmVtb3ZlIEVDMiBpbnN0YW5jZXMgYWNjb3JkaW5nIHRvIGNvbmRpdGlvbnMgdGhhdCB5b3UgZGVmaW5lXApcCmZsZWV0IG1hbmFnZW1lbnQgZmVhdHVyZXNcClwKYWRkIG9yIHJlbW92ZSBpbnN0YW5jZXMgbWFudWFsbHksIG9uIGEgc2NoZWR1bGUsIGR5bmFtaWNhbGx5IGluIHJlc3BvbnNlIHRvIGNoYW5naW5nIGRlbWFuZCwgcHJlZGljdGl2ZSB3aXRoIEF1dG8gU2NhbGluZ1wKXApBbiBhdXRvc2NhbGluZyBncm91cCBpcyBhIGNvbGxlY3Rpb24gb2YgRUMyIGluc3RhbmNlcyB0aGF0IGFyZSB0cmVhdGVkIGFzIGEgbG9naWNhbCBncm91cGluZy5cCkNvbmZpZ3VyZSBudW1iZXIgb2YgaW5zdGFuY2VzIGlzIGRlc2lyZWQgY2FwYWNpdHkuXApBZGp1c3QgbnVtYmVyIG1hbnVhbGx5IG9yIHdpdGggYXV0b21hdGljIHNjYWxpbmcuXApcCiogU3BlY2lmeSB0aGUgbWluaW11bSBudW1iZXIgb2YgaW5zdGFuY2VzLlwKKiBTcGVjaWZ5IHRoZSBtYXhpbXVtIG51bWJlciBvZiBpbnN0YW5jZXMuXAoqIElmIHNwZWNpZnkgZGVzaXJlZCBjYXBhY2l0eSwgYXV0b3NjYWxpbmcgd2l0aCBhZGp1c3Qgc2l6ZSBvZiBncm91cCBzbyBpdCBoYXMgc3BlY2lmaWVkIG51bWJlci5cCiogSWYgc3BlY2lmeSBhdXRvc2NhbGluZyBwb2xpY2llcywgRUMyIGF1dG9zY2FsaW5nIGNhbiBsYXVuY2ggb3IgdGVybWluYXRlLlwKXApGb3IgZXhhbXBsZSwgY29uZmlndXJlIGF1dG9zY2FsaW5nIGdyb3VwOlwKKiBtaW5pbXVtIHNpemU6IDFcCiogbWF4aW11bSBzaXplOiA0XAoqIGRlc2lyZWQgY2FwYWNpdHk6IDJcClBvbGljaWVzIGFkanVzdCBudW1iZXIgb2YgaW5zdGFuY2VzLlwKXAoqIHNjYWxpbmcgb3V0OiAgbGF1bmNoIGluc3RhbmNlc1wKKiBzY2FsaW5nIGluOiAgdGVybWluYXRlIGluc3RhbmNlc1wKXApUbyBsYXVuY2ggaW5zdGFuY2VzLCBhdXRvIHNjYWxpbmcgZ3JvdXAgdXNlcyBhIGxhdW5jaCBjb25maWd1cmF0aW9uIChhIHRlbXBsYXRlKS5cCiogQU1JIGlkXAoqIGluc3RhbmNlIHR5cGVcCiogSUFNIHJvbGVcCiogc2VjdXJpdHkgZ3JvdXBzXAoqIEVCUyB2b2x1bWVzXApcClNwZWNpZnkgd2hlcmUgdG8gc2NhbGU6XAoqIGRlZmluZSBtaW5pbXVtLCBtYXhpbXVtLCBkZXNpcmVkIGNhcGFjaXR5XAoqIGxhdW5jaCBhdXRvIHNjYWxpbmcgZ3JvdXAgaW4gc3VibmV0IHdpdGhpbiBWUENcCiogaW50ZWdyYXRlIHdpdGggbG9hZCBiYWxhbmNpbmc6ICBhdHRhY2ggbG9hZCBiYWxhbmNlciB0byBhdXRvIHNjYWxpbmcgZ3JvdXA7IGxvYWQgYmFsYW5jZXIgYXV0b21hdGljYWxseSByZWdpc3RlcnMgaW5zdGFuY2VzIGluIGdyb3VwXApcClNwZWNpZnkgd2hlbiB0byBzY2FsZTpcCiogaGVhbHRoIGNoZWNrOiAgdGVybWluYXRlIGluc3RhbmNlIGFuZCByZXBsYWNlXAoqIG1hbnVhbCwgc2NoZWR1bGVkXAoqIGR5bmFtaWM6ICBkZWZpbmUgcGFyYW1ldGVycy5cCiAgICAqIHVzZSBDbG91ZFdhdGNoIHRvIGNoZWNrIGZvciBDUFUgdXRpbGl6YXRpb25cCiogcHJlZGljdGl2ZTogIHVzZSBBdXRvIFNjYWxpbmcgd2l0aCBBV1MgU2NhbGluZy4gIGNhcGFjaXR5IHNjYWxlcyB3aXRoIHByZWRpY3RpdmUgZGVtYW5kLiAgdXNlcyBNTCBsZWFybmluZyBtb2RlbHMuXApcCk9uZSBjb21tb24gc2NlbmFyaW8gZm9yIGR5bmFtaWMgc2NhbGluZzpcCiogY3JlYXRlIGEgQ2xvdWRXYXRjaCBhbGFybSBiYXNlZCBvbiBwZXJmb3JtYW5jZSBkYXRhIGZyb20gaW5zdGFuY2VzIG9yIGxvYWQgYmFsYW5jZXJzLCBlLmcuIDYwJSBjcHUgdXRpbGl6YXRpb24gZm9yIDUgbWludXRlc1wKKiB0cmlnZ2VyIGFuIGF1dG9tYXRpYyBzY2FsaW5nIGV2ZW50IHRvIHNjYWxlIGluc3RhbmNlcyBvdXQgb3IgaW5cCiogQXV0byBTY2FsaW5nIG1ha2VzIGEgY2FsbCB0byBFTEIgdG8gcmVnaXN0ZXIgaW5zdGFuY2VzXAoqIGxvYWQgYmFsYW5jZXIgIGhlYWx0aCBjaGVja3MsIGRpc3RyaWJ1dGVzIHRyYWZmaWNcClwKfQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAABHqtWm2AQAAAAAAAAAAAAA=</rtfd>
+</item>
+<item ID="1773529625" Creator="Robert Hamrick" proto="Markdown" >
+<attribute name="Created" >2026-03-14T16:07:04-07:00</attribute>
+<attribute name="Height" >3</attribute>
+<attribute name="Modified" >2026-03-14T16:07:04-07:00</attribute>
+<attribute name="Name" >Lab 6.  Scale and Load Balance Your Architecture</attribute>
+<attribute name="Width" >5</attribute>
+<attribute name="Xpos" >91.5</attribute>
+<attribute name="Ypos" >0</attribute>
+<item ID="1773529653" Creator="Robert Hamrick" proto="Markdown" >
+<attribute name="Created" >2026-03-14T16:07:32-07:00</attribute>
+<attribute name="DominantLanguage" >en</attribute>
+<attribute name="Height" >3</attribute>
+<attribute name="Modified" >2026-03-14T16:22:09-07:00</attribute>
+<attribute name="NLOrganizations" >AWS Management Console;Status Checks for Web Server</attribute>
+<attribute name="NLPlaces" >AMI</attribute>
+<attribute name="Name" >Lab 6 Task 1: Create an AMI for Auto Scaling</attribute>
+<attribute name="Sentiment" >-0.3142857222</attribute>
+<attribute name="Sentiments" >-0.4;-0.6;-0.8;-0.6;-0.4;-0.8;-0.8;-0.6;0.8;0.6;-0.6;0.6;-0.2;-0.6</attribute>
+<attribute name="Width" >5</attribute>
+<attribute name="Xpos" >97</attribute>
+<attribute name="Ypos" >0</attribute>
+<text >In this task, you will create an AMI from the existing Web Server 1. This will save the contents of the boot disk so that new instances can be launched with identical content.
+
+1. In the AWS Management Console, in the search box next to  Services , search for and select EC2.
+
+2. In the left navigation pane, choose Instances.
+
+    First, you will confirm that the instance is running.
+
+3. Wait until the Status Checks for Web Server 1 displays 2/2 checks passed. If necessary, choose refresh  to update the status.
+
+    You will now create an AMI based upon this instance.
+
+4. Select  Web Server 1.
+
+5. In the Actions  menu, choose Image and templates &gt; Create image, then configure:
+
+    * Image name: WebServerAMI
+
+    * Image description: Lab AMI for Web Server
+
+6. Choose Create image
+
+    A confirmation banner displays the AMI ID for your new AMI.
+
+    You will use this AMI when launching the Auto Scaling group later in the lab.
+</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC4xBQAAKwAAAAEAAAApBQAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHg1NDBcdHgxMDgwXHR4MTYyMFx0eDIxNjBcdHgyNzAwXHR4MzI0MFx0eDM3ODBcdHg0MzIwXHNsMjg4XHNsbXVsdDFcc2I0MFxzYTQwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczMyIFxjZjIgSW4gdGhpcyB0YXNrLCB5b3Ugd2lsbCBjcmVhdGUgYW4gQU1JIGZyb20gdGhlIGV4aXN0aW5nIFdlYiBTZXJ2ZXIgMS4gVGhpcyB3aWxsIHNhdmUgdGhlIGNvbnRlbnRzIG9mIHRoZSBib290IGRpc2sgc28gdGhhdCBuZXcgaW5zdGFuY2VzIGNhbiBiZSBsYXVuY2hlZCB3aXRoIGlkZW50aWNhbCBjb250ZW50LlwKXAoxLiBJbiB0aGUgQVdTIE1hbmFnZW1lbnQgQ29uc29sZSwgaW4gdGhlIHNlYXJjaCBib3ggbmV4dCB0byAgU2VydmljZXMgLCBzZWFyY2ggZm9yIGFuZCBzZWxlY3QgRUMyLlwKXAoyLiBJbiB0aGUgbGVmdCBuYXZpZ2F0aW9uIHBhbmUsIGNob29zZSBJbnN0YW5jZXMuXApcCiAgICBGaXJzdCwgeW91IHdpbGwgY29uZmlybSB0aGF0IHRoZSBpbnN0YW5jZSBpcyBydW5uaW5nLlwKXAozLiBXYWl0IHVudGlsIHRoZSBTdGF0dXMgQ2hlY2tzIGZvciBXZWIgU2VydmVyIDEgZGlzcGxheXMgMi8yIGNoZWNrcyBwYXNzZWQuIElmIG5lY2Vzc2FyeSwgY2hvb3NlIHJlZnJlc2ggIHRvIHVwZGF0ZSB0aGUgc3RhdHVzLlwKXAogICAgWW91IHdpbGwgbm93IGNyZWF0ZSBhbiBBTUkgYmFzZWQgdXBvbiB0aGlzIGluc3RhbmNlLlwKXAo0LiBTZWxlY3QgIFdlYiBTZXJ2ZXIgMS5cClwKNS4gSW4gdGhlIEFjdGlvbnMgIG1lbnUsIGNob29zZSBJbWFnZSBhbmQgdGVtcGxhdGVzID4gQ3JlYXRlIGltYWdlLCB0aGVuIGNvbmZpZ3VyZTpcClwKICAgICogSW1hZ2UgbmFtZTogV2ViU2VydmVyQU1JXApcCiAgICAqIEltYWdlIGRlc2NyaXB0aW9uOiBMYWIgQU1JIGZvciBXZWIgU2VydmVyXApcCjYuIENob29zZSBDcmVhdGUgaW1hZ2VcClwKICAgIEEgY29uZmlybWF0aW9uIGJhbm5lciBkaXNwbGF5cyB0aGUgQU1JIElEIGZvciB5b3VyIG5ldyBBTUkuXApcCiAgICBZb3Ugd2lsbCB1c2UgdGhpcyBBTUkgd2hlbiBsYXVuY2hpbmcgdGhlIEF1dG8gU2NhbGluZyBncm91cCBsYXRlciBpbiB0aGUgbGFiLlwKfQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAAKHttWm2AQAAAAAAAAAAAAA=</rtfd>
+</item>
+<item ID="1773529661" Creator="Robert Hamrick" proto="Markdown" >
+<attribute name="Created" >2026-03-14T16:07:40-07:00</attribute>
+<attribute name="DominantLanguage" >en</attribute>
+<attribute name="Height" >3</attribute>
+<attribute name="Modified" >2026-03-14T16:25:54-07:00</attribute>
+<attribute name="NLOrganizations" >IP;Public Subnet;Public Subnets</attribute>
+<attribute name="Name" >Lab 6 Task 2: Create a Load Balancer</attribute>
+<attribute name="Sentiment" >-0.4000000088</attribute>
+<attribute name="Sentiments" >-0.6;-0.6;0;-0.6;0;-0.4;-0.2;-0.2;-0.4;0.4;-1;0;-0.2;0.4;-1;-0.8;-0.8;-0.6;0;-0.8;-0.6;-0.6;-0.8;-0.4;-0.4;-0.6;-0.8;0.2;-0.6;0;-0.8;0</attribute>
+<attribute name="Width" >5</attribute>
+<attribute name="Xpos" >102.5</attribute>
+<attribute name="Ypos" >0</attribute>
+<text >In this task, you will first create a target group and then you will create a load balancer that can balance traffic across multiple EC2 instances and Availability Zones.
+
+1. In the left navigation pane, choose Target Groups.
+
+    Analysis: Target Groups define where to send traffic that comes into the Load Balancer. The Application Load Balancer can send traffic to multiple Target Groups based upon the URL of the incoming request, such as having requests from mobile apps going to a different set of servers. Your web application will use only one Target Group.
+
+    * Choose Create target group
+    * Choose a target type: Instances
+    * Target group name, enter: LabGroup
+    * Select Lab VPC from the VPC drop-down menu.
+
+2. Choose Next. The Register targets screen appears.
+
+    Note: Targets are the individual instances that will respond to requests from the Load Balancer.
+
+    You do not have any web application instances yet, so you can skip this step.
+
+3. Review the settings and choose Create target group
+
+4. In the left navigation pane, choose Load Balancers.
+
+5. At the top of the screen, choose Create load balancer.
+
+    Several different types of load balancer are displayed. You will be using an Application Load Balancer that operates at the request level (layer 7), routing traffic to targets — EC2 instances, containers, IP addresses and Lambda functions — based on the content of the request. For more information, see: Comparison of Load Balancers
+
+6. Under Application Load Balancer, choose Create
+
+7. Under Load balancer name, enter: LabELB
+
+8. Scroll down to the Network mapping section, then:
+
+    * For VPC, choose Lab VPC
+
+    You will now specify which subnets the Load Balancer should use. The load balancer will be internet facing, so you will select both Public Subnets.
+
+    * Choose the first displayed Availability Zone, then select Public Subnet 1 from the Subnet drop down menu that displays beneath it.
+
+    * Choose the second displayed Availability Zone, then select Public Subnet 2 from the Subnet drop down menu that displays beneath it.
+
+    You should now have two subnets selected: Public Subnet 1 and Public Subnet 2. 
+
+ 9. In the Security groups section:
+
+    * Choose the Security groups drop down menu and select  Web Security Group
+    * Below the drop down menu, choose the X next to the default security group to remove it.
+
+    The Web Security Group security group should now be the only one that appears.
+
+10. For the Listener HTTP:80 row, set the Default action to forward to LabGroup.
+
+11. Scroll to the bottom and choose Create load balancer
+
+    The load balancer is successfully created.
+
+    * Choose View load balancer
+
+        The load balancer will show a state of provisioning. There is no need to wait until it is ready. Please continue with the next task.</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC66DAAAKwAAAAEAAACyDAAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHg1NDBcdHgxMDgwXHR4MTYyMFx0eDIxNjBcdHgyNzAwXHR4MzI0MFx0eDM3ODBcdHg0MzIwXHNsMjg4XHNsbXVsdDFcc2I0MFxzYTQwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczMyIFxjZjIgSW4gdGhpcyB0YXNrLCB5b3Ugd2lsbCBmaXJzdCBjcmVhdGUgYSB0YXJnZXQgZ3JvdXAgYW5kIHRoZW4geW91IHdpbGwgY3JlYXRlIGEgbG9hZCBiYWxhbmNlciB0aGF0IGNhbiBiYWxhbmNlIHRyYWZmaWMgYWNyb3NzIG11bHRpcGxlIEVDMiBpbnN0YW5jZXMgYW5kIEF2YWlsYWJpbGl0eSBab25lcy5cClwKMS4gSW4gdGhlIGxlZnQgbmF2aWdhdGlvbiBwYW5lLCBjaG9vc2UgVGFyZ2V0IEdyb3Vwcy5cClwKICAgIEFuYWx5c2lzOiBUYXJnZXQgR3JvdXBzIGRlZmluZSB3aGVyZSB0byBzZW5kIHRyYWZmaWMgdGhhdCBjb21lcyBpbnRvIHRoZSBMb2FkIEJhbGFuY2VyLiBUaGUgQXBwbGljYXRpb24gTG9hZCBCYWxhbmNlciBjYW4gc2VuZCB0cmFmZmljIHRvIG11bHRpcGxlIFRhcmdldCBHcm91cHMgYmFzZWQgdXBvbiB0aGUgVVJMIG9mIHRoZSBpbmNvbWluZyByZXF1ZXN0LCBzdWNoIGFzIGhhdmluZyByZXF1ZXN0cyBmcm9tIG1vYmlsZSBhcHBzIGdvaW5nIHRvIGEgZGlmZmVyZW50IHNldCBvZiBzZXJ2ZXJzLiBZb3VyIHdlYiBhcHBsaWNhdGlvbiB3aWxsIHVzZSBvbmx5IG9uZSBUYXJnZXQgR3JvdXAuXApcCiAgICAqIENob29zZSBDcmVhdGUgdGFyZ2V0IGdyb3VwXAogICAgKiBDaG9vc2UgYSB0YXJnZXQgdHlwZTogSW5zdGFuY2VzXAogICAgKiBUYXJnZXQgZ3JvdXAgbmFtZSwgZW50ZXI6IExhYkdyb3VwXAogICAgKiBTZWxlY3QgTGFiIFZQQyBmcm9tIHRoZSBWUEMgZHJvcC1kb3duIG1lbnUuXApcCjIuIENob29zZSBOZXh0LiBUaGUgUmVnaXN0ZXIgdGFyZ2V0cyBzY3JlZW4gYXBwZWFycy5cClwKICAgIE5vdGU6IFRhcmdldHMgYXJlIHRoZSBpbmRpdmlkdWFsIGluc3RhbmNlcyB0aGF0IHdpbGwgcmVzcG9uZCB0byByZXF1ZXN0cyBmcm9tIHRoZSBMb2FkIEJhbGFuY2VyLlwKXAogICAgWW91IGRvIG5vdCBoYXZlIGFueSB3ZWIgYXBwbGljYXRpb24gaW5zdGFuY2VzIHlldCwgc28geW91IGNhbiBza2lwIHRoaXMgc3RlcC5cClwKMy4gUmV2aWV3IHRoZSBzZXR0aW5ncyBhbmQgY2hvb3NlIENyZWF0ZSB0YXJnZXQgZ3JvdXBcClwKNC4gSW4gdGhlIGxlZnQgbmF2aWdhdGlvbiBwYW5lLCBjaG9vc2UgTG9hZCBCYWxhbmNlcnMuXApcCjUuIEF0IHRoZSB0b3Agb2YgdGhlIHNjcmVlbiwgY2hvb3NlIENyZWF0ZSBsb2FkIGJhbGFuY2VyLlwKXAogICAgU2V2ZXJhbCBkaWZmZXJlbnQgdHlwZXMgb2YgbG9hZCBiYWxhbmNlciBhcmUgZGlzcGxheWVkLiBZb3Ugd2lsbCBiZSB1c2luZyBhbiBBcHBsaWNhdGlvbiBMb2FkIEJhbGFuY2VyIHRoYXQgb3BlcmF0ZXMgYXQgdGhlIHJlcXVlc3QgbGV2ZWwgKGxheWVyIDcpLCByb3V0aW5nIHRyYWZmaWMgdG8gdGFyZ2V0cyBcJzk3IEVDMiBpbnN0YW5jZXMsIGNvbnRhaW5lcnMsIElQIGFkZHJlc3NlcyBhbmQgTGFtYmRhIGZ1bmN0aW9ucyBcJzk3IGJhc2VkIG9uIHRoZSBjb250ZW50IG9mIHRoZSByZXF1ZXN0LiBGb3IgbW9yZSBpbmZvcm1hdGlvbiwgc2VlOiBDb21wYXJpc29uIG9mIExvYWQgQmFsYW5jZXJzXApcCjYuIFVuZGVyIEFwcGxpY2F0aW9uIExvYWQgQmFsYW5jZXIsIGNob29zZSBDcmVhdGVcClwKNy4gVW5kZXIgTG9hZCBiYWxhbmNlciBuYW1lLCBlbnRlcjogTGFiRUxCXApcCjguIFNjcm9sbCBkb3duIHRvIHRoZSBOZXR3b3JrIG1hcHBpbmcgc2VjdGlvbiwgdGhlbjpcClwKICAgICogRm9yIFZQQywgY2hvb3NlIExhYiBWUENcClwKICAgIFlvdSB3aWxsIG5vdyBzcGVjaWZ5IHdoaWNoIHN1Ym5ldHMgdGhlIExvYWQgQmFsYW5jZXIgc2hvdWxkIHVzZS4gVGhlIGxvYWQgYmFsYW5jZXIgd2lsbCBiZSBpbnRlcm5ldCBmYWNpbmcsIHNvIHlvdSB3aWxsIHNlbGVjdCBib3RoIFB1YmxpYyBTdWJuZXRzLlwKXAogICAgKiBDaG9vc2UgdGhlIGZpcnN0IGRpc3BsYXllZCBBdmFpbGFiaWxpdHkgWm9uZSwgdGhlbiBzZWxlY3QgUHVibGljIFN1Ym5ldCAxIGZyb20gdGhlIFN1Ym5ldCBkcm9wIGRvd24gbWVudSB0aGF0IGRpc3BsYXlzIGJlbmVhdGggaXQuXApcCiAgICAqIENob29zZSB0aGUgc2Vjb25kIGRpc3BsYXllZCBBdmFpbGFiaWxpdHkgWm9uZSwgdGhlbiBzZWxlY3QgUHVibGljIFN1Ym5ldCAyIGZyb20gdGhlIFN1Ym5ldCBkcm9wIGRvd24gbWVudSB0aGF0IGRpc3BsYXlzIGJlbmVhdGggaXQuXApcCiAgICBZb3Ugc2hvdWxkIG5vdyBoYXZlIHR3byBzdWJuZXRzIHNlbGVjdGVkOiBQdWJsaWMgU3VibmV0IDEgYW5kIFB1YmxpYyBTdWJuZXQgMi4gXApcCiA5LiBJbiB0aGUgU2VjdXJpdHkgZ3JvdXBzIHNlY3Rpb246XApcCiAgICAqIENob29zZSB0aGUgU2VjdXJpdHkgZ3JvdXBzIGRyb3AgZG93biBtZW51IGFuZCBzZWxlY3QgIFdlYiBTZWN1cml0eSBHcm91cFwKICAgICogQmVsb3cgdGhlIGRyb3AgZG93biBtZW51LCBjaG9vc2UgdGhlIFggbmV4dCB0byB0aGUgZGVmYXVsdCBzZWN1cml0eSBncm91cCB0byByZW1vdmUgaXQuXApcCiAgICBUaGUgV2ViIFNlY3VyaXR5IEdyb3VwIHNlY3VyaXR5IGdyb3VwIHNob3VsZCBub3cgYmUgdGhlIG9ubHkgb25lIHRoYXQgYXBwZWFycy5cClwKMTAuIEZvciB0aGUgTGlzdGVuZXIgSFRUUDo4MCByb3csIHNldCB0aGUgRGVmYXVsdCBhY3Rpb24gdG8gZm9yd2FyZCB0byBMYWJHcm91cC5cClwKMTEuIFNjcm9sbCB0byB0aGUgYm90dG9tIGFuZCBjaG9vc2UgQ3JlYXRlIGxvYWQgYmFsYW5jZXJcClwKICAgIFRoZSBsb2FkIGJhbGFuY2VyIGlzIHN1Y2Nlc3NmdWxseSBjcmVhdGVkLlwKXAogICAgKiBDaG9vc2UgVmlldyBsb2FkIGJhbGFuY2VyXApcCiAgICAgICAgVGhlIGxvYWQgYmFsYW5jZXIgd2lsbCBzaG93IGEgc3RhdGUgb2YgcHJvdmlzaW9uaW5nLiBUaGVyZSBpcyBubyBuZWVkIHRvIHdhaXQgdW50aWwgaXQgaXMgcmVhZHkuIFBsZWFzZSBjb250aW51ZSB3aXRoIHRoZSBuZXh0IHRhc2sufQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAAILutWm2AQAAAAAAAAAAAAA=</rtfd>
+</item>
+<item ID="1773529669" Creator="Robert Hamrick" proto="Markdown" >
+<attribute name="Created" >2026-03-14T16:07:48-07:00</attribute>
+<attribute name="DominantLanguage" >en</attribute>
+<attribute name="Height" >3</attribute>
+<attribute name="Modified" >2026-03-14T16:44:17-07:00</attribute>
+<attribute name="NLNames" >Target</attribute>
+<attribute name="NLOrganizations" >Amazon;Amazon Machine;Application and OS Images;Lab VPC;Metric;Private Subnet</attribute>
+<attribute name="NLPlaces" >AMI</attribute>
+<attribute name="Name" >Lab 6 Task 3: Create a Launch Template and an Auto Scaling Group</attribute>
+<attribute name="Sentiment" >-0.3200000055</attribute>
+<attribute name="Sentiments" >-0.2;0.6;-0.6;-0.2;-0.2;-0.2;-0.4;-0.4;0.4;-0.2;0.2;-0.4;-0.6;0;-0.8;-0.2;-0.2;-0.2;-0.4;0.4;0.2;-0.8;-0.4;-0.4;-0.4;0.2;-0.6;-0.4;-0.8;-0.6;-0.6;-0.2;0;-1;-0.4;-0.8;-0.6;-0.6;0.6;0.4;-0.6;-1;-1;-0.8;-0.4;-1;-0.4;0;0;-0.4;-0.4;-0.8;0.6;0.2;0;-0.4;-0.6;-0.4;-0.4;-0.6</attribute>
+<attribute name="Width" >5</attribute>
+<attribute name="Xpos" >108</attribute>
+<attribute name="Ypos" >0</attribute>
+<text >In this task, you will create a launch template for your Auto Scaling group. A launch template is a template that an Auto Scaling group uses to launch EC2 instances. When you create a launch template, you specify information for the instances such as the AMI, the instance type, a key pair, and security group.
+
+1. In the left navigation pane, choose Launch Templates.
+
+2. Choose Create launch template
+
+3. Configure the launch template settings and create it:
+
+    * Launch template name: LabConfig
+
+    * Under Auto Scaling guidance, select  Provide guidance to help me set up a template that I can use with EC2 Auto Scaling
+
+    * In the Application and OS Images (Amazon Machine Image) area, choose My AMIs.
+
+    * Amazon Machine Image (AMI): choose Web Server AMI
+
+    * Instance type: choose t2.micro
+
+    * Key pair name: choose vockey
+
+    * Firewall (security groups): choose Select existing security group
+
+    * Security groups: choose   Web Security Group
+
+    * Scroll down to the Advanced details area and expand it.
+
+    * Scroll down to the Detailed CloudWatch monitoring setting. Select  Enable
+
+        Note: This will allow Auto Scaling to react quickly to changing utilization.
+
+    * Choose Create launch template
+
+        Next, you will create an Auto Scaling group that uses this launch template.
+
+4. In the Success dialog, choose the LabConfig launch template.
+
+5. From the Actions menu, choose Create Auto Scaling group
+
+6. Configure the details in Step 1 (Choose launch template or configuration):
+
+    * Auto Scaling group name: Lab Auto Scaling Group
+
+    * Launch template: confirm that the LabConfig template you just created is selected.
+
+    * Choose Next
+
+7. Configure the details in Step 2 (Choose instance launch options):
+
+    * VPC: choose Lab VPC
+
+    * Availability Zones and subnets: Choose Private Subnet 1 and then choose Private Subnet 2.
+
+    * Choose Next
+
+8. Configure the details in Step 3 (Configure advanced options):
+
+    * Choose Attach to an existing load balancer
+
+        * Existing load balancer target groups: select LabGroup.
+
+    * In the Additional settings pane:
+
+        * Select  Enable group metrics collection within CloudWatch
+
+    This will capture metrics at 1-minute intervals, which allows Auto Scaling to react quickly to changing usage patterns.
+
+    * Choose Next
+
+9. Configure the details in Step 4 (Configure group size and scaling policies - optional):
+
+    * Under Group size, configure: 
+
+        * Desired capacity: 2
+        * Minimum capacity: 2
+        * Maximum capacity: 6
+
+        This will allow Auto Scaling to automatically add/remove instances, always keeping between 2 and 6 instances running.
+
+    * Under Scaling policies, choose Target tracking scaling policy and configure:
+
+        * Scaling policy name: LabScalingPolicy
+
+        * Metric type: Average CPU Utilization
+
+        * Target value: 60
+
+        This tells Auto Scaling to maintain an average CPU utilization across all instances at 60%. Auto Scaling will automatically add or remove capacity as required to keep the metric at, or close to, the specified target value. It adjusts to fluctuations in the metric due to a fluctuating load pattern.
+
+    * Choose Next
+
+10. Configure the details in Step 5 (Add notifications - optional):
+
+    Auto Scaling can send a notification when a scaling event takes place. You will use the default settings.
+
+    * Choose Next
+
+11. Configure the details in Step 6 (Add tags - optional):
+
+    Tags applied to the Auto Scaling group will be automatically propagated to the instances that are launched.
+
+    * Choose Add tag and Configure the following:
+
+        * Key: Name
+        * Value: Lab Instance
+
+    * Choose Next
+
+12. Configure the details in Step 6 (Review):
+
+    * Review the details of your Auto Scaling group
+
+    * Choose Create Auto Scaling group
+
+        Your Auto Scaling group will initially show an instance count of zero, but new instances will be launched to reach the Desired count of 2 instances.</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC6IEQAAKwAAAAEAAACAEQAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHg1NDBcdHgxMDgwXHR4MTYyMFx0eDIxNjBcdHgyNzAwXHR4MzI0MFx0eDM3ODBcdHg0MzIwXHNsMjg4XHNsbXVsdDFcc2I0MFxzYTQwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczMyIFxjZjIgSW4gdGhpcyB0YXNrLCB5b3Ugd2lsbCBjcmVhdGUgYSBsYXVuY2ggdGVtcGxhdGUgZm9yIHlvdXIgQXV0byBTY2FsaW5nIGdyb3VwLiBBIGxhdW5jaCB0ZW1wbGF0ZSBpcyBhIHRlbXBsYXRlIHRoYXQgYW4gQXV0byBTY2FsaW5nIGdyb3VwIHVzZXMgdG8gbGF1bmNoIEVDMiBpbnN0YW5jZXMuIFdoZW4geW91IGNyZWF0ZSBhIGxhdW5jaCB0ZW1wbGF0ZSwgeW91IHNwZWNpZnkgaW5mb3JtYXRpb24gZm9yIHRoZSBpbnN0YW5jZXMgc3VjaCBhcyB0aGUgQU1JLCB0aGUgaW5zdGFuY2UgdHlwZSwgYSBrZXkgcGFpciwgYW5kIHNlY3VyaXR5IGdyb3VwLlwKXAoxLiBJbiB0aGUgbGVmdCBuYXZpZ2F0aW9uIHBhbmUsIGNob29zZSBMYXVuY2ggVGVtcGxhdGVzLlwKXAoyLiBDaG9vc2UgQ3JlYXRlIGxhdW5jaCB0ZW1wbGF0ZVwKXAozLiBDb25maWd1cmUgdGhlIGxhdW5jaCB0ZW1wbGF0ZSBzZXR0aW5ncyBhbmQgY3JlYXRlIGl0OlwKXAogICAgKiBMYXVuY2ggdGVtcGxhdGUgbmFtZTogTGFiQ29uZmlnXApcCiAgICAqIFVuZGVyIEF1dG8gU2NhbGluZyBndWlkYW5jZSwgc2VsZWN0ICBQcm92aWRlIGd1aWRhbmNlIHRvIGhlbHAgbWUgc2V0IHVwIGEgdGVtcGxhdGUgdGhhdCBJIGNhbiB1c2Ugd2l0aCBFQzIgQXV0byBTY2FsaW5nXApcCiAgICAqIEluIHRoZSBBcHBsaWNhdGlvbiBhbmQgT1MgSW1hZ2VzIChBbWF6b24gTWFjaGluZSBJbWFnZSkgYXJlYSwgY2hvb3NlIE15IEFNSXMuXApcCiAgICAqIEFtYXpvbiBNYWNoaW5lIEltYWdlIChBTUkpOiBjaG9vc2UgV2ViIFNlcnZlciBBTUlcClwKICAgICogSW5zdGFuY2UgdHlwZTogY2hvb3NlIHQyLm1pY3JvXApcCiAgICAqIEtleSBwYWlyIG5hbWU6IGNob29zZSB2b2NrZXlcClwKICAgICogRmlyZXdhbGwgKHNlY3VyaXR5IGdyb3Vwcyk6IGNob29zZSBTZWxlY3QgZXhpc3Rpbmcgc2VjdXJpdHkgZ3JvdXBcClwKICAgICogU2VjdXJpdHkgZ3JvdXBzOiBjaG9vc2UgICBXZWIgU2VjdXJpdHkgR3JvdXBcClwKICAgICogU2Nyb2xsIGRvd24gdG8gdGhlIEFkdmFuY2VkIGRldGFpbHMgYXJlYSBhbmQgZXhwYW5kIGl0LlwKXAogICAgKiBTY3JvbGwgZG93biB0byB0aGUgRGV0YWlsZWQgQ2xvdWRXYXRjaCBtb25pdG9yaW5nIHNldHRpbmcuIFNlbGVjdCAgRW5hYmxlXApcCiAgICAgICAgTm90ZTogVGhpcyB3aWxsIGFsbG93IEF1dG8gU2NhbGluZyB0byByZWFjdCBxdWlja2x5IHRvIGNoYW5naW5nIHV0aWxpemF0aW9uLlwKXAogICAgKiBDaG9vc2UgQ3JlYXRlIGxhdW5jaCB0ZW1wbGF0ZVwKXAogICAgICAgIE5leHQsIHlvdSB3aWxsIGNyZWF0ZSBhbiBBdXRvIFNjYWxpbmcgZ3JvdXAgdGhhdCB1c2VzIHRoaXMgbGF1bmNoIHRlbXBsYXRlLlwKXAo0LiBJbiB0aGUgU3VjY2VzcyBkaWFsb2csIGNob29zZSB0aGUgTGFiQ29uZmlnIGxhdW5jaCB0ZW1wbGF0ZS5cClwKNS4gRnJvbSB0aGUgQWN0aW9ucyBtZW51LCBjaG9vc2UgQ3JlYXRlIEF1dG8gU2NhbGluZyBncm91cFwKXAo2LiBDb25maWd1cmUgdGhlIGRldGFpbHMgaW4gU3RlcCAxIChDaG9vc2UgbGF1bmNoIHRlbXBsYXRlIG9yIGNvbmZpZ3VyYXRpb24pOlwKXAogICAgKiBBdXRvIFNjYWxpbmcgZ3JvdXAgbmFtZTogTGFiIEF1dG8gU2NhbGluZyBHcm91cFwKXAogICAgKiBMYXVuY2ggdGVtcGxhdGU6IGNvbmZpcm0gdGhhdCB0aGUgTGFiQ29uZmlnIHRlbXBsYXRlIHlvdSBqdXN0IGNyZWF0ZWQgaXMgc2VsZWN0ZWQuXApcCiAgICAqIENob29zZSBOZXh0XApcCjcuIENvbmZpZ3VyZSB0aGUgZGV0YWlscyBpbiBTdGVwIDIgKENob29zZSBpbnN0YW5jZSBsYXVuY2ggb3B0aW9ucyk6XApcCiAgICAqIFZQQzogY2hvb3NlIExhYiBWUENcClwKICAgICogQXZhaWxhYmlsaXR5IFpvbmVzIGFuZCBzdWJuZXRzOiBDaG9vc2UgUHJpdmF0ZSBTdWJuZXQgMSBhbmQgdGhlbiBjaG9vc2UgUHJpdmF0ZSBTdWJuZXQgMi5cClwKICAgICogQ2hvb3NlIE5leHRcClwKOC4gQ29uZmlndXJlIHRoZSBkZXRhaWxzIGluIFN0ZXAgMyAoQ29uZmlndXJlIGFkdmFuY2VkIG9wdGlvbnMpOlwKXAogICAgKiBDaG9vc2UgQXR0YWNoIHRvIGFuIGV4aXN0aW5nIGxvYWQgYmFsYW5jZXJcClwKICAgICAgICAqIEV4aXN0aW5nIGxvYWQgYmFsYW5jZXIgdGFyZ2V0IGdyb3Vwczogc2VsZWN0IExhYkdyb3VwLlwKXAogICAgKiBJbiB0aGUgQWRkaXRpb25hbCBzZXR0aW5ncyBwYW5lOlwKXAogICAgICAgICogU2VsZWN0ICBFbmFibGUgZ3JvdXAgbWV0cmljcyBjb2xsZWN0aW9uIHdpdGhpbiBDbG91ZFdhdGNoXApcCiAgICBUaGlzIHdpbGwgY2FwdHVyZSBtZXRyaWNzIGF0IDEtbWludXRlIGludGVydmFscywgd2hpY2ggYWxsb3dzIEF1dG8gU2NhbGluZyB0byByZWFjdCBxdWlja2x5IHRvIGNoYW5naW5nIHVzYWdlIHBhdHRlcm5zLlwKXAogICAgKiBDaG9vc2UgTmV4dFwKXAo5LiBDb25maWd1cmUgdGhlIGRldGFpbHMgaW4gU3RlcCA0IChDb25maWd1cmUgZ3JvdXAgc2l6ZSBhbmQgc2NhbGluZyBwb2xpY2llcyAtIG9wdGlvbmFsKTpcClwKICAgICogVW5kZXIgR3JvdXAgc2l6ZSwgY29uZmlndXJlOiBcClwKICAgICAgICAqIERlc2lyZWQgY2FwYWNpdHk6IDJcCiAgICAgICAgKiBNaW5pbXVtIGNhcGFjaXR5OiAyXAogICAgICAgICogTWF4aW11bSBjYXBhY2l0eTogNlwKXAogICAgICAgIFRoaXMgd2lsbCBhbGxvdyBBdXRvIFNjYWxpbmcgdG8gYXV0b21hdGljYWxseSBhZGQvcmVtb3ZlIGluc3RhbmNlcywgYWx3YXlzIGtlZXBpbmcgYmV0d2VlbiAyIGFuZCA2IGluc3RhbmNlcyBydW5uaW5nLlwKXAogICAgKiBVbmRlciBTY2FsaW5nIHBvbGljaWVzLCBjaG9vc2UgVGFyZ2V0IHRyYWNraW5nIHNjYWxpbmcgcG9saWN5IGFuZCBjb25maWd1cmU6XApcCiAgICAgICAgKiBTY2FsaW5nIHBvbGljeSBuYW1lOiBMYWJTY2FsaW5nUG9saWN5XApcCiAgICAgICAgKiBNZXRyaWMgdHlwZTogQXZlcmFnZSBDUFUgVXRpbGl6YXRpb25cClwKICAgICAgICAqIFRhcmdldCB2YWx1ZTogNjBcClwKICAgICAgICBUaGlzIHRlbGxzIEF1dG8gU2NhbGluZyB0byBtYWludGFpbiBhbiBhdmVyYWdlIENQVSB1dGlsaXphdGlvbiBhY3Jvc3MgYWxsIGluc3RhbmNlcyBhdCA2MCUuIEF1dG8gU2NhbGluZyB3aWxsIGF1dG9tYXRpY2FsbHkgYWRkIG9yIHJlbW92ZSBjYXBhY2l0eSBhcyByZXF1aXJlZCB0byBrZWVwIHRoZSBtZXRyaWMgYXQsIG9yIGNsb3NlIHRvLCB0aGUgc3BlY2lmaWVkIHRhcmdldCB2YWx1ZS4gSXQgYWRqdXN0cyB0byBmbHVjdHVhdGlvbnMgaW4gdGhlIG1ldHJpYyBkdWUgdG8gYSBmbHVjdHVhdGluZyBsb2FkIHBhdHRlcm4uXApcCiAgICAqIENob29zZSBOZXh0XApcCjEwLiBDb25maWd1cmUgdGhlIGRldGFpbHMgaW4gU3RlcCA1IChBZGQgbm90aWZpY2F0aW9ucyAtIG9wdGlvbmFsKTpcClwKICAgIEF1dG8gU2NhbGluZyBjYW4gc2VuZCBhIG5vdGlmaWNhdGlvbiB3aGVuIGEgc2NhbGluZyBldmVudCB0YWtlcyBwbGFjZS4gWW91IHdpbGwgdXNlIHRoZSBkZWZhdWx0IHNldHRpbmdzLlwKXAogICAgKiBDaG9vc2UgTmV4dFwKXAoxMS4gQ29uZmlndXJlIHRoZSBkZXRhaWxzIGluIFN0ZXAgNiAoQWRkIHRhZ3MgLSBvcHRpb25hbCk6XApcCiAgICBUYWdzIGFwcGxpZWQgdG8gdGhlIEF1dG8gU2NhbGluZyBncm91cCB3aWxsIGJlIGF1dG9tYXRpY2FsbHkgcHJvcGFnYXRlZCB0byB0aGUgaW5zdGFuY2VzIHRoYXQgYXJlIGxhdW5jaGVkLlwKXAogICAgKiBDaG9vc2UgQWRkIHRhZyBhbmQgQ29uZmlndXJlIHRoZSBmb2xsb3dpbmc6XApcCiAgICAgICAgKiBLZXk6IE5hbWVcCiAgICAgICAgKiBWYWx1ZTogTGFiIEluc3RhbmNlXApcCiAgICAqIENob29zZSBOZXh0XApcCjEyLiBDb25maWd1cmUgdGhlIGRldGFpbHMgaW4gU3RlcCA2IChSZXZpZXcpOlwKXAogICAgKiBSZXZpZXcgdGhlIGRldGFpbHMgb2YgeW91ciBBdXRvIFNjYWxpbmcgZ3JvdXBcClwKICAgICogQ2hvb3NlIENyZWF0ZSBBdXRvIFNjYWxpbmcgZ3JvdXBcClwKICAgICAgICBZb3VyIEF1dG8gU2NhbGluZyBncm91cCB3aWxsIGluaXRpYWxseSBzaG93IGFuIGluc3RhbmNlIGNvdW50IG9mIHplcm8sIGJ1dCBuZXcgaW5zdGFuY2VzIHdpbGwgYmUgbGF1bmNoZWQgdG8gcmVhY2ggdGhlIERlc2lyZWQgY291bnQgb2YgMiBpbnN0YW5jZXMufQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAANHytWm2AQAAAAAAAAAAAAA=</rtfd>
+</item>
+<item ID="1773529677" Creator="Robert Hamrick" proto="Markdown" >
+<attribute name="Created" >2026-03-14T16:07:56-07:00</attribute>
+<attribute name="DominantLanguage" >en</attribute>
+<attribute name="Height" >3</attribute>
+<attribute name="Modified" >2026-03-14T16:46:59-07:00</attribute>
+<attribute name="NLOrganizations" >DNS;Health Check</attribute>
+<attribute name="Name" >Lab 6 Task 4: Verify that Load Balancing is Working</attribute>
+<attribute name="Sentiment" >-0.3400000095</attribute>
+<attribute name="Sentiments" >-0.6;-0.8;-0.4;-0.6;0;-0.4;0;0.4;0;-0.6;-0.2;0.8;-0.8;-0.6;0;-0.6;-0.2;-0.6;-0.6;-1</attribute>
+<attribute name="Width" >5</attribute>
+<attribute name="Xpos" >113.5</attribute>
+<attribute name="Ypos" >0</attribute>
+<text >In this task, you will verify that Load Balancing is working correctly.
+
+1. In the left navigation pane, choose Instances.
+
+    You should see two new instances named Lab Instance. These were launched by Auto Scaling.
+
+    If the instances or names are not displayed, wait 30 seconds and choose refresh  in the top-right.
+
+    Next, you will confirm that the new instances have passed their Health Check.
+
+2. In the left navigation pane, choose Target Groups.
+
+3. Select  LabGroup
+
+4. Choose the Targets tab.
+
+    Two target instances named Lab Instance should be listed in the target group.
+
+5. Wait until the Status of both instances transitions to healthy. 
+
+    Choose Refresh  in the upper-right to check for updates if necessary.
+
+    Healthy indicates that an instance has passed the Load Balancer&apos;s health check. This means that the Load Balancer will send traffic to the instance.
+
+    You can now access the Auto Scaling group via the Load Balancer.
+
+6. In the left navigation pane, choose Load Balancers.
+
+7. Select the  LabELB load balancer.
+
+8. In the Details pane, copy the DNS name of the load balancer, making sure to omit &quot;(A Record)&quot;.
+
+    It should look similar to: LabELB-1998580470.us-west-2.elb.amazonaws.com
+
+9. Open a new web browser tab, paste the DNS Name you just copied, and press Enter.
+
+    The application should appear in your browser. This indicates that the Load Balancer received the request, sent it to one of the EC2 instances, then passed back the result.</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC5nBwAAKwAAAAEAAABfBwAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHg1NDBcdHgxMDgwXHR4MTYyMFx0eDIxNjBcdHgyNzAwXHR4MzI0MFx0eDM3ODBcdHg0MzIwXHNsMjg4XHNsbXVsdDFcc2I0MFxzYTQwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczMyIFxjZjIgSW4gdGhpcyB0YXNrLCB5b3Ugd2lsbCB2ZXJpZnkgdGhhdCBMb2FkIEJhbGFuY2luZyBpcyB3b3JraW5nIGNvcnJlY3RseS5cClwKMS4gSW4gdGhlIGxlZnQgbmF2aWdhdGlvbiBwYW5lLCBjaG9vc2UgSW5zdGFuY2VzLlwKXAogICAgWW91IHNob3VsZCBzZWUgdHdvIG5ldyBpbnN0YW5jZXMgbmFtZWQgTGFiIEluc3RhbmNlLiBUaGVzZSB3ZXJlIGxhdW5jaGVkIGJ5IEF1dG8gU2NhbGluZy5cClwKICAgIElmIHRoZSBpbnN0YW5jZXMgb3IgbmFtZXMgYXJlIG5vdCBkaXNwbGF5ZWQsIHdhaXQgMzAgc2Vjb25kcyBhbmQgY2hvb3NlIHJlZnJlc2ggIGluIHRoZSB0b3AtcmlnaHQuXApcCiAgICBOZXh0LCB5b3Ugd2lsbCBjb25maXJtIHRoYXQgdGhlIG5ldyBpbnN0YW5jZXMgaGF2ZSBwYXNzZWQgdGhlaXIgSGVhbHRoIENoZWNrLlwKXAoyLiBJbiB0aGUgbGVmdCBuYXZpZ2F0aW9uIHBhbmUsIGNob29zZSBUYXJnZXQgR3JvdXBzLlwKXAozLiBTZWxlY3QgIExhYkdyb3VwXApcCjQuIENob29zZSB0aGUgVGFyZ2V0cyB0YWIuXApcCiAgICBUd28gdGFyZ2V0IGluc3RhbmNlcyBuYW1lZCBMYWIgSW5zdGFuY2Ugc2hvdWxkIGJlIGxpc3RlZCBpbiB0aGUgdGFyZ2V0IGdyb3VwLlwKXAo1LiBXYWl0IHVudGlsIHRoZSBTdGF0dXMgb2YgYm90aCBpbnN0YW5jZXMgdHJhbnNpdGlvbnMgdG8gaGVhbHRoeS4gXApcCiAgICBDaG9vc2UgUmVmcmVzaCAgaW4gdGhlIHVwcGVyLXJpZ2h0IHRvIGNoZWNrIGZvciB1cGRhdGVzIGlmIG5lY2Vzc2FyeS5cClwKICAgIEhlYWx0aHkgaW5kaWNhdGVzIHRoYXQgYW4gaW5zdGFuY2UgaGFzIHBhc3NlZCB0aGUgTG9hZCBCYWxhbmNlcidzIGhlYWx0aCBjaGVjay4gVGhpcyBtZWFucyB0aGF0IHRoZSBMb2FkIEJhbGFuY2VyIHdpbGwgc2VuZCB0cmFmZmljIHRvIHRoZSBpbnN0YW5jZS5cClwKICAgIFlvdSBjYW4gbm93IGFjY2VzcyB0aGUgQXV0byBTY2FsaW5nIGdyb3VwIHZpYSB0aGUgTG9hZCBCYWxhbmNlci5cClwKNi4gSW4gdGhlIGxlZnQgbmF2aWdhdGlvbiBwYW5lLCBjaG9vc2UgTG9hZCBCYWxhbmNlcnMuXApcCjcuIFNlbGVjdCB0aGUgIExhYkVMQiBsb2FkIGJhbGFuY2VyLlwKXAo4LiBJbiB0aGUgRGV0YWlscyBwYW5lLCBjb3B5IHRoZSBETlMgbmFtZSBvZiB0aGUgbG9hZCBiYWxhbmNlciwgbWFraW5nIHN1cmUgdG8gb21pdCAiKEEgUmVjb3JkKSIuXApcCiAgICBJdCBzaG91bGQgbG9vayBzaW1pbGFyIHRvOiBMYWJFTEItMTk5ODU4MDQ3MC51cy13ZXN0LTIuZWxiLmFtYXpvbmF3cy5jb21cClwKOS4gT3BlbiBhIG5ldyB3ZWIgYnJvd3NlciB0YWIsIHBhc3RlIHRoZSBETlMgTmFtZSB5b3UganVzdCBjb3BpZWQsIGFuZCBwcmVzcyBFbnRlci5cClwKICAgIFRoZSBhcHBsaWNhdGlvbiBzaG91bGQgYXBwZWFyIGluIHlvdXIgYnJvd3Nlci4gVGhpcyBpbmRpY2F0ZXMgdGhhdCB0aGUgTG9hZCBCYWxhbmNlciByZWNlaXZlZCB0aGUgcmVxdWVzdCwgc2VudCBpdCB0byBvbmUgb2YgdGhlIEVDMiBpbnN0YW5jZXMsIHRoZW4gcGFzc2VkIGJhY2sgdGhlIHJlc3VsdC59AQAAACMAAAABAAAABwAAAFRYVC5ydGYQAAAAc/O1abYBAAAAAAAAAAAAAA==</rtfd>
+</item>
+<item ID="1773529684" Creator="Robert Hamrick" proto="Markdown" >
+<attribute name="Created" >2026-03-14T16:08:03-07:00</attribute>
+<attribute name="DominantLanguage" >en</attribute>
+<attribute name="Height" >3</attribute>
+<attribute name="Modified" >2026-03-14T16:50:13-07:00</attribute>
+<attribute name="NLNames" >Refresh</attribute>
+<attribute name="NLOrganizations" >AWS Management Console;AlarmHigh</attribute>
+<attribute name="Name" >Lab 6 Task 5: Test Auto Scaling</attribute>
+<attribute name="Sentiment" >-0.400000006</attribute>
+<attribute name="Sentiments" >0.2;-0.8;-0.8;-0.8;0;-0.8;-0.6;-0.6;-0.2;-0.2;-0.6;-0.4;0.2;-0.6;-0.4;-0.8;0.4;0.2;-0.8;-0.8;-0.8;0.6;-0.2;-1;0.2;-0.8;0.4;-1;-0.4;-0.2;-0.4;-0.4;-1</attribute>
+<attribute name="Width" >5</attribute>
+<attribute name="Xpos" >119</attribute>
+<attribute name="Ypos" >0</attribute>
+<text >You created an Auto Scaling group with a minimum of two instances and a maximum of six instances. Currently two instances are running because the minimum size is two and the group is currently not under any load. You will now increase the load to cause Auto Scaling to add additional instances.
+
+1. Return to the AWS Management Console, but do not close the application tab — you will return to it soon.
+
+2. in the search box next to  Services , search for and select CloudWatch.
+
+3. In the left navigation pane, choose All alarms.
+
+    Two alarms will be displayed. These were created automatically by the Auto Scaling group. They will automatically keep the average CPU load close to 60% while also staying within the limitation of having two to six instances.
+
+    Note: Please follow these steps only if you do not see the alarms in 60 seconds.
+
+    * On the  Services  menu, choose EC2.
+
+    * In the left navigation pane, choose Auto Scaling Groups. 
+
+    * Select  Lab Auto Scaling Group.
+
+    * In the bottom half of the page, choose the Automatic Scaling tab.
+
+    * Select  LabScalingPolicy.
+
+    * Choose Actions  and Edit.
+
+    * Change the Target Value to 50.
+
+    * Choose Update
+
+    * On the  Services  menu, choose CloudWatch.
+
+    * In the left navigation pane, choose All alarms and verify you see two alarms.
+
+4. Choose the OK alarm, which has AlarmHigh in its name.
+
+    If no alarm is showing OK, wait a minute then choose refresh  in the top-right until the alarm status changes.
+
+    The OK indicates that the alarm has not been triggered. It is the alarm for CPU Utilization &gt; 60, which will add instances when average CPU is high. The chart should show very low levels of CPU at the moment.
+
+    You will now tell the application to perform calculations that should raise the CPU level.
+
+5. Return to the browser tab with the web application.
+
+6. Choose Load Test beside the AWS logo.
+
+    This will cause the application to generate high loads. The browser page will automatically refresh so that all instances in the Auto Scaling group will generate load. Do not close this tab.
+
+7. Return to browser tab with the CloudWatch console.
+
+    In less than 5 minutes, the AlarmLow alarm should change to OK and the AlarmHigh alarm status should change to In alarm.
+
+    You can choose Refresh  in the top-right every 60 seconds to update the display.
+
+    You should see the AlarmHigh chart indicating an increasing CPU percentage. Once it crosses the 60% line for more than 3 minutes, it will trigger Auto Scaling to add additional instances.
+
+8. Wait until the AlarmHigh alarm enters the In alarm state.
+
+    You can now view the additional instance(s) that were launched.
+
+9. In the search box next to  Services , search for and select EC2.
+
+10. In the left navigation pane, choose Instances.
+
+    More than two instances labeled Lab Instance should now be running. The new instance(s) were created by Auto Scaling in response to the CloudWatch alarm.</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC5QDQAAKwAAAAEAAABIDQAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHg1NDBcdHgxMDgwXHR4MTYyMFx0eDIxNjBcdHgyNzAwXHR4MzI0MFx0eDM3ODBcdHg0MzIwXHNsMjg4XHNsbXVsdDFcc2I0MFxzYTQwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczMyIFxjZjIgWW91IGNyZWF0ZWQgYW4gQXV0byBTY2FsaW5nIGdyb3VwIHdpdGggYSBtaW5pbXVtIG9mIHR3byBpbnN0YW5jZXMgYW5kIGEgbWF4aW11bSBvZiBzaXggaW5zdGFuY2VzLiBDdXJyZW50bHkgdHdvIGluc3RhbmNlcyBhcmUgcnVubmluZyBiZWNhdXNlIHRoZSBtaW5pbXVtIHNpemUgaXMgdHdvIGFuZCB0aGUgZ3JvdXAgaXMgY3VycmVudGx5IG5vdCB1bmRlciBhbnkgbG9hZC4gWW91IHdpbGwgbm93IGluY3JlYXNlIHRoZSBsb2FkIHRvIGNhdXNlIEF1dG8gU2NhbGluZyB0byBhZGQgYWRkaXRpb25hbCBpbnN0YW5jZXMuXApcCjEuIFJldHVybiB0byB0aGUgQVdTIE1hbmFnZW1lbnQgQ29uc29sZSwgYnV0IGRvIG5vdCBjbG9zZSB0aGUgYXBwbGljYXRpb24gdGFiIFwnOTcgeW91IHdpbGwgcmV0dXJuIHRvIGl0IHNvb24uXApcCjIuIGluIHRoZSBzZWFyY2ggYm94IG5leHQgdG8gIFNlcnZpY2VzICwgc2VhcmNoIGZvciBhbmQgc2VsZWN0IENsb3VkV2F0Y2guXApcCjMuIEluIHRoZSBsZWZ0IG5hdmlnYXRpb24gcGFuZSwgY2hvb3NlIEFsbCBhbGFybXMuXApcCiAgICBUd28gYWxhcm1zIHdpbGwgYmUgZGlzcGxheWVkLiBUaGVzZSB3ZXJlIGNyZWF0ZWQgYXV0b21hdGljYWxseSBieSB0aGUgQXV0byBTY2FsaW5nIGdyb3VwLiBUaGV5IHdpbGwgYXV0b21hdGljYWxseSBrZWVwIHRoZSBhdmVyYWdlIENQVSBsb2FkIGNsb3NlIHRvIDYwJSB3aGlsZSBhbHNvIHN0YXlpbmcgd2l0aGluIHRoZSBsaW1pdGF0aW9uIG9mIGhhdmluZyB0d28gdG8gc2l4IGluc3RhbmNlcy5cClwKICAgIE5vdGU6IFBsZWFzZSBmb2xsb3cgdGhlc2Ugc3RlcHMgb25seSBpZiB5b3UgZG8gbm90IHNlZSB0aGUgYWxhcm1zIGluIDYwIHNlY29uZHMuXApcCiAgICAqIE9uIHRoZSAgU2VydmljZXMgIG1lbnUsIGNob29zZSBFQzIuXApcCiAgICAqIEluIHRoZSBsZWZ0IG5hdmlnYXRpb24gcGFuZSwgY2hvb3NlIEF1dG8gU2NhbGluZyBHcm91cHMuIFwKXAogICAgKiBTZWxlY3QgIExhYiBBdXRvIFNjYWxpbmcgR3JvdXAuXApcCiAgICAqIEluIHRoZSBib3R0b20gaGFsZiBvZiB0aGUgcGFnZSwgY2hvb3NlIHRoZSBBdXRvbWF0aWMgU2NhbGluZyB0YWIuXApcCiAgICAqIFNlbGVjdCAgTGFiU2NhbGluZ1BvbGljeS5cClwKICAgICogQ2hvb3NlIEFjdGlvbnMgIGFuZCBFZGl0LlwKXAogICAgKiBDaGFuZ2UgdGhlIFRhcmdldCBWYWx1ZSB0byA1MC5cClwKICAgICogQ2hvb3NlIFVwZGF0ZVwKXAogICAgKiBPbiB0aGUgIFNlcnZpY2VzICBtZW51LCBjaG9vc2UgQ2xvdWRXYXRjaC5cClwKICAgICogSW4gdGhlIGxlZnQgbmF2aWdhdGlvbiBwYW5lLCBjaG9vc2UgQWxsIGFsYXJtcyBhbmQgdmVyaWZ5IHlvdSBzZWUgdHdvIGFsYXJtcy5cClwKNC4gQ2hvb3NlIHRoZSBPSyBhbGFybSwgd2hpY2ggaGFzIEFsYXJtSGlnaCBpbiBpdHMgbmFtZS5cClwKICAgIElmIG5vIGFsYXJtIGlzIHNob3dpbmcgT0ssIHdhaXQgYSBtaW51dGUgdGhlbiBjaG9vc2UgcmVmcmVzaCAgaW4gdGhlIHRvcC1yaWdodCB1bnRpbCB0aGUgYWxhcm0gc3RhdHVzIGNoYW5nZXMuXApcCiAgICBUaGUgT0sgaW5kaWNhdGVzIHRoYXQgdGhlIGFsYXJtIGhhcyBub3QgYmVlbiB0cmlnZ2VyZWQuIEl0IGlzIHRoZSBhbGFybSBmb3IgQ1BVIFV0aWxpemF0aW9uID4gNjAsIHdoaWNoIHdpbGwgYWRkIGluc3RhbmNlcyB3aGVuIGF2ZXJhZ2UgQ1BVIGlzIGhpZ2guIFRoZSBjaGFydCBzaG91bGQgc2hvdyB2ZXJ5IGxvdyBsZXZlbHMgb2YgQ1BVIGF0IHRoZSBtb21lbnQuXApcCiAgICBZb3Ugd2lsbCBub3cgdGVsbCB0aGUgYXBwbGljYXRpb24gdG8gcGVyZm9ybSBjYWxjdWxhdGlvbnMgdGhhdCBzaG91bGQgcmFpc2UgdGhlIENQVSBsZXZlbC5cClwKNS4gUmV0dXJuIHRvIHRoZSBicm93c2VyIHRhYiB3aXRoIHRoZSB3ZWIgYXBwbGljYXRpb24uXApcCjYuIENob29zZSBMb2FkIFRlc3QgYmVzaWRlIHRoZSBBV1MgbG9nby5cClwKICAgIFRoaXMgd2lsbCBjYXVzZSB0aGUgYXBwbGljYXRpb24gdG8gZ2VuZXJhdGUgaGlnaCBsb2Fkcy4gVGhlIGJyb3dzZXIgcGFnZSB3aWxsIGF1dG9tYXRpY2FsbHkgcmVmcmVzaCBzbyB0aGF0IGFsbCBpbnN0YW5jZXMgaW4gdGhlIEF1dG8gU2NhbGluZyBncm91cCB3aWxsIGdlbmVyYXRlIGxvYWQuIERvIG5vdCBjbG9zZSB0aGlzIHRhYi5cClwKNy4gUmV0dXJuIHRvIGJyb3dzZXIgdGFiIHdpdGggdGhlIENsb3VkV2F0Y2ggY29uc29sZS5cClwKICAgIEluIGxlc3MgdGhhbiA1IG1pbnV0ZXMsIHRoZSBBbGFybUxvdyBhbGFybSBzaG91bGQgY2hhbmdlIHRvIE9LIGFuZCB0aGUgQWxhcm1IaWdoIGFsYXJtIHN0YXR1cyBzaG91bGQgY2hhbmdlIHRvIEluIGFsYXJtLlwKXAogICAgWW91IGNhbiBjaG9vc2UgUmVmcmVzaCAgaW4gdGhlIHRvcC1yaWdodCBldmVyeSA2MCBzZWNvbmRzIHRvIHVwZGF0ZSB0aGUgZGlzcGxheS5cClwKICAgIFlvdSBzaG91bGQgc2VlIHRoZSBBbGFybUhpZ2ggY2hhcnQgaW5kaWNhdGluZyBhbiBpbmNyZWFzaW5nIENQVSBwZXJjZW50YWdlLiBPbmNlIGl0IGNyb3NzZXMgdGhlIDYwJSBsaW5lIGZvciBtb3JlIHRoYW4gMyBtaW51dGVzLCBpdCB3aWxsIHRyaWdnZXIgQXV0byBTY2FsaW5nIHRvIGFkZCBhZGRpdGlvbmFsIGluc3RhbmNlcy5cClwKOC4gV2FpdCB1bnRpbCB0aGUgQWxhcm1IaWdoIGFsYXJtIGVudGVycyB0aGUgSW4gYWxhcm0gc3RhdGUuXApcCiAgICBZb3UgY2FuIG5vdyB2aWV3IHRoZSBhZGRpdGlvbmFsIGluc3RhbmNlKHMpIHRoYXQgd2VyZSBsYXVuY2hlZC5cClwKOS4gSW4gdGhlIHNlYXJjaCBib3ggbmV4dCB0byAgU2VydmljZXMgLCBzZWFyY2ggZm9yIGFuZCBzZWxlY3QgRUMyLlwKXAoxMC4gSW4gdGhlIGxlZnQgbmF2aWdhdGlvbiBwYW5lLCBjaG9vc2UgSW5zdGFuY2VzLlwKXAogICAgTW9yZSB0aGFuIHR3byBpbnN0YW5jZXMgbGFiZWxlZCBMYWIgSW5zdGFuY2Ugc2hvdWxkIG5vdyBiZSBydW5uaW5nLiBUaGUgbmV3IGluc3RhbmNlKHMpIHdlcmUgY3JlYXRlZCBieSBBdXRvIFNjYWxpbmcgaW4gcmVzcG9uc2UgdG8gdGhlIENsb3VkV2F0Y2ggYWxhcm0ufQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAADX0tWm2AQAAAAAAAAAAAAA=</rtfd>
+</item>
+<item ID="1773529692" Creator="Robert Hamrick" proto="Markdown" >
+<attribute name="Created" >2026-03-14T16:08:11-07:00</attribute>
+<attribute name="DominantLanguage" >en</attribute>
+<attribute name="Height" >3</attribute>
+<attribute name="Modified" >2026-03-14T16:45:18-07:00</attribute>
+<attribute name="NLPlaces" >AMI</attribute>
+<attribute name="Name" >Lab 6 Task 6: Terminate Web Server 1</attribute>
+<attribute name="Sentiment" >-0.4400000095</attribute>
+<attribute name="Sentiments" >-0.6;-1;-0.6;-0.8;0.8</attribute>
+<attribute name="Width" >5</attribute>
+<attribute name="Xpos" >124.5</attribute>
+<attribute name="Ypos" >0</attribute>
+<text >In this task, you will terminate Web Server 1. This instance was used to create the AMI used by your Auto Scaling group, but it is no longer needed.
+
+1. Select  Web Server 1 (and ensure it is the only instance selected).
+
+2. In the Instance state  menu, choose Instance State &gt; Terminate Instance.
+
+3. Choose Terminate</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC6yAgAAKwAAAAEAAACqAgAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHg1NDBcdHgxMDgwXHR4MTYyMFx0eDIxNjBcdHgyNzAwXHR4MzI0MFx0eDM3ODBcdHg0MzIwXHNsMjg4XHNsbXVsdDFcc2I0MFxzYTQwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczMyIFxjZjIgSW4gdGhpcyB0YXNrLCB5b3Ugd2lsbCB0ZXJtaW5hdGUgV2ViIFNlcnZlciAxLiBUaGlzIGluc3RhbmNlIHdhcyB1c2VkIHRvIGNyZWF0ZSB0aGUgQU1JIHVzZWQgYnkgeW91ciBBdXRvIFNjYWxpbmcgZ3JvdXAsIGJ1dCBpdCBpcyBubyBsb25nZXIgbmVlZGVkLlwKXAoxLiBTZWxlY3QgIFdlYiBTZXJ2ZXIgMSAoYW5kIGVuc3VyZSBpdCBpcyB0aGUgb25seSBpbnN0YW5jZSBzZWxlY3RlZCkuXApcCjIuIEluIHRoZSBJbnN0YW5jZSBzdGF0ZSAgbWVudSwgY2hvb3NlIEluc3RhbmNlIFN0YXRlID4gVGVybWluYXRlIEluc3RhbmNlLlwKXAozLiBDaG9vc2UgVGVybWluYXRlfQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAAA7ztWm2AQAAAAAAAAAAAAA=</rtfd>
+</item>
 </item>
 </item>
 </item>
@@ -5418,15 +5963,15 @@ Balance cost of improvement vs benefits to users.</text>
 <attribute name="Created" >2026-02-25T19:56:13-07:00</attribute>
 <attribute name="DominantLanguage" >en</attribute>
 <attribute name="Height" >2.48</attribute>
-<attribute name="Modified" >2026-02-25T19:56:19-07:00</attribute>
+<attribute name="Modified" >2026-03-14T14:54:07-07:00</attribute>
 <attribute name="Name" >CloudWatch</attribute>
-<attribute name="Sentiment" >-0.6000000238</attribute>
-<attribute name="Sentiments" >-0.6;-0.6</attribute>
+<attribute name="Sentiment" >-0.4000000134</attribute>
+<attribute name="Sentiments" >-0.6;-0.2</attribute>
 <attribute name="Width" >4</attribute>
 <attribute name="Xpos" >103.5</attribute>
 <attribute name="Ypos" >2.98</attribute>
-<text >monitoring</text>
-<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC5NAQAAKwAAAAEAAABFAQAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzYjYwXHNhNjBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMAoKXGYwXGZzMzIgXGNmMiBtb25pdG9yaW5nfQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAAGPEn2m2AQAAAAAAAAAAAAA=</rtfd>
+<text >monitoring and observability</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC5fAQAAKwAAAAEAAABXAQAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzYjYwXHNhNjBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMAoKXGYwXGZzMzIgXGNmMiBtb25pdG9yaW5nIGFuZCBvYnNlcnZhYmlsaXR5fQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAAP/YtWm2AQAAAAAAAAAAAAA=</rtfd>
 </item>
 <item ID="1770580491" Creator="Robert Hamrick" proto="AWSService" >
 <attribute name="Created" >2026-02-08T11:54:50-07:00</attribute>
@@ -7264,6 +7809,13 @@ Visualizations from plotly, mermaid, chart.js and other sources have worked well
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1773235887" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1773235898" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1773235910" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1773529625" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1773529653" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1773529661" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1773529669" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1773529677" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1773529684" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1773529692" destcreator="Robert Hamrick" color="normal"  />
 </links>
 <macros >
 </macros>
@@ -7384,8 +7936,8 @@ Visualizations from plotly, mermaid, chart.js and other sources have worked well
 <FindWindowY > 100</FindWindowY>
 <RenameWindowX > -1</RenameWindowX>
 <RenameWindowY > -1</RenameWindowY>
-<InspectorX > 403</InspectorX>
-<InspectorY > 321</InspectorY>
+<InspectorX > 144</InspectorX>
+<InspectorY > 254</InspectorY>
 <EnterKeyAction > 0</EnterKeyAction>
 <UpdateViewShown > </UpdateViewShown>
 <TimelineScale > 1000</TimelineScale>
@@ -7435,7 +7987,7 @@ Visualizations from plotly, mermaid, chart.js and other sources have worked well
 <window bounds="Rect[ 0 0 1512 915]" ruler="0" toolbar="0" >
 <tabs >
 <tab selected="0" name="" subtitle="" viewType="0" usingRoadmap="0" hideBreadcrumbs="0" hideLinkWidgets="0" linkStubs="1" animateLinks="1" scale="32" ID="1770731932" scrollX="377" scrollY="428.5" mapscrollX="291.5" mapscrollY="406" selection="" expanded="" textTab="0" splitRatio="0.5" xattribute="Name" xattribute2="Height" xdisplayattribute="DisplayName" xbarattribute="OutlineOrder" xcontainer="" xquery="" xqueryLabel="" xbins="5" xunlimited="0" xbins2="5" xunlimited2="0" xheatmap="0" xReportStyle="0" spacing="0.35" aspect="2" hyperbolicScale="1" path="" focus="1770652809" crosslinks="1" spread="0.5" treepaths="" crosslinkpaths="" hasBorder="0" isVertical="0" isCentered="1" lineType="0" itemWidth="220" xspace="10" yspace="10" showColumns="0" usingCheckboxes="0" columnString="" oldColumnString="" treemapExpression="" treemapColorExpression="" treemapBorderColorExpression="$Color" treemapColorStart="#fffef9100" treemapColorEnd="#ccd5bf100" treemapDepth="0" attribute="" container="" bins="10" sortAttribute="" sortDirections="0" summaryAttribute="" summaryMethod="" query="" queryLabel="" action="" actionLabel="" fontSize="16" showFilter="0" filterString="" filterName="" tableParent="1770652809" tableFontSize="12" force="" gaudiSize="0" gaudiFontSize="16" roundness="10" grout="10" cameraPosition="5 2.5 -5" cameraDirection="0 0 0" focalLength="0"  />
-<tab selected="1" name="" subtitle="" viewType="1" usingRoadmap="0" hideBreadcrumbs="0" hideLinkWidgets="0" linkStubs="1" animateLinks="1" scale="32" ID="1770731932" scrollX="280.5" scrollY="173.501" mapscrollX="240.75" mapscrollY="391.503" selection="1771792744 " expanded="1770240195 1770262821 1770262861 1770262872 1771270205 1771798526 1772155739 1772231922 1771792566 1771792426 1772895562 1771792430 1770488788 1771172216 1770573719 1770240175 1770240593 1770478250 " textTab="0" splitRatio="0.627646" xattribute="Name" xattribute2="Height" xdisplayattribute="DisplayName" xbarattribute="OutlineOrder" xcontainer="" xquery="" xqueryLabel="" xbins="5" xunlimited="0" xbins2="5" xunlimited2="0" xheatmap="0" xReportStyle="0" spacing="0.35" aspect="2" hyperbolicScale="1" path="" focus="1770652809" crosslinks="1" spread="0.5" treepaths="" crosslinkpaths="" hasBorder="0" isVertical="0" isCentered="1" lineType="0" itemWidth="220" xspace="10" yspace="10" showColumns="0" usingCheckboxes="0" columnString="" oldColumnString="" treemapExpression="" treemapColorExpression="" treemapBorderColorExpression="$Color" treemapColorStart="#fffef9100" treemapColorEnd="#ccd5bf100" treemapDepth="0" attribute="" container="" bins="10" sortAttribute="" sortDirections="0" summaryAttribute="" summaryMethod="" query="" queryLabel="" action="" actionLabel="" fontSize="16" showFilter="0" filterString="" filterName="" tableParent="1770652809" tableFontSize="12" force="" gaudiSize="0" gaudiFontSize="16" roundness="10" grout="10" cameraPosition="5 2.5 -5" cameraDirection="0 0 0" focalLength="0"  />
+<tab selected="1" name="" subtitle="" viewType="1" usingRoadmap="0" hideBreadcrumbs="0" hideLinkWidgets="0" linkStubs="1" animateLinks="1" scale="32" ID="1770731932" scrollX="280.5" scrollY="1026.91" mapscrollX="240.75" mapscrollY="391.503" selection="1773529653 " expanded="1770240195 1770262821 1770262861 1770262872 1770478455 1771270205 1771798526 1772155739 1772231922 1771792566 1771792426 1772895562 1771792430 1773234491 1771792451 1770488788 1771172216 1770573719 1770240175 1770240593 1770478250 " textTab="0" splitRatio="0.627646" xattribute="Name" xattribute2="Height" xdisplayattribute="DisplayName" xbarattribute="OutlineOrder" xcontainer="" xquery="" xqueryLabel="" xbins="5" xunlimited="0" xbins2="5" xunlimited2="0" xheatmap="0" xReportStyle="0" spacing="0.35" aspect="2" hyperbolicScale="1" path="" focus="1770652809" crosslinks="1" spread="0.5" treepaths="" crosslinkpaths="" hasBorder="0" isVertical="0" isCentered="1" lineType="0" itemWidth="220" xspace="10" yspace="10" showColumns="0" usingCheckboxes="0" columnString="" oldColumnString="" treemapExpression="" treemapColorExpression="" treemapBorderColorExpression="$Color" treemapColorStart="#fffef9100" treemapColorEnd="#ccd5bf100" treemapDepth="0" attribute="" container="" bins="10" sortAttribute="" sortDirections="0" summaryAttribute="" summaryMethod="" query="" queryLabel="" action="" actionLabel="" fontSize="16" showFilter="0" filterString="" filterName="" tableParent="1770652809" tableFontSize="12" force="" gaudiSize="0" gaudiFontSize="16" roundness="10" grout="10" cameraPosition="5 2.5 -5" cameraDirection="0 0 0" focalLength="0"  />
 </tabs>
 </window>
 </windows>
