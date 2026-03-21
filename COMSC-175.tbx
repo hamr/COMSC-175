@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" ?>
-<tinderbox version="2" revision="15" savedBy="version 11.5.2 b771" uuid="C52D021E-4986-475F-B329-811E8AF165EB" >
+<tinderbox version="2" revision="15" savedBy="version 11.6.0 b779" uuid="C52D021E-4986-475F-B329-811E8AF165EB" >
 <attrib Name="anything" editable="0" visibleInEditor="1" lines="1" default="" >
 <attrib Name="System" parent="anything" editable="0" visibleInEditor="1" lines="1" default="" >
 <attrib Name="AI" parent="System" editable="0" visibleInEditor="1" lines="1" default="" >
@@ -211,6 +211,12 @@
 </attrib>
 <attrib Name="OnAdd" parent="General" editable="1" visibleInEditor="1" lines="1" type="7" default="" >
 </attrib>
+<attrib Name="OnMouseDown" parent="General" editable="1" visibleInEditor="1" lines="1" type="7" default="" >
+</attrib>
+<attrib Name="OnMouseDrag" parent="General" editable="1" visibleInEditor="1" lines="1" type="7" default="" >
+</attrib>
+<attrib Name="OnMouseUp" parent="General" editable="1" visibleInEditor="1" lines="1" type="7" default="" >
+</attrib>
 <attrib Name="OnPaste" parent="General" editable="1" visibleInEditor="1" lines="1" type="7" default="" >
 </attrib>
 <attrib Name="OnRemove" parent="General" editable="1" visibleInEditor="1" lines="1" type="7" default="" >
@@ -369,7 +375,7 @@
 </attrib>
 <attrib Name="HTMLParagraphStart" parent="HTML" editable="1" visibleInEditor="1" lines="1" default="&lt;p&gt;" >
 </attrib>
-<attrib Name="HTMLPreviewCommand" parent="HTML" editable="1" visibleInEditor="1" lines="1" default="" >
+<attrib Name="HTMLPreviewCommand" parent="HTML" editable="1" visibleInEditor="1" lines="1" suggested="CommonMark;Markdown;MultiMarkdown" default="" >
 </attrib>
 <attrib Name="HTMLQuoteHTML" parent="HTML" editable="1" visibleInEditor="1" lines="1" type="4" default="false" >
 </attrib>
@@ -1028,7 +1034,7 @@
 <linkType name="update" visible="1" showLabel="1" required="0" colorString="#000000" style="0" arrowType="0" >
 </linkType>
 </linkTypes>
-<item ID="1770731932" Creator="Robert Hamrick" >
+<item ID="1774014495" Creator="Robert Hamrick" >
 <attribute name="Created" >2026-02-04T13:22:16-07:00</attribute>
 <attribute name="MapScrollX" >0</attribute>
 <attribute name="MapScrollY" >0</attribute>
@@ -1276,17 +1282,20 @@ Storage and database:
 <attribute name="Created" >2026-02-04T20:37:25-07:00</attribute>
 <attribute name="DominantLanguage" >en</attribute>
 <attribute name="Height" >3</attribute>
-<attribute name="Modified" >2026-02-04T20:40:07-07:00</attribute>
+<attribute name="Modified" >2026-03-17T06:42:03-07:00</attribute>
+<attribute name="NLOrganizations" >XML</attribute>
 <attribute name="Name" >What are web services?</attribute>
-<attribute name="Sentiment" >-0.5000000149</attribute>
-<attribute name="Sentiments" >-0.4;-0.6;-0.4;-0.6</attribute>
+<attribute name="Sentiment" >-0.3333333458</attribute>
+<attribute name="Sentiments" >-0.4;-0.6;-0.6;0;0.2;-0.6</attribute>
 <attribute name="Width" >5</attribute>
 <attribute name="Xpos" >76.5</attribute>
 <attribute name="Ypos" >0</attribute>
-<text >A web service is any piece of software that makes itself available over the internet and uses a standardized format—such as XML, JSON—for the request and response of an application programming interface (API) interaction.
-It is self-describing using an interface definition file.
-And it is discoverable.</text>
-<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC56AgAAKwAAAAEAAAByAgAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzYjYwXHNhNjBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMAoKXGYwXGZzMzIgXGNmMiBBIHdlYiBzZXJ2aWNlIGlzIGFueSBwaWVjZSBvZiBzb2Z0d2FyZSB0aGF0IG1ha2VzIGl0c2VsZiBhdmFpbGFibGUgb3ZlciB0aGUgaW50ZXJuZXQgYW5kIHVzZXMgYSBzdGFuZGFyZGl6ZWQgZm9ybWF0XCc5N3N1Y2ggYXMgWE1MLCBKU09OXCc5N2ZvciB0aGUgcmVxdWVzdCBhbmQgcmVzcG9uc2Ugb2YgYW4gYXBwbGljYXRpb24gcHJvZ3JhbW1pbmcgaW50ZXJmYWNlIChBUEkpIGludGVyYWN0aW9uLlwKSXQgaXMgc2VsZi1kZXNjcmliaW5nIHVzaW5nIGFuIGludGVyZmFjZSBkZWZpbml0aW9uIGZpbGUuXApBbmQgaXQgaXMgZGlzY292ZXJhYmxlLn0BAAAAIwAAAAEAAAAHAAAAVFhULnJ0ZhAAAAAnH4RptgEAAAAAAAAAAAAA</rtfd>
+<text >A web service
+* is any piece of software that makes itself available over the internet
+* uses a standardized format such as XML or JSON for the request and response of an application programming interface (API) interaction
+* is self-describing using an interface definition file
+* s discoverable</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC58AgAAKwAAAAEAAAB0AgAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzbDI4OFxzbG11bHQxXHNiNjBcc2E2MFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwCgpcZjBcZnMzMiBcY2YyIEEgd2ViIHNlcnZpY2VcCiogaXMgYW55IHBpZWNlIG9mIHNvZnR3YXJlIHRoYXQgbWFrZXMgaXRzZWxmIGF2YWlsYWJsZSBvdmVyIHRoZSBpbnRlcm5ldFwKKiB1c2VzIGEgc3RhbmRhcmRpemVkIGZvcm1hdCBzdWNoIGFzIFhNTCBvciBKU09OIGZvciB0aGUgcmVxdWVzdCBhbmQgcmVzcG9uc2Ugb2YgYW4gYXBwbGljYXRpb24gcHJvZ3JhbW1pbmcgaW50ZXJmYWNlIChBUEkpIGludGVyYWN0aW9uXAoqIGlzIHNlbGYtZGVzY3JpYmluZyB1c2luZyBhbiBpbnRlcmZhY2UgZGVmaW5pdGlvbiBmaWxlXAoqIHMgZGlzY292ZXJhYmxlfQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAACtauWm2AQAAAAAAAAAAAAA=</rtfd>
 </item>
 <item ID="1770266418" Creator="Robert Hamrick" proto="Markdown" >
 <attribute name="Created" >2026-02-04T20:40:17-07:00</attribute>
@@ -1326,23 +1335,24 @@ AWS services work together like building blocks.
 <attribute name="Created" >2026-02-04T20:43:52-07:00</attribute>
 <attribute name="DominantLanguage" >en</attribute>
 <attribute name="Height" >3</attribute>
-<attribute name="Modified" >2026-02-04T20:48:58-07:00</attribute>
+<attribute name="Modified" >2026-03-17T06:43:31-07:00</attribute>
 <attribute name="NLOrganizations" >AWS;ECS;Elastic Container Service</attribute>
 <attribute name="Name" >Choosing a service</attribute>
-<attribute name="Sentiment" >-0.4888888978</attribute>
-<attribute name="Sentiments" >-0.6;-0.8;-0.8;0.2;0.4;-0.4;-0.8;-0.8;-0.8</attribute>
+<attribute name="Sentiment" >-0.5200000077</attribute>
+<attribute name="Sentiments" >-0.6;-0.4;-0.8;-0.8;0;0.4;-0.4;-0.8;-1;-0.8</attribute>
 <attribute name="Width" >5</attribute>
 <attribute name="Xpos" >90</attribute>
 <attribute name="Ypos" >0</attribute>
-<text >EC2: compute resources and infrastructure
-Lambda: run code without managing or provisioning servers
-Elastic Beanstalk: provision service that automatically deploys and scales your web applications for you
-Lightsail: platform for simple web applications
-Batch: batch workloads
-Outposts: use AWS infrastructure in your on-premises datacenter
-Elastic Container Service (ECS), Elastic Kubernetes Service (EKS), AWS Margate: containers of microservices architecture
-Vmware Cloud: migrate on-prem to AWS</text>
-<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC47AwAAKwAAAAEAAAAzAwAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzYjYwXHNhNjBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMAoKXGYwXGZzMzIgXGNmMiBFQzI6IGNvbXB1dGUgcmVzb3VyY2VzIGFuZCBpbmZyYXN0cnVjdHVyZVwKTGFtYmRhOiBydW4gY29kZSB3aXRob3V0IG1hbmFnaW5nIG9yIHByb3Zpc2lvbmluZyBzZXJ2ZXJzXApFbGFzdGljIEJlYW5zdGFsazogcHJvdmlzaW9uIHNlcnZpY2UgdGhhdCBhdXRvbWF0aWNhbGx5IGRlcGxveXMgYW5kIHNjYWxlcyB5b3VyIHdlYiBhcHBsaWNhdGlvbnMgZm9yIHlvdVwKTGlnaHRzYWlsOiBwbGF0Zm9ybSBmb3Igc2ltcGxlIHdlYiBhcHBsaWNhdGlvbnNcCkJhdGNoOiBiYXRjaCB3b3JrbG9hZHNcCk91dHBvc3RzOiB1c2UgQVdTIGluZnJhc3RydWN0dXJlIGluIHlvdXIgb24tcHJlbWlzZXMgZGF0YWNlbnRlclwKRWxhc3RpYyBDb250YWluZXIgU2VydmljZSAoRUNTKSwgRWxhc3RpYyBLdWJlcm5ldGVzIFNlcnZpY2UgKEVLUyksIEFXUyBNYXJnYXRlOiBjb250YWluZXJzIG9mIG1pY3Jvc2VydmljZXMgYXJjaGl0ZWN0dXJlXApWbXdhcmUgQ2xvdWQ6IG1pZ3JhdGUgb24tcHJlbSB0byBBV1N9AQAAACMAAAABAAAABwAAAFRYVC5ydGYQAAAAOiGEabYBAAAAAAAAAAAAAA==</rtfd>
+<text >Examples:
+* EC2: compute resources and infrastructure
+* Lambda: run code without managing or provisioning servers
+* Elastic Beanstalk: provision service that automatically deploys and scales your web applications for you
+* Lightsail: platform for simple web applications
+* Batch: batch workloads
+* Outposts: use AWS infrastructure in your on-premises datacenter
+* Elastic Container Service (ECS), Elastic Kubernetes Service (EKS), AWS Margate: containers of microservices architecture
+* Vmware Cloud: migrate on-prem to AWS</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC5kAwAAKwAAAAEAAABcAwAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzbDI4OFxzbG11bHQxXHNiNjBcc2E2MFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwCgpcZjBcZnMzMiBcY2YyIEV4YW1wbGVzOlwKKiBFQzI6IGNvbXB1dGUgcmVzb3VyY2VzIGFuZCBpbmZyYXN0cnVjdHVyZVwKKiBMYW1iZGE6IHJ1biBjb2RlIHdpdGhvdXQgbWFuYWdpbmcgb3IgcHJvdmlzaW9uaW5nIHNlcnZlcnNcCiogRWxhc3RpYyBCZWFuc3RhbGs6IHByb3Zpc2lvbiBzZXJ2aWNlIHRoYXQgYXV0b21hdGljYWxseSBkZXBsb3lzIGFuZCBzY2FsZXMgeW91ciB3ZWIgYXBwbGljYXRpb25zIGZvciB5b3VcCiogTGlnaHRzYWlsOiBwbGF0Zm9ybSBmb3Igc2ltcGxlIHdlYiBhcHBsaWNhdGlvbnNcCiogQmF0Y2g6IGJhdGNoIHdvcmtsb2Fkc1wKKiBPdXRwb3N0czogdXNlIEFXUyBpbmZyYXN0cnVjdHVyZSBpbiB5b3VyIG9uLXByZW1pc2VzIGRhdGFjZW50ZXJcCiogRWxhc3RpYyBDb250YWluZXIgU2VydmljZSAoRUNTKSwgRWxhc3RpYyBLdWJlcm5ldGVzIFNlcnZpY2UgKEVLUyksIEFXUyBNYXJnYXRlOiBjb250YWluZXJzIG9mIG1pY3Jvc2VydmljZXMgYXJjaGl0ZWN0dXJlXAoqIFZtd2FyZSBDbG91ZDogbWlncmF0ZSBvbi1wcmVtIHRvIEFXU30BAAAAIwAAAAEAAAAHAAAAVFhULnJ0ZhAAAACDWrlptgEAAAAAAAAAAAAA</rtfd>
 </item>
 <item ID="1770266979" Creator="Robert Hamrick" proto="Markdown" >
 <attribute name="Created" >2026-02-04T20:49:38-07:00</attribute>
@@ -1365,60 +1375,36 @@ Vmware Cloud: migrate on-prem to AWS</text>
 <attribute name="Created" >2026-02-04T19:41:11-07:00</attribute>
 <attribute name="DominantLanguage" >en</attribute>
 <attribute name="Height" >3</attribute>
-<attribute name="Modified" >2026-02-04T20:56:32-07:00</attribute>
-<attribute name="NLOrganizations" >CAF</attribute>
+<attribute name="Modified" >2026-03-17T06:48:25-07:00</attribute>
+<attribute name="NLNames" >Data</attribute>
+<attribute name="NLOrganizations" >AWS CAF;License</attribute>
 <attribute name="Name" >1.4 Moving to the AWS Cloud</attribute>
-<attribute name="Sentiment" >-0.6000000089</attribute>
-<attribute name="Sentiments" >-0.8;-0.8;-0.4;-0.2;-0.8</attribute>
+<attribute name="Sentiment" >-0.7090909129</attribute>
+<attribute name="Sentiments" >-0.8;-0.8;-0.6;-0.8;-1;-1;-1;-0.4;0.6;-1;-1</attribute>
 <attribute name="Width" >5</attribute>
 <attribute name="Xpos" >69</attribute>
 <attribute name="Ypos" >0</attribute>
-<text >AWS Cloud Adoption Framework (AWS CAF)
+<text >AWS Cloud Adoption Framework (AWS CAF): alignment of people, processes, technology
 
-alignment of people, processes, technology
+organized into six perspectives (areas of guidance), sets of capabilities
 
-organized into six perspectives (areas of guidance)
+Perspectives with focus on business capabilities:
 
-perspectives consist of sets of capabilities
+* **Business**: IT finance, IT strategy, benefits realization, benefits risk management
+
+* **People**: resource management, incentive management, career management, training management, organizational change management
+
+* **Governance**: Portfolio management, Program and project management, Business performance measurement, License management
+
+Perspectives with focus on technical capabilities:
+
+* **Platform**: compute provisioning, network provisioning, storage provisioning, database provisioning, systems and solution architecture, application development
+
+* **Security**: Identity and access management, Detective control, Infrastructure security, Data protection, Incident response
+
+* **Operations**: Service monitoring, Application performance monitoring, Resource inventory management, Release management/change management, Reporting and analytics, Business continuity/Disaster recovery, IT service catalog.
 </text>
-<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC4rAgAAKwAAAAEAAAAjAgAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHg1NDBcdHgxMDgwXHR4MTYyMFx0eDIxNjBcdHgyNzAwXHR4MzI0MFx0eDM3ODBcdHg0MzIwXHNsMjg4XHNsbXVsdDFcc2I0MFxzYTQwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczMyIFxjZjIgQVdTIENsb3VkIEFkb3B0aW9uIEZyYW1ld29yayAoQVdTIENBRilcClwKYWxpZ25tZW50IG9mIHBlb3BsZSwgcHJvY2Vzc2VzLCB0ZWNobm9sb2d5XApcCm9yZ2FuaXplZCBpbnRvIHNpeCBwZXJzcGVjdGl2ZXMgKGFyZWFzIG9mIGd1aWRhbmNlKVwKXApwZXJzcGVjdGl2ZXMgY29uc2lzdCBvZiBzZXRzIG9mIGNhcGFiaWxpdGllc1wKfQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAAAAjhGm2AQAAAAAAAAAAAAA=</rtfd>
-<item ID="1770267395" Creator="Robert Hamrick" proto="Markdown" >
-<attribute name="Created" >2026-02-04T20:56:34-07:00</attribute>
-<attribute name="DominantLanguage" >en</attribute>
-<attribute name="Height" >3</attribute>
-<attribute name="Modified" >2026-02-04T21:07:27-07:00</attribute>
-<attribute name="NLNames" >Data;Database</attribute>
-<attribute name="NLOrganizations" >License</attribute>
-<attribute name="Name" >Six core perspectives</attribute>
-<attribute name="ScreenHeight" >-106</attribute>
-<attribute name="Sentiment" >-0.4133333365</attribute>
-<attribute name="Sentiments" >0.2;-0.6;-0.6;-0.6;0.4;-0.2;-0.2;-0.4;0.6;-1;-1;-1;0.2;-1;-1</attribute>
-<attribute name="Width" >5</attribute>
-<attribute name="Xpos" >74.5</attribute>
-<attribute name="Ypos" >0</attribute>
-<text >Focus on business capabilities:
-* Business
-* People
-* Governance
-
-Focus on technical capabilities:
-* Platform
-* Security
-* Operations
-
-Business perspective: IT finance, IT strategy, benefits realization, benefits risk management
-
-People perspective: resource management, incentive management, career management, training management, organizational change management
-
-Governance perspective: Portfolio management, Program and project management, Business performance measurement, License management
-
-Platform perspective: Compute provisioning, Network provisioning, Storage provisioning, Database provisioning, Systems and solution architecture, Application development
-
-Security perspective:  Identity and access management, Detective control, Infrastructure security, Data protection, Incident response
-
-Operations perspective: Service monitoring, Application performance monitoring, Resource inventory management, Release management/change management, Reporting and analytics, Business continuity/Disaster recovery, IT service catalog.</text>
-<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC6PBQAAKwAAAAEAAACHBQAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHg1NDBcdHgxMDgwXHR4MTYyMFx0eDIxNjBcdHgyNzAwXHR4MzI0MFx0eDM3ODBcdHg0MzIwXHNsMjg4XHNsbXVsdDFcc2I0MFxzYTQwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczMyIFxjZjIgRm9jdXMgb24gYnVzaW5lc3MgY2FwYWJpbGl0aWVzOlwKKiBCdXNpbmVzc1wKKiBQZW9wbGVcCiogR292ZXJuYW5jZVwKXApGb2N1cyBvbiB0ZWNobmljYWwgY2FwYWJpbGl0aWVzOlwKKiBQbGF0Zm9ybVwKKiBTZWN1cml0eVwKKiBPcGVyYXRpb25zXApcCkJ1c2luZXNzIHBlcnNwZWN0aXZlOiBJVCBmaW5hbmNlLCBJVCBzdHJhdGVneSwgYmVuZWZpdHMgcmVhbGl6YXRpb24sIGJlbmVmaXRzIHJpc2sgbWFuYWdlbWVudFwKXApQZW9wbGUgcGVyc3BlY3RpdmU6IHJlc291cmNlIG1hbmFnZW1lbnQsIGluY2VudGl2ZSBtYW5hZ2VtZW50LCBjYXJlZXIgbWFuYWdlbWVudCwgdHJhaW5pbmcgbWFuYWdlbWVudCwgb3JnYW5pemF0aW9uYWwgY2hhbmdlIG1hbmFnZW1lbnRcClwKR292ZXJuYW5jZSBwZXJzcGVjdGl2ZTogUG9ydGZvbGlvIG1hbmFnZW1lbnQsIFByb2dyYW0gYW5kIHByb2plY3QgbWFuYWdlbWVudCwgQnVzaW5lc3MgcGVyZm9ybWFuY2UgbWVhc3VyZW1lbnQsIExpY2Vuc2UgbWFuYWdlbWVudFwKXApQbGF0Zm9ybSBwZXJzcGVjdGl2ZTogQ29tcHV0ZSBwcm92aXNpb25pbmcsIE5ldHdvcmsgcHJvdmlzaW9uaW5nLCBTdG9yYWdlIHByb3Zpc2lvbmluZywgRGF0YWJhc2UgcHJvdmlzaW9uaW5nLCBTeXN0ZW1zIGFuZCBzb2x1dGlvbiBhcmNoaXRlY3R1cmUsIEFwcGxpY2F0aW9uIGRldmVsb3BtZW50XApcClNlY3VyaXR5IHBlcnNwZWN0aXZlOiAgSWRlbnRpdHkgYW5kIGFjY2VzcyBtYW5hZ2VtZW50LCBEZXRlY3RpdmUgY29udHJvbCwgSW5mcmFzdHJ1Y3R1cmUgc2VjdXJpdHksIERhdGEgcHJvdGVjdGlvbiwgSW5jaWRlbnQgcmVzcG9uc2VcClwKT3BlcmF0aW9ucyBwZXJzcGVjdGl2ZTogU2VydmljZSBtb25pdG9yaW5nLCBBcHBsaWNhdGlvbiBwZXJmb3JtYW5jZSBtb25pdG9yaW5nLCBSZXNvdXJjZSBpbnZlbnRvcnkgbWFuYWdlbWVudCwgUmVsZWFzZSBtYW5hZ2VtZW50L2NoYW5nZSBtYW5hZ2VtZW50LCBSZXBvcnRpbmcgYW5kIGFuYWx5dGljcywgQnVzaW5lc3MgY29udGludWl0eS9EaXNhc3RlciByZWNvdmVyeSwgSVQgc2VydmljZSBjYXRhbG9nLn0BAAAAIwAAAAEAAAAHAAAAVFhULnJ0ZhAAAACPJYRptgEAAAAAAAAAAAAA</rtfd>
-</item>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC7pBQAAKwAAAAEAAADhBQAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHg1NDBcdHgxMDgwXHR4MTYyMFx0eDIxNjBcdHgyNzAwXHR4MzI0MFx0eDM3ODBcdHg0MzIwXHNsMjg4XHNsbXVsdDFcc2I0MFxzYTQwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczMyIFxjZjIgQVdTIENsb3VkIEFkb3B0aW9uIEZyYW1ld29yayAoQVdTIENBRik6IGFsaWdubWVudCBvZiBwZW9wbGUsIHByb2Nlc3NlcywgdGVjaG5vbG9neVwKXApvcmdhbml6ZWQgaW50byBzaXggcGVyc3BlY3RpdmVzIChhcmVhcyBvZiBndWlkYW5jZSksIHNldHMgb2YgY2FwYWJpbGl0aWVzXApcClBlcnNwZWN0aXZlcyB3aXRoIGZvY3VzIG9uIGJ1c2luZXNzIGNhcGFiaWxpdGllczpcClwKKiAqKkJ1c2luZXNzKio6IElUIGZpbmFuY2UsIElUIHN0cmF0ZWd5LCBiZW5lZml0cyByZWFsaXphdGlvbiwgYmVuZWZpdHMgcmlzayBtYW5hZ2VtZW50XApcCiogKipQZW9wbGUqKjogcmVzb3VyY2UgbWFuYWdlbWVudCwgaW5jZW50aXZlIG1hbmFnZW1lbnQsIGNhcmVlciBtYW5hZ2VtZW50LCB0cmFpbmluZyBtYW5hZ2VtZW50LCBvcmdhbml6YXRpb25hbCBjaGFuZ2UgbWFuYWdlbWVudFwKXAoqICoqR292ZXJuYW5jZSoqOiBQb3J0Zm9saW8gbWFuYWdlbWVudCwgUHJvZ3JhbSBhbmQgcHJvamVjdCBtYW5hZ2VtZW50LCBCdXNpbmVzcyBwZXJmb3JtYW5jZSBtZWFzdXJlbWVudCwgTGljZW5zZSBtYW5hZ2VtZW50XApcClBlcnNwZWN0aXZlcyB3aXRoIGZvY3VzIG9uIHRlY2huaWNhbCBjYXBhYmlsaXRpZXM6XApcCiogKipQbGF0Zm9ybSoqOiBjb21wdXRlIHByb3Zpc2lvbmluZywgbmV0d29yayBwcm92aXNpb25pbmcsIHN0b3JhZ2UgcHJvdmlzaW9uaW5nLCBkYXRhYmFzZSBwcm92aXNpb25pbmcsIHN5c3RlbXMgYW5kIHNvbHV0aW9uIGFyY2hpdGVjdHVyZSwgYXBwbGljYXRpb24gZGV2ZWxvcG1lbnRcClwKKiAqKlNlY3VyaXR5Kio6IElkZW50aXR5IGFuZCBhY2Nlc3MgbWFuYWdlbWVudCwgRGV0ZWN0aXZlIGNvbnRyb2wsIEluZnJhc3RydWN0dXJlIHNlY3VyaXR5LCBEYXRhIHByb3RlY3Rpb24sIEluY2lkZW50IHJlc3BvbnNlXApcCiogKipPcGVyYXRpb25zKio6IFNlcnZpY2UgbW9uaXRvcmluZywgQXBwbGljYXRpb24gcGVyZm9ybWFuY2UgbW9uaXRvcmluZywgUmVzb3VyY2UgaW52ZW50b3J5IG1hbmFnZW1lbnQsIFJlbGVhc2UgbWFuYWdlbWVudC9jaGFuZ2UgbWFuYWdlbWVudCwgUmVwb3J0aW5nIGFuZCBhbmFseXRpY3MsIEJ1c2luZXNzIGNvbnRpbnVpdHkvRGlzYXN0ZXIgcmVjb3ZlcnksIElUIHNlcnZpY2UgY2F0YWxvZy5cCn0BAAAAIwAAAAEAAAAHAAAAVFhULnJ0ZhAAAACpW7lptgEAAAAAAAAAAAAA</rtfd>
 </item>
 </item>
 <item ID="1770349850" Creator="Robert Hamrick" proto="Module" >
@@ -1557,30 +1543,35 @@ Case severity and response times:
 <attribute name="Created" >2026-02-06T07:19:09-07:00</attribute>
 <attribute name="DominantLanguage" >en</attribute>
 <attribute name="Height" >3</attribute>
-<attribute name="Modified" >2026-02-06T07:19:39-07:00</attribute>
+<attribute name="Modified" >2026-03-17T06:50:06-07:00</attribute>
 <attribute name="NLNames" >OS;RIs</attribute>
 <attribute name="NLOrganizations" >ElastiCache</attribute>
 <attribute name="Name" >re reserved instances</attribute>
-<attribute name="Sentiment" >-0.4133333445</attribute>
-<attribute name="Sentiments" >-0.6;-0.6;1;-0.6;-0.4;0.8;0;-0.8;-0.8;-0.8;-1;-0.6;-0.6;-0.4;-0.8</attribute>
+<attribute name="Sentiment" >-0.4133333435</attribute>
+<attribute name="Sentiments" >-0.6;-0.6;1;-0.4;-0.4;0.8;-0.4;-0.8;-0.8;-0.8;-1;-0.6;-0.6;-0.2;-0.8</attribute>
 <attribute name="Width" >5</attribute>
 <attribute name="Xpos" >66.5</attribute>
 <attribute name="Ypos" >0</attribute>
 <text >1. Offering Classes (Flexibility)
-Standard Reserved Instances: Offer the highest savings for fixed, predictable workloads. You commit to a specific instance family, OS, tenancy, and region, with limited flexibility, though some size flexibility exists within the family.
-Convertible Reserved Instances: Offer lower savings than Standard but allow you to exchange them for different Convertible RIs with different attributes (family, OS, etc.), making them great for changing needs.
+
+    * Standard Reserved Instances: Offer the highest savings for fixed, predictable workloads. You commit to a specific instance family, OS, tenancy, and region, with limited flexibility, though some size flexibility exists within the family.
+
+    * Convertible Reserved Instances: Offer lower savings than Standard but allow you to exchange them for different Convertible RIs with different attributes (family, OS, etc.), making them great for changing needs.
+
 2. Instance Scope (Capacity)
-Regional RIs: Provide capacity in any AZ within a region, offering greater flexibility.
-Zonal RIs: Reserved for a specific AZ, useful for guaranteed capacity in that location.
+    * Regional RIs: Provide capacity in any AZ within a region, offering greater flexibility.
+    * Zonal RIs: Reserved for a specific AZ, useful for guaranteed capacity in that location.
+
 3. Payment Options (Discounts)
-All Upfront (AURI): Largest discount, paid entirely at purchase.
-Partial Upfront (PURI): Smaller upfront payment, discounted hourly rate.
-No Upfront (NURI): No initial cost, just a discounted hourly rate (smallest discount).
+    * All Upfront (AURI): Largest discount, paid entirely at purchase.
+    * Partial Upfront (PURI): Smaller upfront payment, discounted hourly rate.
+    * No Upfront (NURI): No initial cost, just a discounted hourly rate (smallest discount).
+
 4. Other Key Considerations
-Term: Available in 1-year or 3-year commitments.
-Reserved Instance Marketplace: For Standard RIs, you can buy/sell unused reservations on the marketplace.
-Services: Available for EC2, RDS, OpenSearch, ElastiCache, and more.</text>
-<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC76BQAAKwAAAAEAAADyBQAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzYjYwXHNhNjBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMAoKXGYwXGZzMzIgXGNmMiAxLiBPZmZlcmluZyBDbGFzc2VzIChGbGV4aWJpbGl0eSlcClN0YW5kYXJkIFJlc2VydmVkIEluc3RhbmNlczogT2ZmZXIgdGhlIGhpZ2hlc3Qgc2F2aW5ncyBmb3IgZml4ZWQsIHByZWRpY3RhYmxlIHdvcmtsb2Fkcy4gWW91IGNvbW1pdCB0byBhIHNwZWNpZmljIGluc3RhbmNlIGZhbWlseSwgT1MsIHRlbmFuY3ksIGFuZCByZWdpb24sIHdpdGggbGltaXRlZCBmbGV4aWJpbGl0eSwgdGhvdWdoIHNvbWUgc2l6ZSBmbGV4aWJpbGl0eSBleGlzdHMgd2l0aGluIHRoZSBmYW1pbHkuXApDb252ZXJ0aWJsZSBSZXNlcnZlZCBJbnN0YW5jZXM6IE9mZmVyIGxvd2VyIHNhdmluZ3MgdGhhbiBTdGFuZGFyZCBidXQgYWxsb3cgeW91IHRvIGV4Y2hhbmdlIHRoZW0gZm9yIGRpZmZlcmVudCBDb252ZXJ0aWJsZSBSSXMgd2l0aCBkaWZmZXJlbnQgYXR0cmlidXRlcyAoZmFtaWx5LCBPUywgZXRjLiksIG1ha2luZyB0aGVtIGdyZWF0IGZvciBjaGFuZ2luZyBuZWVkcy5cCjIuIEluc3RhbmNlIFNjb3BlIChDYXBhY2l0eSlcClJlZ2lvbmFsIFJJczogUHJvdmlkZSBjYXBhY2l0eSBpbiBhbnkgQVogd2l0aGluIGEgcmVnaW9uLCBvZmZlcmluZyBncmVhdGVyIGZsZXhpYmlsaXR5LlwKWm9uYWwgUklzOiBSZXNlcnZlZCBmb3IgYSBzcGVjaWZpYyBBWiwgdXNlZnVsIGZvciBndWFyYW50ZWVkIGNhcGFjaXR5IGluIHRoYXQgbG9jYXRpb24uXAozLiBQYXltZW50IE9wdGlvbnMgKERpc2NvdW50cylcCkFsbCBVcGZyb250IChBVVJJKTogTGFyZ2VzdCBkaXNjb3VudCwgcGFpZCBlbnRpcmVseSBhdCBwdXJjaGFzZS5cClBhcnRpYWwgVXBmcm9udCAoUFVSSSk6IFNtYWxsZXIgdXBmcm9udCBwYXltZW50LCBkaXNjb3VudGVkIGhvdXJseSByYXRlLlwKTm8gVXBmcm9udCAoTlVSSSk6IE5vIGluaXRpYWwgY29zdCwganVzdCBhIGRpc2NvdW50ZWQgaG91cmx5IHJhdGUgKHNtYWxsZXN0IGRpc2NvdW50KS5cCjQuIE90aGVyIEtleSBDb25zaWRlcmF0aW9uc1wKVGVybTogQXZhaWxhYmxlIGluIDEteWVhciBvciAzLXllYXIgY29tbWl0bWVudHMuXApSZXNlcnZlZCBJbnN0YW5jZSBNYXJrZXRwbGFjZTogRm9yIFN0YW5kYXJkIFJJcywgeW91IGNhbiBidXkvc2VsbCB1bnVzZWQgcmVzZXJ2YXRpb25zIG9uIHRoZSBtYXJrZXRwbGFjZS5cClNlcnZpY2VzOiBBdmFpbGFibGUgZm9yIEVDMiwgUkRTLCBPcGVuU2VhcmNoLCBFbGFzdGlDYWNoZSwgYW5kIG1vcmUufQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAAIsGhmm2AQAAAAAAAAAAAAA=</rtfd>
+    * Term: Available in 1-year or 3-year commitments.
+    * Reserved Instance Marketplace: For Standard RIs, you can buy/sell unused reservations on the marketplace.
+    * Services: Available for EC2, RDS, OpenSearch, ElastiCache, and more.</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC5OBgAAKwAAAAEAAABGBgAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzbDI4OFxzbG11bHQxXHNiNjBcc2E2MFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwCgpcZjBcZnMzMiBcY2YyIDEuIE9mZmVyaW5nIENsYXNzZXMgKEZsZXhpYmlsaXR5KVwKXAogICAgKiBTdGFuZGFyZCBSZXNlcnZlZCBJbnN0YW5jZXM6IE9mZmVyIHRoZSBoaWdoZXN0IHNhdmluZ3MgZm9yIGZpeGVkLCBwcmVkaWN0YWJsZSB3b3JrbG9hZHMuIFlvdSBjb21taXQgdG8gYSBzcGVjaWZpYyBpbnN0YW5jZSBmYW1pbHksIE9TLCB0ZW5hbmN5LCBhbmQgcmVnaW9uLCB3aXRoIGxpbWl0ZWQgZmxleGliaWxpdHksIHRob3VnaCBzb21lIHNpemUgZmxleGliaWxpdHkgZXhpc3RzIHdpdGhpbiB0aGUgZmFtaWx5LlwKXAogICAgKiBDb252ZXJ0aWJsZSBSZXNlcnZlZCBJbnN0YW5jZXM6IE9mZmVyIGxvd2VyIHNhdmluZ3MgdGhhbiBTdGFuZGFyZCBidXQgYWxsb3cgeW91IHRvIGV4Y2hhbmdlIHRoZW0gZm9yIGRpZmZlcmVudCBDb252ZXJ0aWJsZSBSSXMgd2l0aCBkaWZmZXJlbnQgYXR0cmlidXRlcyAoZmFtaWx5LCBPUywgZXRjLiksIG1ha2luZyB0aGVtIGdyZWF0IGZvciBjaGFuZ2luZyBuZWVkcy5cClwKMi4gSW5zdGFuY2UgU2NvcGUgKENhcGFjaXR5KVwKICAgICogUmVnaW9uYWwgUklzOiBQcm92aWRlIGNhcGFjaXR5IGluIGFueSBBWiB3aXRoaW4gYSByZWdpb24sIG9mZmVyaW5nIGdyZWF0ZXIgZmxleGliaWxpdHkuXAogICAgKiBab25hbCBSSXM6IFJlc2VydmVkIGZvciBhIHNwZWNpZmljIEFaLCB1c2VmdWwgZm9yIGd1YXJhbnRlZWQgY2FwYWNpdHkgaW4gdGhhdCBsb2NhdGlvbi5cClwKMy4gUGF5bWVudCBPcHRpb25zIChEaXNjb3VudHMpXAogICAgKiBBbGwgVXBmcm9udCAoQVVSSSk6IExhcmdlc3QgZGlzY291bnQsIHBhaWQgZW50aXJlbHkgYXQgcHVyY2hhc2UuXAogICAgKiBQYXJ0aWFsIFVwZnJvbnQgKFBVUkkpOiBTbWFsbGVyIHVwZnJvbnQgcGF5bWVudCwgZGlzY291bnRlZCBob3VybHkgcmF0ZS5cCiAgICAqIE5vIFVwZnJvbnQgKE5VUkkpOiBObyBpbml0aWFsIGNvc3QsIGp1c3QgYSBkaXNjb3VudGVkIGhvdXJseSByYXRlIChzbWFsbGVzdCBkaXNjb3VudCkuXApcCjQuIE90aGVyIEtleSBDb25zaWRlcmF0aW9uc1wKICAgICogVGVybTogQXZhaWxhYmxlIGluIDEteWVhciBvciAzLXllYXIgY29tbWl0bWVudHMuXAogICAgKiBSZXNlcnZlZCBJbnN0YW5jZSBNYXJrZXRwbGFjZTogRm9yIFN0YW5kYXJkIFJJcywgeW91IGNhbiBidXkvc2VsbCB1bnVzZWQgcmVzZXJ2YXRpb25zIG9uIHRoZSBtYXJrZXRwbGFjZS5cCiAgICAqIFNlcnZpY2VzOiBBdmFpbGFibGUgZm9yIEVDMiwgUkRTLCBPcGVuU2VhcmNoLCBFbGFzdGlDYWNoZSwgYW5kIG1vcmUufQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAAA5cuWm2AQAAAAAAAAAAAAA=</rtfd>
 </item>
 <item ID="1770391284" Creator="Robert Hamrick" proto="Markdown" >
 <attribute name="Created" >2026-02-06T07:21:23-07:00</attribute>
@@ -2092,10 +2083,10 @@ AWS Artifact: on-demand downloads of security and compliance documents
 <attribute name="DominantLanguage" >en</attribute>
 <attribute name="Height" >3</attribute>
 <attribute name="Modified" >2026-02-16T11:35:12-07:00</attribute>
-<attribute name="NLOrganizations" >AWS APIs;AWS Management Console;IAM Users</attribute>
+<attribute name="NLOrganizations" >AWS APIs;AWS Management Console;IAM Users;Lab</attribute>
 <attribute name="Name" >Lab 1.  Introduction to AWS IAM</attribute>
-<attribute name="Sentiment" >-0.2909090925</attribute>
-<attribute name="Sentiments" >-0.6;0.2;-0.2;-0.8;0.6;-0.4;0;-0.8;0.6;-0.8;-1</attribute>
+<attribute name="Sentiment" >-0.2545454543</attribute>
+<attribute name="Sentiments" >-0.2;0.2;-0.2;-0.8;0.6;-0.4;0;-0.8;0.6;-0.8;-1</attribute>
 <attribute name="Width" >5</attribute>
 <attribute name="Xpos" >86.5</attribute>
 <attribute name="Ypos" >0</attribute>
@@ -2384,7 +2375,7 @@ In this task, you will test the permissions of each IAM User.
 <attribute name="Created" >2026-02-08T16:38:05-07:00</attribute>
 <attribute name="DominantLanguage" >en</attribute>
 <attribute name="Height" >3</attribute>
-<attribute name="Modified" >2026-02-10T06:11:14-07:00</attribute>
+<attribute name="Modified" >2026-03-17T07:27:08-07:00</attribute>
 <attribute name="NLNames" >OSI model</attribute>
 <attribute name="Name" >5.1 Networking Basics</attribute>
 <attribute name="Sentiment" >-0.5000000199</attribute>
@@ -2392,13 +2383,13 @@ In this task, you will test the permissions of each IAM User.
 <attribute name="Width" >5</attribute>
 <attribute name="Xpos" >52.5</attribute>
 <attribute name="Ypos" >0</attribute>
-<text >Introduced:
+<text >Basics:
 * IPv4
 * IPv6
 * CIDR
 * OSI model
 </text>
-<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC6gAQAAKwAAAAEAAACYAQAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHg1NDBcdHgxMDgwXHR4MTYyMFx0eDIxNjBcdHgyNzAwXHR4MzI0MFx0eDM3ODBcdHg0MzIwXHNsMjg4XHNsbXVsdDFcc2I0MFxzYTQwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczMyIFxjZjIgSW50cm9kdWNlZDpcCiogSVB2NFwKKiBJUHY2XAoqIENJRFJcCiogT1NJIG1vZGVsXAp9AQAAACMAAAABAAAABwAAAFRYVC5ydGYQAAAAgjyLabYBAAAAAAAAAAAAAA==</rtfd>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC6cAQAAKwAAAAEAAACUAQAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHg1NDBcdHgxMDgwXHR4MTYyMFx0eDIxNjBcdHgyNzAwXHR4MzI0MFx0eDM3ODBcdHg0MzIwXHNsMjg4XHNsbXVsdDFcc2I0MFxzYTQwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczMyIFxjZjIgQmFzaWNzOlwKKiBJUHY0XAoqIElQdjZcCiogQ0lEUlwKKiBPU0kgbW9kZWxcCn0BAAAAIwAAAAEAAAAHAAAAVFhULnJ0ZhAAAAC8ZLlptgEAAAAAAAAAAAAA</rtfd>
 </item>
 <item ID="1770732702" Creator="Robert Hamrick" proto="Markdown" >
 <attribute name="Created" >2026-02-10T06:11:41-07:00</attribute>
@@ -2774,11 +2765,11 @@ The `lab-subnet-private1-us-east-1a` private subnet has a CIDR of `10.0.1.0/24`,
 <attribute name="Created" >2026-02-22T14:27:57-07:00</attribute>
 <attribute name="DominantLanguage" >en</attribute>
 <attribute name="Height" >3</attribute>
-<attribute name="Modified" >2026-02-22T14:55:36-07:00</attribute>
+<attribute name="Modified" >2026-03-18T05:40:42-07:00</attribute>
 <attribute name="NLOrganizations" >IP;NAT Gateway;Public Subnets</attribute>
 <attribute name="Name" >Lab 2 Task 2: Create Additional Subnets</attribute>
-<attribute name="Sentiment" >-0.500000011</attribute>
-<attribute name="Sentiments" >-0.8;0.2;0;-0.6;-0.6;-0.6;-0.6;-0.8;-0.8;-0.8;-0.2;-0.4;0.4;0.4;-0.8;-0.8;-0.8;0;-0.6;-0.8;-0.8;0;-0.4;-0.2;-0.4;-0.8;-0.6;-0.6;-0.4;-0.6;-0.8;-0.8;-0.2;-0.2;-0.6;-1;-0.6;-0.8;-0.8;-0.6;0;-0.8</attribute>
+<attribute name="Sentiment" >-0.4711111211</attribute>
+<attribute name="Sentiments" >-0.8;0.2;0;-0.4;-0.2;-0.6;-0.6;-0.8;-0.8;-0.8;-0.4;0;0;0.4;0.4;-0.8;-0.8;-0.8;0;-0.6;-0.8;-0.8;-0.6;-0.4;0;-0.4;-0.2;-0.4;-0.8;-0.6;-0.6;-0.4;-0.6;-0.8;-0.8;-0.2;-0.2;-0.6;-1;-0.6;-0.8;-0.8;-0.6;0;-0.8</attribute>
 <attribute name="Width" >5</attribute>
 <attribute name="Xpos" >102</attribute>
 <attribute name="Ypos" >0</attribute>
@@ -2786,18 +2777,21 @@ The `lab-subnet-private1-us-east-1a` private subnet has a CIDR of `10.0.1.0/24`,
 
 After creating a VPC as you have already done, you can still configure it further, for example, by adding more subnets. Each subnet you create resides entirely within one Availability Zone. 
 
-1. In the left navigation pane, choose Subnets.  First, you will create a second public subnet.
+1. In the left navigation pane, choose Subnets.
 
-2. Choose Create subnet then configure:
+2. Create a second public subnet:  choose Create subnet then configure:
     * VPC ID:  lab-vpc (select from the menu).
     * Subnet name: `lab-subnet-public2`
     * Availability Zone: Select the second Availability Zone (for example, us-east-1b)
     * IPv4 CIDR block: `10.0.2.0/24`
+
     The subnet will have all IP addresses starting with `10.0.2.x`.
 
-3. Choose Create subnet.  The second public subnet was created. You will now create a second private subnet.
+3. Choose Create subnet.
 
-4. Choose Create subnet then configure:
+    The second public subnet was created.
+
+4. Create a second private subnet:  choose Create subnet then configure:
     * VPC ID: `lab-vpc`
     * Subnet name: lab-subnet-private2
     * Availability Zone: Select the second Availability Zone (for example, us-east-1b)
@@ -2809,7 +2803,9 @@ After creating a VPC as you have already done, you can still configure it furthe
 
     You will now configure this new private subnet to route internet-bound traffic to the NAT Gateway so that resources in the second private subnet are able to connect to the Internet, while still keeping the resources private. This is done by configuring a Route Table.
 
-    A route table contains a set of rules, called routes, that are used to determine where network traffic is directed. Each subnet in a VPC must be associated with a route table; the route table controls routing for the subnet.
+    A route table contains a set of rules, called routes, that are used to determine where network traffic is directed.
+    Each subnet in a VPC must be associated with a route table;
+    the route table controls routing for the subnet.
 
 6. In the left navigation pane, choose Route tables.
 
@@ -2853,7 +2849,7 @@ Note: If the newly created routes are not visible, choose refresh button at the 
     Your VPC now has public and private subnets configured in two Availability Zones. The route tables you created in task 1 have also been updated to route network traffic for the two new subnets.
 
 </text>
-<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC40EQAAKwAAAAEAAAAsEQAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7XGYxXGZuaWxcZmNoYXJzZXQwIEFwcGxlQ29sb3JFbW9qaTt9CntcY29sb3J0Ymw7XHJlZDI1NVxncmVlbjI1NVxibHVlMjU1O1xyZWQwXGdyZWVuMFxibHVlMDt9CntcKlxleHBhbmRlZGNvbG9ydGJsOztcY3NwdGhyZWVcYzBcYzBcYzA7fQpccGFyZFx0eDU0MFx0eDEwODBcdHgxNjIwXHR4MjE2MFx0eDI3MDBcdHgzMjQwXHR4Mzc4MFx0eDQzMjBcc2wyODhcc2xtdWx0MVxzYjQwXHNhNDBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMAoKXGYwXGZzMzIgXGNmMiBJbiB0aGlzIHRhc2ssIHlvdSB3aWxsIGNyZWF0ZSB0d28gYWRkaXRpb25hbCBzdWJuZXRzIGZvciB0aGUgVlBDIGluIGEgc2Vjb25kIEF2YWlsYWJpbGl0eSBab25lLiBIYXZpbmcgc3VibmV0cyBpbiBtdWx0aXBsZSBBdmFpbGFiaWxpdHkgWm9uZXMgd2l0aGluIGEgVlBDIGlzIHVzZWZ1bCBmb3IgZGVwbG95aW5nIHNvbHV0aW9ucyB0aGF0IHByb3ZpZGUgSGlnaCBBdmFpbGFiaWxpdHkuIFwKXApBZnRlciBjcmVhdGluZyBhIFZQQyBhcyB5b3UgaGF2ZSBhbHJlYWR5IGRvbmUsIHlvdSBjYW4gc3RpbGwgY29uZmlndXJlIGl0IGZ1cnRoZXIsIGZvciBleGFtcGxlLCBieSBhZGRpbmcgbW9yZSBzdWJuZXRzLiBFYWNoIHN1Ym5ldCB5b3UgY3JlYXRlIHJlc2lkZXMgZW50aXJlbHkgd2l0aGluIG9uZSBBdmFpbGFiaWxpdHkgWm9uZS4gXApcCjEuIEluIHRoZSBsZWZ0IG5hdmlnYXRpb24gcGFuZSwgY2hvb3NlIFN1Ym5ldHMuICBGaXJzdCwgeW91IHdpbGwgY3JlYXRlIGEgc2Vjb25kIHB1YmxpYyBzdWJuZXQuXApcCjIuIENob29zZSBDcmVhdGUgc3VibmV0IHRoZW4gY29uZmlndXJlOlwKICAgICogVlBDIElEOiAgbGFiLXZwYyAoc2VsZWN0IGZyb20gdGhlIG1lbnUpLlwKICAgICogU3VibmV0IG5hbWU6IGBsYWItc3VibmV0LXB1YmxpYzJgXAogICAgKiBBdmFpbGFiaWxpdHkgWm9uZTogU2VsZWN0IHRoZSBzZWNvbmQgQXZhaWxhYmlsaXR5IFpvbmUgKGZvciBleGFtcGxlLCB1cy1lYXN0LTFiKVwKICAgICogSVB2NCBDSURSIGJsb2NrOiBgMTAuMC4yLjAvMjRgXAogICAgVGhlIHN1Ym5ldCB3aWxsIGhhdmUgYWxsIElQIGFkZHJlc3NlcyBzdGFydGluZyB3aXRoIGAxMC4wLjIueGAuXApcCjMuIENob29zZSBDcmVhdGUgc3VibmV0LiAgVGhlIHNlY29uZCBwdWJsaWMgc3VibmV0IHdhcyBjcmVhdGVkLiBZb3Ugd2lsbCBub3cgY3JlYXRlIGEgc2Vjb25kIHByaXZhdGUgc3VibmV0LlwKXAo0LiBDaG9vc2UgQ3JlYXRlIHN1Ym5ldCB0aGVuIGNvbmZpZ3VyZTpcCiAgICAqIFZQQyBJRDogYGxhYi12cGNgXAogICAgKiBTdWJuZXQgbmFtZTogbGFiLXN1Ym5ldC1wcml2YXRlMlwKICAgICogQXZhaWxhYmlsaXR5IFpvbmU6IFNlbGVjdCB0aGUgc2Vjb25kIEF2YWlsYWJpbGl0eSBab25lIChmb3IgZXhhbXBsZSwgdXMtZWFzdC0xYilcCiAgICAqIElQdjQgQ0lEUiBibG9jazogYDEwLjAuMy4wLzI0YFwKICAgIFRoZSBzdWJuZXQgd2lsbCBoYXZlIGFsbCBJUCBhZGRyZXNzZXMgc3RhcnRpbmcgd2l0aCBgMTAuMC4zLnhgLlwKXAo1LiBDaG9vc2UgQ3JlYXRlIHN1Ym5ldFwKICAgIFRoZSBzZWNvbmQgcHJpdmF0ZSBzdWJuZXQgd2FzIGNyZWF0ZWQuIFwKXAogICAgWW91IHdpbGwgbm93IGNvbmZpZ3VyZSB0aGlzIG5ldyBwcml2YXRlIHN1Ym5ldCB0byByb3V0ZSBpbnRlcm5ldC1ib3VuZCB0cmFmZmljIHRvIHRoZSBOQVQgR2F0ZXdheSBzbyB0aGF0IHJlc291cmNlcyBpbiB0aGUgc2Vjb25kIHByaXZhdGUgc3VibmV0IGFyZSBhYmxlIHRvIGNvbm5lY3QgdG8gdGhlIEludGVybmV0LCB3aGlsZSBzdGlsbCBrZWVwaW5nIHRoZSByZXNvdXJjZXMgcHJpdmF0ZS4gVGhpcyBpcyBkb25lIGJ5IGNvbmZpZ3VyaW5nIGEgUm91dGUgVGFibGUuXApcCiAgICBBIHJvdXRlIHRhYmxlIGNvbnRhaW5zIGEgc2V0IG9mIHJ1bGVzLCBjYWxsZWQgcm91dGVzLCB0aGF0IGFyZSB1c2VkIHRvIGRldGVybWluZSB3aGVyZSBuZXR3b3JrIHRyYWZmaWMgaXMgZGlyZWN0ZWQuIEVhY2ggc3VibmV0IGluIGEgVlBDIG11c3QgYmUgYXNzb2NpYXRlZCB3aXRoIGEgcm91dGUgdGFibGU7IHRoZSByb3V0ZSB0YWJsZSBjb250cm9scyByb3V0aW5nIGZvciB0aGUgc3VibmV0LlwKXAo2LiBJbiB0aGUgbGVmdCBuYXZpZ2F0aW9uIHBhbmUsIGNob29zZSBSb3V0ZSB0YWJsZXMuXApcCjcuIFNlbGVjdCAgdGhlIGxhYi1ydGItcHJpdmF0ZTEtdXMtZWFzdC0xYSByb3V0ZSB0YWJsZS5cCk5vdGU6IElmIHRoZSBuZXdseSBjcmVhdGVkIHJvdXRlcyBhcmUgbm90IHZpc2libGUsIGNob29zZSByZWZyZXNoIGJ1dHRvbiBhdCB0aGUgdG9wIHRvIHVwZGF0ZSB0aGUgbGlzdCBvZiByb3V0ZXMuXApcCjguIEluIHRoZSBsb3dlciBwYW5lLCBjaG9vc2UgdGhlIFJvdXRlcyB0YWIuXApcCiAgICBOb3RlIHRoYXQgRGVzdGluYXRpb24gMC4wLjAuMC8wIGlzIHNldCB0byBUYXJnZXQgbmF0LXh4eHh4eHh4LiBUaGlzIG1lYW5zIHRoYXQgdHJhZmZpYyBkZXN0aW5lZCBmb3IgdGhlIGludGVybmV0ICgwLjAuMC4wLzApIHdpbGwgYmUgc2VudCB0byB0aGUgTkFUIEdhdGV3YXkuIFRoZSBOQVQgR2F0ZXdheSB3aWxsIHRoZW4gZm9yd2FyZCB0aGUgdHJhZmZpYyB0byB0aGUgaW50ZXJuZXQuXApcCiAgICBUaGlzIHJvdXRlIHRhYmxlIGlzIHRoZXJlZm9yZSBiZWluZyB1c2VkIHRvIHJvdXRlIHRyYWZmaWMgZnJvbSBwcml2YXRlIHN1Ym5ldHMuIFwKXAo5LiBDaG9vc2UgdGhlIFN1Ym5ldCBhc3NvY2lhdGlvbnMgdGFiLlwKXAogICAgWW91IGNyZWF0ZWQgdGhpcyByb3V0ZSB0YWJsZSBpbiB0YXNrIDEgd2hlbiB5b3UgY2hvc2UgdG8gY3JlYXRlIGEgVlBDIGFuZCBtdWx0aXBsZSByZXNvdXJjZXMgaW4gdGhlIFZQQy4gVGhhdCBhY3Rpb24gYWxzbyBjcmVhdGVkIGxhYi1zdWJuZXQtcHJpdmF0ZS0xIGFuZCBhc3NvY2lhdGVkIHRoYXQgc3VibmV0IHdpdGggdGhpcyByb3V0ZSB0YWJsZS4gXApcCiAgICBOb3cgdGhhdCB5b3UgaGF2ZSBjcmVhdGVkIGFub3RoZXIgcHJpdmF0ZSBzdWJuZXQsIGxhYi1zdWJuZXQtcHJpdmF0ZS0yLCB5b3Ugd2lsbCBhc3NvY2lhdGUgdGhpcyByb3V0ZSB0YWJsZSB3aXRoIHRoYXQgc3VibmV0IGFzIHdlbGwuXApcCjEwLiBJbiB0aGUgRXhwbGljaXQgc3VibmV0IGFzc29jaWF0aW9ucyBwYW5lbCwgY2hvb3NlIEVkaXQgc3VibmV0IGFzc29jaWF0aW9uc1wKXAoxMS4gTGVhdmUgbGFiLXN1Ym5ldC1wcml2YXRlMS11cy1lYXN0LTFhIHNlbGVjdGVkLCBidXQgYWxzbyBzZWxlY3QgIGxhYi1zdWJuZXQtcHJpdmF0ZTIuXApcCjEyLiBDaG9vc2UgU2F2ZSBhc3NvY2lhdGlvbnMuIFlvdSB3aWxsIG5vdyBjb25maWd1cmUgdGhlIFJvdXRlIFRhYmxlIHRoYXQgaXMgdXNlZCBieSB0aGUgUHVibGljIFN1Ym5ldHMuXApcCjEzLiBTZWxlY3QgdGhlIGxhYi1ydGItcHVibGljIHJvdXRlIHRhYmxlIChhbmQgZGVzZWxlY3QgYW55IG90aGVyIHN1Ym5ldHMpLlwKXAoxNC4gSW4gdGhlIGxvd2VyIHBhbmUsIGNob29zZSB0aGUgUm91dGVzIHRhYi5cClwKICAgIE5vdGUgdGhhdCBEZXN0aW5hdGlvbiAwLjAuMC4wLzAgaXMgc2V0IHRvIFRhcmdldCBpZ3cteHh4eHh4eHgsIHdoaWNoIGlzIGFuIEludGVybmV0IEdhdGV3YXkuIFRoaXMgbWVhbnMgdGhhdCBpbnRlcm5ldC1ib3VuZCB0cmFmZmljIHdpbGwgYmUgc2VudCBzdHJhaWdodCB0byB0aGUgaW50ZXJuZXQgdmlhIHRoaXMgSW50ZXJuZXQgR2F0ZXdheS5cClwKICAgIFlvdSB3aWxsIG5vdyBhc3NvY2lhdGUgdGhpcyByb3V0ZSB0YWJsZSB0byB0aGUgc2Vjb25kIHB1YmxpYyBzdWJuZXQgeW91IGNyZWF0ZWQuXApcCjE1LiBDaG9vc2UgdGhlIFN1Ym5ldCBhc3NvY2lhdGlvbnMgdGFiLlwKXAoxNi4gSW4gdGhlIEV4cGxpY2l0IHN1Ym5ldCBhc3NvY2lhdGlvbnMgYXJlYSwgY2hvb3NlIEVkaXQgc3VibmV0IGFzc29jaWF0aW9uc1wKXAoxNy4gTGVhdmUgbGFiLXN1Ym5ldC1wdWJsaWMxLXVzLWVhc3QtMWEgc2VsZWN0ZWQsIGJ1dCBhbHNvIHNlbGVjdCAKXGYxIFx1YzBcdTk3NDUgXHU2NTAzOSAKXGYwICBsYWItc3VibmV0LXB1YmxpYzIuXApcCjE4LiBDaG9vc2UgU2F2ZSBhc3NvY2lhdGlvbnNcClwKICAgIFlvdXIgVlBDIG5vdyBoYXMgcHVibGljIGFuZCBwcml2YXRlIHN1Ym5ldHMgY29uZmlndXJlZCBpbiB0d28gQXZhaWxhYmlsaXR5IFpvbmVzLiBUaGUgcm91dGUgdGFibGVzIHlvdSBjcmVhdGVkIGluIHRhc2sgMSBoYXZlIGFsc28gYmVlbiB1cGRhdGVkIHRvIHJvdXRlIG5ldHdvcmsgdHJhZmZpYyBmb3IgdGhlIHR3byBuZXcgc3VibmV0cy5cClwKfQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAAGiJm2m2AQAAAAAAAAAAAAA=</rtfd>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC4qEQAAKwAAAAEAAAAiEQAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7XGYxXGZuaWxcZmNoYXJzZXQwIEFwcGxlQ29sb3JFbW9qaTt9CntcY29sb3J0Ymw7XHJlZDI1NVxncmVlbjI1NVxibHVlMjU1O1xyZWQwXGdyZWVuMFxibHVlMDt9CntcKlxleHBhbmRlZGNvbG9ydGJsOztcY3NwdGhyZWVcYzBcYzBcYzA7fQpccGFyZFx0eDU0MFx0eDEwODBcdHgxNjIwXHR4MjE2MFx0eDI3MDBcdHgzMjQwXHR4Mzc4MFx0eDQzMjBcc2wyODhcc2xtdWx0MVxzYjQwXHNhNDBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMAoKXGYwXGZzMzIgXGNmMiBJbiB0aGlzIHRhc2ssIHlvdSB3aWxsIGNyZWF0ZSB0d28gYWRkaXRpb25hbCBzdWJuZXRzIGZvciB0aGUgVlBDIGluIGEgc2Vjb25kIEF2YWlsYWJpbGl0eSBab25lLiBIYXZpbmcgc3VibmV0cyBpbiBtdWx0aXBsZSBBdmFpbGFiaWxpdHkgWm9uZXMgd2l0aGluIGEgVlBDIGlzIHVzZWZ1bCBmb3IgZGVwbG95aW5nIHNvbHV0aW9ucyB0aGF0IHByb3ZpZGUgSGlnaCBBdmFpbGFiaWxpdHkuIFwKXApBZnRlciBjcmVhdGluZyBhIFZQQyBhcyB5b3UgaGF2ZSBhbHJlYWR5IGRvbmUsIHlvdSBjYW4gc3RpbGwgY29uZmlndXJlIGl0IGZ1cnRoZXIsIGZvciBleGFtcGxlLCBieSBhZGRpbmcgbW9yZSBzdWJuZXRzLiBFYWNoIHN1Ym5ldCB5b3UgY3JlYXRlIHJlc2lkZXMgZW50aXJlbHkgd2l0aGluIG9uZSBBdmFpbGFiaWxpdHkgWm9uZS4gXApcCjEuIEluIHRoZSBsZWZ0IG5hdmlnYXRpb24gcGFuZSwgY2hvb3NlIFN1Ym5ldHMuXApcCjIuIENyZWF0ZSBhIHNlY29uZCBwdWJsaWMgc3VibmV0OiAgY2hvb3NlIENyZWF0ZSBzdWJuZXQgdGhlbiBjb25maWd1cmU6XAogICAgKiBWUEMgSUQ6ICBsYWItdnBjIChzZWxlY3QgZnJvbSB0aGUgbWVudSkuXAogICAgKiBTdWJuZXQgbmFtZTogYGxhYi1zdWJuZXQtcHVibGljMmBcCiAgICAqIEF2YWlsYWJpbGl0eSBab25lOiBTZWxlY3QgdGhlIHNlY29uZCBBdmFpbGFiaWxpdHkgWm9uZSAoZm9yIGV4YW1wbGUsIHVzLWVhc3QtMWIpXAogICAgKiBJUHY0IENJRFIgYmxvY2s6IGAxMC4wLjIuMC8yNGBcClwKICAgIFRoZSBzdWJuZXQgd2lsbCBoYXZlIGFsbCBJUCBhZGRyZXNzZXMgc3RhcnRpbmcgd2l0aCBgMTAuMC4yLnhgLlwKXAozLiBDaG9vc2UgQ3JlYXRlIHN1Ym5ldC5cClwKICAgIFRoZSBzZWNvbmQgcHVibGljIHN1Ym5ldCB3YXMgY3JlYXRlZC5cClwKNC4gQ3JlYXRlIGEgc2Vjb25kIHByaXZhdGUgc3VibmV0OiAgY2hvb3NlIENyZWF0ZSBzdWJuZXQgdGhlbiBjb25maWd1cmU6XAogICAgKiBWUEMgSUQ6IGBsYWItdnBjYFwKICAgICogU3VibmV0IG5hbWU6IGxhYi1zdWJuZXQtcHJpdmF0ZTJcCiAgICAqIEF2YWlsYWJpbGl0eSBab25lOiBTZWxlY3QgdGhlIHNlY29uZCBBdmFpbGFiaWxpdHkgWm9uZSAoZm9yIGV4YW1wbGUsIHVzLWVhc3QtMWIpXAogICAgKiBJUHY0IENJRFIgYmxvY2s6IGAxMC4wLjMuMC8yNGBcCiAgICBUaGUgc3VibmV0IHdpbGwgaGF2ZSBhbGwgSVAgYWRkcmVzc2VzIHN0YXJ0aW5nIHdpdGggYDEwLjAuMy54YC5cClwKNS4gQ2hvb3NlIENyZWF0ZSBzdWJuZXRcCiAgICBUaGUgc2Vjb25kIHByaXZhdGUgc3VibmV0IHdhcyBjcmVhdGVkLiBcClwKICAgIFlvdSB3aWxsIG5vdyBjb25maWd1cmUgdGhpcyBuZXcgcHJpdmF0ZSBzdWJuZXQgdG8gcm91dGUgaW50ZXJuZXQtYm91bmQgdHJhZmZpYyB0byB0aGUgTkFUIEdhdGV3YXkgc28gdGhhdCByZXNvdXJjZXMgaW4gdGhlIHNlY29uZCBwcml2YXRlIHN1Ym5ldCBhcmUgYWJsZSB0byBjb25uZWN0IHRvIHRoZSBJbnRlcm5ldCwgd2hpbGUgc3RpbGwga2VlcGluZyB0aGUgcmVzb3VyY2VzIHByaXZhdGUuIFRoaXMgaXMgZG9uZSBieSBjb25maWd1cmluZyBhIFJvdXRlIFRhYmxlLlwKXAogICAgQSByb3V0ZSB0YWJsZSBjb250YWlucyBhIHNldCBvZiBydWxlcywgY2FsbGVkIHJvdXRlcywgdGhhdCBhcmUgdXNlZCB0byBkZXRlcm1pbmUgd2hlcmUgbmV0d29yayB0cmFmZmljIGlzIGRpcmVjdGVkLlwKICAgIEVhY2ggc3VibmV0IGluIGEgVlBDIG11c3QgYmUgYXNzb2NpYXRlZCB3aXRoIGEgcm91dGUgdGFibGU7XAogICAgdGhlIHJvdXRlIHRhYmxlIGNvbnRyb2xzIHJvdXRpbmcgZm9yIHRoZSBzdWJuZXQuXApcCjYuIEluIHRoZSBsZWZ0IG5hdmlnYXRpb24gcGFuZSwgY2hvb3NlIFJvdXRlIHRhYmxlcy5cClwKNy4gU2VsZWN0ICB0aGUgbGFiLXJ0Yi1wcml2YXRlMS11cy1lYXN0LTFhIHJvdXRlIHRhYmxlLlwKTm90ZTogSWYgdGhlIG5ld2x5IGNyZWF0ZWQgcm91dGVzIGFyZSBub3QgdmlzaWJsZSwgY2hvb3NlIHJlZnJlc2ggYnV0dG9uIGF0IHRoZSB0b3AgdG8gdXBkYXRlIHRoZSBsaXN0IG9mIHJvdXRlcy5cClwKOC4gSW4gdGhlIGxvd2VyIHBhbmUsIGNob29zZSB0aGUgUm91dGVzIHRhYi5cClwKICAgIE5vdGUgdGhhdCBEZXN0aW5hdGlvbiAwLjAuMC4wLzAgaXMgc2V0IHRvIFRhcmdldCBuYXQteHh4eHh4eHguIFRoaXMgbWVhbnMgdGhhdCB0cmFmZmljIGRlc3RpbmVkIGZvciB0aGUgaW50ZXJuZXQgKDAuMC4wLjAvMCkgd2lsbCBiZSBzZW50IHRvIHRoZSBOQVQgR2F0ZXdheS4gVGhlIE5BVCBHYXRld2F5IHdpbGwgdGhlbiBmb3J3YXJkIHRoZSB0cmFmZmljIHRvIHRoZSBpbnRlcm5ldC5cClwKICAgIFRoaXMgcm91dGUgdGFibGUgaXMgdGhlcmVmb3JlIGJlaW5nIHVzZWQgdG8gcm91dGUgdHJhZmZpYyBmcm9tIHByaXZhdGUgc3VibmV0cy4gXApcCjkuIENob29zZSB0aGUgU3VibmV0IGFzc29jaWF0aW9ucyB0YWIuXApcCiAgICBZb3UgY3JlYXRlZCB0aGlzIHJvdXRlIHRhYmxlIGluIHRhc2sgMSB3aGVuIHlvdSBjaG9zZSB0byBjcmVhdGUgYSBWUEMgYW5kIG11bHRpcGxlIHJlc291cmNlcyBpbiB0aGUgVlBDLiBUaGF0IGFjdGlvbiBhbHNvIGNyZWF0ZWQgbGFiLXN1Ym5ldC1wcml2YXRlLTEgYW5kIGFzc29jaWF0ZWQgdGhhdCBzdWJuZXQgd2l0aCB0aGlzIHJvdXRlIHRhYmxlLiBcClwKICAgIE5vdyB0aGF0IHlvdSBoYXZlIGNyZWF0ZWQgYW5vdGhlciBwcml2YXRlIHN1Ym5ldCwgbGFiLXN1Ym5ldC1wcml2YXRlLTIsIHlvdSB3aWxsIGFzc29jaWF0ZSB0aGlzIHJvdXRlIHRhYmxlIHdpdGggdGhhdCBzdWJuZXQgYXMgd2VsbC5cClwKMTAuIEluIHRoZSBFeHBsaWNpdCBzdWJuZXQgYXNzb2NpYXRpb25zIHBhbmVsLCBjaG9vc2UgRWRpdCBzdWJuZXQgYXNzb2NpYXRpb25zXApcCjExLiBMZWF2ZSBsYWItc3VibmV0LXByaXZhdGUxLXVzLWVhc3QtMWEgc2VsZWN0ZWQsIGJ1dCBhbHNvIHNlbGVjdCAgbGFiLXN1Ym5ldC1wcml2YXRlMi5cClwKMTIuIENob29zZSBTYXZlIGFzc29jaWF0aW9ucy4gWW91IHdpbGwgbm93IGNvbmZpZ3VyZSB0aGUgUm91dGUgVGFibGUgdGhhdCBpcyB1c2VkIGJ5IHRoZSBQdWJsaWMgU3VibmV0cy5cClwKMTMuIFNlbGVjdCB0aGUgbGFiLXJ0Yi1wdWJsaWMgcm91dGUgdGFibGUgKGFuZCBkZXNlbGVjdCBhbnkgb3RoZXIgc3VibmV0cykuXApcCjE0LiBJbiB0aGUgbG93ZXIgcGFuZSwgY2hvb3NlIHRoZSBSb3V0ZXMgdGFiLlwKXAogICAgTm90ZSB0aGF0IERlc3RpbmF0aW9uIDAuMC4wLjAvMCBpcyBzZXQgdG8gVGFyZ2V0IGlndy14eHh4eHh4eCwgd2hpY2ggaXMgYW4gSW50ZXJuZXQgR2F0ZXdheS4gVGhpcyBtZWFucyB0aGF0IGludGVybmV0LWJvdW5kIHRyYWZmaWMgd2lsbCBiZSBzZW50IHN0cmFpZ2h0IHRvIHRoZSBpbnRlcm5ldCB2aWEgdGhpcyBJbnRlcm5ldCBHYXRld2F5LlwKXAogICAgWW91IHdpbGwgbm93IGFzc29jaWF0ZSB0aGlzIHJvdXRlIHRhYmxlIHRvIHRoZSBzZWNvbmQgcHVibGljIHN1Ym5ldCB5b3UgY3JlYXRlZC5cClwKMTUuIENob29zZSB0aGUgU3VibmV0IGFzc29jaWF0aW9ucyB0YWIuXApcCjE2LiBJbiB0aGUgRXhwbGljaXQgc3VibmV0IGFzc29jaWF0aW9ucyBhcmVhLCBjaG9vc2UgRWRpdCBzdWJuZXQgYXNzb2NpYXRpb25zXApcCjE3LiBMZWF2ZSBsYWItc3VibmV0LXB1YmxpYzEtdXMtZWFzdC0xYSBzZWxlY3RlZCwgYnV0IGFsc28gc2VsZWN0IApcZjEgXHVjMFx1OTc0NSBcdTY1MDM5IApcZjAgIGxhYi1zdWJuZXQtcHVibGljMi5cClwKMTguIENob29zZSBTYXZlIGFzc29jaWF0aW9uc1wKXAogICAgWW91ciBWUEMgbm93IGhhcyBwdWJsaWMgYW5kIHByaXZhdGUgc3VibmV0cyBjb25maWd1cmVkIGluIHR3byBBdmFpbGFiaWxpdHkgWm9uZXMuIFRoZSByb3V0ZSB0YWJsZXMgeW91IGNyZWF0ZWQgaW4gdGFzayAxIGhhdmUgYWxzbyBiZWVuIHVwZGF0ZWQgdG8gcm91dGUgbmV0d29yayB0cmFmZmljIGZvciB0aGUgdHdvIG5ldyBzdWJuZXRzLlwKXAp9AQAAACMAAAABAAAABwAAAFRYVC5ydGYQAAAASp26abYBAAAAAAAAAAAAAA==</rtfd>
 </item>
 <item ID="1771801170" Creator="Robert Hamrick" proto="Markdown" >
 <attribute name="Created" >2026-02-22T14:59:29-07:00</attribute>
@@ -3174,25 +3170,27 @@ instance types:  networking features
 <attribute name="Created" >2026-02-22T12:35:03-07:00</attribute>
 <attribute name="DominantLanguage" >en</attribute>
 <attribute name="Height" >3</attribute>
-<attribute name="Modified" >2026-02-25T18:27:01-07:00</attribute>
+<attribute name="Modified" >2026-03-20T06:38:24-07:00</attribute>
 <attribute name="NLNames" >API;EBS</attribute>
 <attribute name="NLOrganizations" >Amazon;IAM</attribute>
 <attribute name="NLPlaces" >GB</attribute>
 <attribute name="Name" >6.3 Amazon EC2 Part 2</attribute>
-<attribute name="Sentiment" >-0.3090909164</attribute>
-<attribute name="Sentiments" >-0.6;-0.8;-0.4;-0.2;0.8;-0.4;0.2;-0.4;-0.6;-0.8;-0.2</attribute>
+<attribute name="Sentiment" >-0.3500000077</attribute>
+<attribute name="Sentiments" >-0.6;-0.6;-0.8;-0.4;-0.2;0.6;-0.4;0.2;-0.4;-0.6;-0.8;-0.2</attribute>
 <attribute name="Width" >5</attribute>
 <attribute name="Xpos" >108</attribute>
 <attribute name="Ypos" >0</attribute>
-<text >specify network region location before launching instance
+<text >[network, IAM role, storage]
+
+specify network region location before launching instance
 
 instances in default VPS get public ips, there is a setting for non-default, or can specify when launching.
 
 re making API calls to other AWS services:  create and attach IAM role to EC2 instance.
 
-An instance profile is a container for an IAM role.  Creating a role automatically creates and instance profile with the same name.
+An instance profile is a container for an IAM role.  Creating a role automatically creates an instance profile with the same name.
 
-You can attach an IAM role when launch an instance or attach to an already running instance.
+You can attach an IAM role when you launch an instance or attach to an already running instance.
 
 When launching an instance, can attach user data script.
 
@@ -3203,21 +3201,23 @@ EBS: block storage, data persists
 EC2 instance store:  temporary block storage, data is deleted if instance stopped
 
 others: amazon elastic file system, s3</text>
-<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC7JBAAAKwAAAAEAAADBBAAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHg1NDBcdHgxMDgwXHR4MTYyMFx0eDIxNjBcdHgyNzAwXHR4MzI0MFx0eDM3ODBcdHg0MzIwXHNsMjg4XHNsbXVsdDFcc2I0MFxzYTQwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczMyIFxjZjIgc3BlY2lmeSBuZXR3b3JrIHJlZ2lvbiBsb2NhdGlvbiBiZWZvcmUgbGF1bmNoaW5nIGluc3RhbmNlXApcCmluc3RhbmNlcyBpbiBkZWZhdWx0IFZQUyBnZXQgcHVibGljIGlwcywgdGhlcmUgaXMgYSBzZXR0aW5nIGZvciBub24tZGVmYXVsdCwgb3IgY2FuIHNwZWNpZnkgd2hlbiBsYXVuY2hpbmcuXApcCnJlIG1ha2luZyBBUEkgY2FsbHMgdG8gb3RoZXIgQVdTIHNlcnZpY2VzOiAgY3JlYXRlIGFuZCBhdHRhY2ggSUFNIHJvbGUgdG8gRUMyIGluc3RhbmNlLlwKXApBbiBpbnN0YW5jZSBwcm9maWxlIGlzIGEgY29udGFpbmVyIGZvciBhbiBJQU0gcm9sZS4gIENyZWF0aW5nIGEgcm9sZSBhdXRvbWF0aWNhbGx5IGNyZWF0ZXMgYW5kIGluc3RhbmNlIHByb2ZpbGUgd2l0aCB0aGUgc2FtZSBuYW1lLlwKXApZb3UgY2FuIGF0dGFjaCBhbiBJQU0gcm9sZSB3aGVuIGxhdW5jaCBhbiBpbnN0YW5jZSBvciBhdHRhY2ggdG8gYW4gYWxyZWFkeSBydW5uaW5nIGluc3RhbmNlLlwKXApXaGVuIGxhdW5jaGluZyBhbiBpbnN0YW5jZSwgY2FuIGF0dGFjaCB1c2VyIGRhdGEgc2NyaXB0LlwKXApTdG9yYWdlIG9wdGlvbnM6IHNwZWNpZnkgc2l6ZSAoaW4gR0IpOyB0eXBlIChTU0QsIEhERCk7IGlmIHZvbHVtZSB3aWxsIGJlIG1haW50YWluZWQgaWYgaW5zdGFuY2UgaXMgdGVybWluYXRlZDsgaWYgZW5jcnlwdGlvbiBzaG91bGQgYmUgdXNlZC5cClwKRUJTOiBibG9jayBzdG9yYWdlLCBkYXRhIHBlcnNpc3RzXApcCkVDMiBpbnN0YW5jZSBzdG9yZTogIHRlbXBvcmFyeSBibG9jayBzdG9yYWdlLCBkYXRhIGlzIGRlbGV0ZWQgaWYgaW5zdGFuY2Ugc3RvcHBlZFwKXApvdGhlcnM6IGFtYXpvbiBlbGFzdGljIGZpbGUgc3lzdGVtLCBzM30BAAAAIwAAAAEAAAAHAAAAVFhULnJ0ZhAAAAB1r59ptgEAAAAAAAAAAAAA</rtfd>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC7sBAAAKwAAAAEAAADkBAAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHg1NDBcdHgxMDgwXHR4MTYyMFx0eDIxNjBcdHgyNzAwXHR4MzI0MFx0eDM3ODBcdHg0MzIwXHNsMjg4XHNsbXVsdDFcc2I0MFxzYTQwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczMyIFxjZjIgW25ldHdvcmssIElBTSByb2xlLCBzdG9yYWdlXVwKXApzcGVjaWZ5IG5ldHdvcmsgcmVnaW9uIGxvY2F0aW9uIGJlZm9yZSBsYXVuY2hpbmcgaW5zdGFuY2VcClwKaW5zdGFuY2VzIGluIGRlZmF1bHQgVlBTIGdldCBwdWJsaWMgaXBzLCB0aGVyZSBpcyBhIHNldHRpbmcgZm9yIG5vbi1kZWZhdWx0LCBvciBjYW4gc3BlY2lmeSB3aGVuIGxhdW5jaGluZy5cClwKcmUgbWFraW5nIEFQSSBjYWxscyB0byBvdGhlciBBV1Mgc2VydmljZXM6ICBjcmVhdGUgYW5kIGF0dGFjaCBJQU0gcm9sZSB0byBFQzIgaW5zdGFuY2UuXApcCkFuIGluc3RhbmNlIHByb2ZpbGUgaXMgYSBjb250YWluZXIgZm9yIGFuIElBTSByb2xlLiAgQ3JlYXRpbmcgYSByb2xlIGF1dG9tYXRpY2FsbHkgY3JlYXRlcyBhbiBpbnN0YW5jZSBwcm9maWxlIHdpdGggdGhlIHNhbWUgbmFtZS5cClwKWW91IGNhbiBhdHRhY2ggYW4gSUFNIHJvbGUgd2hlbiB5b3UgbGF1bmNoIGFuIGluc3RhbmNlIG9yIGF0dGFjaCB0byBhbiBhbHJlYWR5IHJ1bm5pbmcgaW5zdGFuY2UuXApcCldoZW4gbGF1bmNoaW5nIGFuIGluc3RhbmNlLCBjYW4gYXR0YWNoIHVzZXIgZGF0YSBzY3JpcHQuXApcClN0b3JhZ2Ugb3B0aW9uczogc3BlY2lmeSBzaXplIChpbiBHQik7IHR5cGUgKFNTRCwgSEREKTsgaWYgdm9sdW1lIHdpbGwgYmUgbWFpbnRhaW5lZCBpZiBpbnN0YW5jZSBpcyB0ZXJtaW5hdGVkOyBpZiBlbmNyeXB0aW9uIHNob3VsZCBiZSB1c2VkLlwKXApFQlM6IGJsb2NrIHN0b3JhZ2UsIGRhdGEgcGVyc2lzdHNcClwKRUMyIGluc3RhbmNlIHN0b3JlOiAgdGVtcG9yYXJ5IGJsb2NrIHN0b3JhZ2UsIGRhdGEgaXMgZGVsZXRlZCBpZiBpbnN0YW5jZSBzdG9wcGVkXApcCm90aGVyczogYW1hem9uIGVsYXN0aWMgZmlsZSBzeXN0ZW0sIHMzfQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAANBNvWm2AQAAAAAAAAAAAAA=</rtfd>
 </item>
 <item ID="1771792594" Creator="Robert Hamrick" proto="Markdown" >
 <attribute name="Created" >2026-02-22T12:35:03-07:00</attribute>
 <attribute name="DominantLanguage" >en</attribute>
 <attribute name="Height" >3</attribute>
-<attribute name="Modified" >2026-02-25T19:56:11-07:00</attribute>
+<attribute name="Modified" >2026-03-20T06:49:06-07:00</attribute>
 <attribute name="NLOrganizations" >Amazon;EBS;Elastic IP Address;IP;OS</attribute>
 <attribute name="Name" >6.2 Amazon EC2 Part 3</attribute>
-<attribute name="Sentiment" >-0.5750000123</attribute>
-<attribute name="Sentiments" >-0.6;0;-0.4;-0.6;-0.6;-0.6;-0.8;-0.4;-0.4;-0.4;-0.6;-0.4;-0.8;-0.8;-1;-0.8</attribute>
+<attribute name="Sentiment" >-0.5294117761</attribute>
+<attribute name="Sentiments" >-0.6;0.2;0;-0.4;-0.6;-0.6;-0.6;-0.8;-0.4;-0.4;-0.4;-0.6;-0.4;-0.8;-0.8;-1;-0.8</attribute>
 <attribute name="Width" >5</attribute>
 <attribute name="Xpos" >113.5</attribute>
 <attribute name="Ypos" >0</attribute>
-<text >tagging: key, value
+<text >[tags, security]
+
+tagging: key, value
 
 security groups:  virtual firewall that controls network traffic for one or more instances.  Exists outside the instance’s OS.  Rules specify the source and which ports and protocols that network communications use.
 
@@ -3243,7 +3243,7 @@ If need a persistent public IP address, use an Elastic IP Address.
 instance metadata: from link-local address 169.254.169.254.  only accessible from instance itself
 
 CloudWatch</text>
-<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC6SBAAAKwAAAAEAAACKBAAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHg1NDBcdHgxMDgwXHR4MTYyMFx0eDIxNjBcdHgyNzAwXHR4MzI0MFx0eDM3ODBcdHg0MzIwXHNsMjg4XHNsbXVsdDFcc2I0MFxzYTQwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczMyIFxjZjIgdGFnZ2luZzoga2V5LCB2YWx1ZVwKXApzZWN1cml0eSBncm91cHM6ICB2aXJ0dWFsIGZpcmV3YWxsIHRoYXQgY29udHJvbHMgbmV0d29yayB0cmFmZmljIGZvciBvbmUgb3IgbW9yZSBpbnN0YW5jZXMuICBFeGlzdHMgb3V0c2lkZSB0aGUgaW5zdGFuY2VcJzkycyBPUy4gIFJ1bGVzIHNwZWNpZnkgdGhlIHNvdXJjZSBhbmQgd2hpY2ggcG9ydHMgYW5kIHByb3RvY29scyB0aGF0IG5ldHdvcmsgY29tbXVuaWNhdGlvbnMgdXNlLlwKXApCeSBkZWZhdWx0LCBhIHNlY3VyaXR5IGdyb3VwIGhhcyBhIHJ1bGUgdGhhdCBhbGxvd3MgYWxsIG91dGJvdW5kIHRyYWZmaWMuXApcCmtleSBwYWlyIGZvciBzc2hcClwKYXdzIGNsaVwKXApgYGBcCmF3cyBlYzIgcnVuLWluc3RhbmNlcyAtLWltYWdlLWlkIGFiYyAtLWNvdW50IDEgLS1pbnN0YW5jZS10eXBlIGMzLmxhcmdlIC0ta2V5LW5hbWUgTXlLZXlQYWlyIC0tc2VjdXJpdHktZ3JvdXBzIE15U2VjdXJpdHlHcm91cCAtLXJlZ2lvbiB1cy1lYXN0LTFcCmBgYFwKXAppbnN0YW5jZSBsaWZlY3ljbGU6XAoqIGxhdW5jaFwKKiBwZW5kaW5nXAoqIHJ1bm5pbmdcCiogc3RvcHBpbmcsIHN0b3BwZWQgKEVCUylcCiogc2h1dHRpbmctZG93biwgdGVybWluYXRlZFwKXApJZiBuZWVkIGEgcGVyc2lzdGVudCBwdWJsaWMgSVAgYWRkcmVzcywgdXNlIGFuIEVsYXN0aWMgSVAgQWRkcmVzcy5cClwKaW5zdGFuY2UgbWV0YWRhdGE6IGZyb20gbGluay1sb2NhbCBhZGRyZXNzIDE2OS4yNTQuMTY5LjI1NC4gIG9ubHkgYWNjZXNzaWJsZSBmcm9tIGluc3RhbmNlIGl0c2VsZlwKXApDbG91ZFdhdGNofQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAAFvEn2m2AQAAAAAAAAAAAAA=</rtfd>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC6mBAAAKwAAAAEAAACeBAAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHg1NDBcdHgxMDgwXHR4MTYyMFx0eDIxNjBcdHgyNzAwXHR4MzI0MFx0eDM3ODBcdHg0MzIwXHNsMjg4XHNsbXVsdDFcc2I0MFxzYTQwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczMyIFxjZjIgW3RhZ3MsIHNlY3VyaXR5XVwKXAp0YWdnaW5nOiBrZXksIHZhbHVlXApcCnNlY3VyaXR5IGdyb3VwczogIHZpcnR1YWwgZmlyZXdhbGwgdGhhdCBjb250cm9scyBuZXR3b3JrIHRyYWZmaWMgZm9yIG9uZSBvciBtb3JlIGluc3RhbmNlcy4gIEV4aXN0cyBvdXRzaWRlIHRoZSBpbnN0YW5jZVwnOTJzIE9TLiAgUnVsZXMgc3BlY2lmeSB0aGUgc291cmNlIGFuZCB3aGljaCBwb3J0cyBhbmQgcHJvdG9jb2xzIHRoYXQgbmV0d29yayBjb21tdW5pY2F0aW9ucyB1c2UuXApcCkJ5IGRlZmF1bHQsIGEgc2VjdXJpdHkgZ3JvdXAgaGFzIGEgcnVsZSB0aGF0IGFsbG93cyBhbGwgb3V0Ym91bmQgdHJhZmZpYy5cClwKa2V5IHBhaXIgZm9yIHNzaFwKXAphd3MgY2xpXApcCmBgYFwKYXdzIGVjMiBydW4taW5zdGFuY2VzIC0taW1hZ2UtaWQgYWJjIC0tY291bnQgMSAtLWluc3RhbmNlLXR5cGUgYzMubGFyZ2UgLS1rZXktbmFtZSBNeUtleVBhaXIgLS1zZWN1cml0eS1ncm91cHMgTXlTZWN1cml0eUdyb3VwIC0tcmVnaW9uIHVzLWVhc3QtMVwKYGBgXApcCmluc3RhbmNlIGxpZmVjeWNsZTpcCiogbGF1bmNoXAoqIHBlbmRpbmdcCiogcnVubmluZ1wKKiBzdG9wcGluZywgc3RvcHBlZCAoRUJTKVwKKiBzaHV0dGluZy1kb3duLCB0ZXJtaW5hdGVkXApcCklmIG5lZWQgYSBwZXJzaXN0ZW50IHB1YmxpYyBJUCBhZGRyZXNzLCB1c2UgYW4gRWxhc3RpYyBJUCBBZGRyZXNzLlwKXAppbnN0YW5jZSBtZXRhZGF0YTogZnJvbSBsaW5rLWxvY2FsIGFkZHJlc3MgMTY5LjI1NC4xNjkuMjU0LiAgb25seSBhY2Nlc3NpYmxlIGZyb20gaW5zdGFuY2UgaXRzZWxmXApcCkNsb3VkV2F0Y2h9AQAAACMAAAABAAAABwAAAFRYVC5ydGYQAAAAUlC9abYBAAAAAAAAAAAAAA==</rtfd>
 </item>
 <item ID="1772155739" Creator="Robert Hamrick" proto="Markdown" >
 <attribute name="Created" >2026-02-26T17:28:58-07:00</attribute>
@@ -3270,13 +3270,13 @@ CloudWatch</text>
 <attribute name="Created" >2026-02-26T17:36:05-07:00</attribute>
 <attribute name="DominantLanguage" >en</attribute>
 <attribute name="Height" >3</attribute>
-<attribute name="Modified" >2026-02-26T17:46:47-07:00</attribute>
+<attribute name="Modified" >2026-03-20T06:52:33-07:00</attribute>
 <attribute name="NLNames" >Amazon Linux AMI;OS;OS user</attribute>
-<attribute name="NLOrganizations" >AWS CloudFormation;AWS Management Console;AWS Marketplace;Amazon;Amazon EC2;Amazon Linux;Amazon Machine Image;Apache;GiB;IP;Lab VPC;Public IPv4 DNS</attribute>
+<attribute name="NLOrganizations" >AWS CloudFormation;AWS Management Console;AWS Marketplace;Amazon;Amazon EC2;Amazon Linux;Amazon Machine;Amazon Machine Image;Apache;GiB;IP;Lab VPC;OS Images;Public IPv4 DNS</attribute>
 <attribute name="NLPlaces" >AMI;Amazon;Virginia</attribute>
 <attribute name="Name" >Lab 3 Task 1: Launch Your Amazon EC2 Instance</attribute>
-<attribute name="Sentiment" >-0.4507462803</attribute>
-<attribute name="Sentiments" >-0.2;-1;0;0.2;-0.6;-0.8;-0.6;-0.6;-0.2;0.8;0.2;0.6;-0.6;-0.4;0;0.6;-0.6;-0.6;-0.6;-0.4;-0.6;-0.6;-0.6;-0.6;-0.8;-0.4;-0.8;-0.4;-0.8;-0.8;-0.4;-0.6;-0.6;-0.6;-0.8;-0.8;-0.6;0.4;-0.6;-0.6;-0.8;-0.8;-0.6;-0.8;-0.8;0.4;-0.4;-0.4;-0.4;0;-0.6;-0.4;-0.8;-0.8;0;-0.2;-0.6;-0.4;-0.6;-0.6;-0.8;-0.6;-0.6;-0.6;-0.8;-0.4;-0.4</attribute>
+<attribute name="Sentiment" >-0.4268656822</attribute>
+<attribute name="Sentiments" >-0.2;-1;0;0.2;-0.4;-0.8;-0.6;-0.6;-0.4;0.8;0.2;0.6;-0.6;-0.4;0;0.6;-0.6;-0.6;-0.6;-0.4;-0.6;-0.4;-0.6;-0.6;-0.8;-0.6;-0.8;-0.4;-0.8;-0.8;-0.4;-0.6;-0.6;-0.6;-0.8;0.6;-0.6;0.4;-0.6;-0.2;-0.8;-0.8;-0.6;-0.8;-0.8;0.4;-0.4;-0.4;-0.4;0;-0.6;-0.4;-0.8;-0.8;0;-0.4;-0.6;-0.4;-0.6;-0.6;-0.8;-0.6;-0.6;-0.6;-0.8;-0.4;-0.4</attribute>
 <attribute name="Width" >5</attribute>
 <attribute name="Xpos" >124.5</attribute>
 <attribute name="Ypos" >0</attribute>
@@ -3287,7 +3287,7 @@ CloudWatch</text>
 2. Choose the Launch instance menu and select Launch instance.
 
 
-Step 1: Name and tags
+### Name and tags
 
 1. Give the instance the name Web Server.
 
@@ -3296,7 +3296,7 @@ Step 1: Name and tags
     In this case, the tag that will be created will consist of a key called Name with a value of Web Server
 
 
-Step 2: Application and OS Images (Amazon Machine Image)
+### Application and OS Images (Amazon Machine Image)
 
 1. In the list of available Quick Start AMIs, keep the default Amazon Linux AMI selected. 
 
@@ -3312,7 +3312,7 @@ Step 2: Application and OS Images (Amazon Machine Image)
 
     The Quick Start list contains the most commonly-used AMIs. You can also create your own AMI or select an AMI from the AWS Marketplace, an online store where you can sell or buy software that runs on AWS.
 
-Step 3: Instance type
+### Instance type
 
 1. In the Instance type panel, keep the default t2.micro selected.
 
@@ -3322,7 +3322,7 @@ Step 3: Instance type
 
     Note: You may be restricted from using other instance types in this lab.
 
-Step 4: Key pair (login)
+### Key pair (login)
 
 1. For Key pair name - required, choose vockey. 
 
@@ -3330,7 +3330,7 @@ Step 4: Key pair (login)
 
     Note: In this lab you will not actually use the key pair you have specified to log into your instance.
 
-Step 5: Network settings
+### Network settings
 
 1. Next to Network settings, choose Edit.
 
@@ -3349,7 +3349,7 @@ Step 5: Network settings
 
     * Under Inbound security group rules, notice that one rule exists. Remove this rule.
 
-Step 6: Configure storage
+### Configure storage
 1. In the Configure storage section, keep the default settings.
 
     Amazon EC2 stores data on a network-attached virtual disk called Elastic Block Store.
@@ -3357,7 +3357,7 @@ Step 6: Configure storage
     You will launch the Amazon EC2 instance using a default 8 GiB disk volume. This will be your root volume (also known as a &apos;boot&apos; volume).
 
 
-Step 7: Advanced details
+### Advanced details
 
 1. Expand  Advanced details.
 
@@ -3385,7 +3385,7 @@ Step 7: Advanced details
     * Create a simple web page
 
 
-### Step 8: Launch the instance
+### Launch the instance
 
 1. At the bottom of the Summary panel choose Launch instance
 
@@ -3409,7 +3409,7 @@ Step 7: Advanced details
 
     * Status Checks:   2/2 checks passed
 </text>
-<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC6vHQAAKwAAAAEAAACnHQAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHg1NDBcdHgxMDgwXHR4MTYyMFx0eDIxNjBcdHgyNzAwXHR4MzI0MFx0eDM3ODBcdHg0MzIwXHNsMjg4XHNsbXVsdDFcc2I0MFxzYTQwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczMyIFxjZjIgMS4gSW4gdGhlIEFXUyBNYW5hZ2VtZW50IENvbnNvbGUgY2hvb3NlICBTZXJ2aWNlcywgY2hvb3NlIENvbXB1dGUgYW5kIHRoZW4gY2hvb3NlIEVDMi5cClwKICAgIE5vdGU6IFZlcmlmeSB0aGF0IHlvdXIgRUMyIGNvbnNvbGUgaXMgY3VycmVudGx5IG1hbmFnaW5nIHJlc291cmNlcyBpbiB0aGUgTi4gVmlyZ2luaWEgKHVzLWVhc3QtMSkgcmVnaW9uLiAgWW91IGNhbiB2ZXJpZnkgdGhpcyBieSBsb29raW5nIGF0IHRoZSBkcm9wIGRvd24gbWVudSBhdCB0aGUgdG9wIG9mIHRoZSBzY3JlZW4sIHRvIHRoZSBsZWZ0IG9mIHlvdXIgdXNlcm5hbWUuIElmIGl0IGRvZXMgbm90IGFscmVhZHkgaW5kaWNhdGUgTi4gVmlyZ2luaWEsIGNob29zZSB0aGUgTi4gVmlyZ2luaWEgcmVnaW9uIGZyb20gdGhlIHJlZ2lvbiBtZW51IGJlZm9yZSBwcm9jZWVkaW5nIHRvIHRoZSBuZXh0IHN0ZXAuXApcCjIuIENob29zZSB0aGUgTGF1bmNoIGluc3RhbmNlIG1lbnUgYW5kIHNlbGVjdCBMYXVuY2ggaW5zdGFuY2UuXApcClwKU3RlcCAxOiBOYW1lIGFuZCB0YWdzXApcCjEuIEdpdmUgdGhlIGluc3RhbmNlIHRoZSBuYW1lIFdlYiBTZXJ2ZXIuXApcCiAgICBUaGUgTmFtZSB5b3UgZ2l2ZSB0aGlzIGluc3RhbmNlIHdpbGwgYmUgc3RvcmVkIGFzIGEgdGFnLiBUYWdzIGVuYWJsZSB5b3UgdG8gY2F0ZWdvcml6ZSB5b3VyIEFXUyByZXNvdXJjZXMgaW4gZGlmZmVyZW50IHdheXMsIGZvciBleGFtcGxlLCBieSBwdXJwb3NlLCBvd25lciwgb3IgZW52aXJvbm1lbnQuIFRoaXMgaXMgdXNlZnVsIHdoZW4geW91IGhhdmUgbWFueSByZXNvdXJjZXMgb2YgdGhlIHNhbWUgdHlwZSBcJzk3IHlvdSBjYW4gcXVpY2tseSBpZGVudGlmeSBhIHNwZWNpZmljIHJlc291cmNlIGJhc2VkIG9uIHRoZSB0YWdzIHlvdSBoYXZlIGFzc2lnbmVkIHRvIGl0LiBFYWNoIHRhZyBjb25zaXN0cyBvZiBhIEtleSBhbmQgYSBWYWx1ZSwgYm90aCBvZiB3aGljaCB5b3UgZGVmaW5lLiBZb3UgY2FuIGRlZmluZSBtdWx0aXBsZSB0YWdzIHRvIGFzc29jaWF0ZSB3aXRoIHRoZSBpbnN0YW5jZSBpZiB5b3Ugd2FudCB0by5cClwKICAgIEluIHRoaXMgY2FzZSwgdGhlIHRhZyB0aGF0IHdpbGwgYmUgY3JlYXRlZCB3aWxsIGNvbnNpc3Qgb2YgYSBrZXkgY2FsbGVkIE5hbWUgd2l0aCBhIHZhbHVlIG9mIFdlYiBTZXJ2ZXJcClwKXApTdGVwIDI6IEFwcGxpY2F0aW9uIGFuZCBPUyBJbWFnZXMgKEFtYXpvbiBNYWNoaW5lIEltYWdlKVwKXAoxLiBJbiB0aGUgbGlzdCBvZiBhdmFpbGFibGUgUXVpY2sgU3RhcnQgQU1Jcywga2VlcCB0aGUgZGVmYXVsdCBBbWF6b24gTGludXggQU1JIHNlbGVjdGVkLiBcClwKMi4gQWxzbyBrZWVwIHRoZSBkZWZhdWx0IEFtYXpvbiBMaW51eCAyMDIzIEFNSSBzZWxlY3RlZC5cClwKICAgIEFuIEFtYXpvbiBNYWNoaW5lIEltYWdlIChBTUkpIHByb3ZpZGVzIHRoZSBpbmZvcm1hdGlvbiByZXF1aXJlZCB0byBsYXVuY2ggYW4gaW5zdGFuY2UsIHdoaWNoIGlzIGEgdmlydHVhbCBzZXJ2ZXIgaW4gdGhlIGNsb3VkLiBBbiBBTUkgaW5jbHVkZXM6XApcCiAgICAqIEEgdGVtcGxhdGUgZm9yIHRoZSByb290IHZvbHVtZSBmb3IgdGhlIGluc3RhbmNlIChmb3IgZXhhbXBsZSwgYW4gb3BlcmF0aW5nIHN5c3RlbSBvciBhbiBhcHBsaWNhdGlvbiBzZXJ2ZXIgd2l0aCBhcHBsaWNhdGlvbnMpXApcCiAgICAqIExhdW5jaCBwZXJtaXNzaW9ucyB0aGF0IGNvbnRyb2wgd2hpY2ggQVdTIGFjY291bnRzIGNhbiB1c2UgdGhlIEFNSSB0byBsYXVuY2ggaW5zdGFuY2VzXApcCiAgICAqIEEgYmxvY2sgZGV2aWNlIG1hcHBpbmcgdGhhdCBzcGVjaWZpZXMgdGhlIHZvbHVtZXMgdG8gYXR0YWNoIHRvIHRoZSBpbnN0YW5jZSB3aGVuIGl0IGlzIGxhdW5jaGVkXApcCiAgICBUaGUgUXVpY2sgU3RhcnQgbGlzdCBjb250YWlucyB0aGUgbW9zdCBjb21tb25seS11c2VkIEFNSXMuIFlvdSBjYW4gYWxzbyBjcmVhdGUgeW91ciBvd24gQU1JIG9yIHNlbGVjdCBhbiBBTUkgZnJvbSB0aGUgQVdTIE1hcmtldHBsYWNlLCBhbiBvbmxpbmUgc3RvcmUgd2hlcmUgeW91IGNhbiBzZWxsIG9yIGJ1eSBzb2Z0d2FyZSB0aGF0IHJ1bnMgb24gQVdTLlwKXApTdGVwIDM6IEluc3RhbmNlIHR5cGVcClwKMS4gSW4gdGhlIEluc3RhbmNlIHR5cGUgcGFuZWwsIGtlZXAgdGhlIGRlZmF1bHQgdDIubWljcm8gc2VsZWN0ZWQuXApcCiAgICBBbWF6b24gRUMyIHByb3ZpZGVzIGEgd2lkZSBzZWxlY3Rpb24gb2YgaW5zdGFuY2UgdHlwZXMgb3B0aW1pemVkIHRvIGZpdCBkaWZmZXJlbnQgdXNlIGNhc2VzLiBJbnN0YW5jZSB0eXBlcyBjb21wcmlzZSB2YXJ5aW5nIGNvbWJpbmF0aW9ucyBvZiBDUFUsIG1lbW9yeSwgc3RvcmFnZSwgYW5kIG5ldHdvcmtpbmcgY2FwYWNpdHkgYW5kIGdpdmUgeW91IHRoZSBmbGV4aWJpbGl0eSB0byBjaG9vc2UgdGhlIGFwcHJvcHJpYXRlIG1peCBvZiByZXNvdXJjZXMgZm9yIHlvdXIgYXBwbGljYXRpb25zLiBFYWNoIGluc3RhbmNlIHR5cGUgaW5jbHVkZXMgb25lIG9yIG1vcmUgaW5zdGFuY2Ugc2l6ZXMsIGFsbG93aW5nIHlvdSB0byBzY2FsZSB5b3VyIHJlc291cmNlcyB0byB0aGUgcmVxdWlyZW1lbnRzIG9mIHlvdXIgdGFyZ2V0IHdvcmtsb2FkLlwKXAogICAgVGhlIHQyLm1pY3JvIGluc3RhbmNlIHR5cGUgaGFzIDEgdmlydHVhbCBDUFUgYW5kIDEgR2lCIG9mIG1lbW9yeS4gXApcCiAgICBOb3RlOiBZb3UgbWF5IGJlIHJlc3RyaWN0ZWQgZnJvbSB1c2luZyBvdGhlciBpbnN0YW5jZSB0eXBlcyBpbiB0aGlzIGxhYi5cClwKU3RlcCA0OiBLZXkgcGFpciAobG9naW4pXApcCjEuIEZvciBLZXkgcGFpciBuYW1lIC0gcmVxdWlyZWQsIGNob29zZSB2b2NrZXkuIFwKXAogICAgQW1hem9uIEVDMiB1c2VzIHB1YmxpY1wnOTZrZXkgY3J5cHRvZ3JhcGh5IHRvIGVuY3J5cHQgYW5kIGRlY3J5cHQgbG9naW4gaW5mb3JtYXRpb24uIFRvIGVuc3VyZSB5b3Ugd2lsbCBiZSBhYmxlIHRvIGxvZyBpbiB0byB0aGUgZ3Vlc3QgT1Mgb2YgdGhlIGluc3RhbmNlIHlvdSBjcmVhdGUsIHlvdSBpZGVudGlmeSBhbiBleGlzdGluZyBrZXkgcGFpciBvciBjcmVhdGUgYSBuZXcga2V5IHBhaXIgd2hlbiBsYXVuY2hpbmcgdGhlIGluc3RhbmNlLiBBbWF6b24gRUMyIHRoZW4gaW5zdGFsbHMgdGhlIGtleSBvbiB0aGUgZ3Vlc3QgT1Mgd2hlbiB0aGUgaW5zdGFuY2UgaXMgbGF1bmNoZWQuICBUaGF0IHdheSwgd2hlbiB5b3UgYXR0ZW1wdCB0byBsb2dpbiB0byB0aGUgaW5zdGFuY2UgYW5kIHlvdSBwcm92aWRlIHRoZSBwcml2YXRlIGtleSwgeW91IHdpbGwgYmUgYXV0aG9yaXplZCB0byBjb25uZWN0IHRvIHRoZSBpbnN0YW5jZS5cClwKICAgIE5vdGU6IEluIHRoaXMgbGFiIHlvdSB3aWxsIG5vdCBhY3R1YWxseSB1c2UgdGhlIGtleSBwYWlyIHlvdSBoYXZlIHNwZWNpZmllZCB0byBsb2cgaW50byB5b3VyIGluc3RhbmNlLlwKXApTdGVwIDU6IE5ldHdvcmsgc2V0dGluZ3NcClwKMS4gTmV4dCB0byBOZXR3b3JrIHNldHRpbmdzLCBjaG9vc2UgRWRpdC5cClwKMi4gRm9yIFZQQywgc2VsZWN0IExhYiBWUEMuXApcCiAgICBUaGUgTGFiIFZQQyB3YXMgY3JlYXRlZCB1c2luZyBhbiBBV1MgQ2xvdWRGb3JtYXRpb24gdGVtcGxhdGUgZHVyaW5nIHRoZSBzZXR1cCBwcm9jZXNzIG9mIHlvdXIgbGFiLiBUaGlzIFZQQyBpbmNsdWRlcyB0d28gcHVibGljIHN1Ym5ldHMgaW4gdHdvIGRpZmZlcmVudCBBdmFpbGFiaWxpdHkgWm9uZXMuXApcCiAgICBOb3RlOiBLZWVwIHRoZSBkZWZhdWx0IHN1Ym5ldCBQdWJsaWNTdWJuZXQxLiBUaGlzIGlzIHRoZSBzdWJuZXQgaW4gd2hpY2ggdGhlIGluc3RhbmNlIHdpbGwgcnVuLiBOb3RpY2UgYWxzbyB0aGF0IGJ5IGRlZmF1bHQsIHRoZSBpbnN0YW5jZSB3aWxsIGJlIGFzc2lnbmVkIGEgcHVibGljIElQIGFkZHJlc3MuXApcCjMuIFVuZGVyIEZpcmV3YWxsIChzZWN1cml0eSBncm91cHMpLCBjaG9vc2UgIENyZWF0ZSBzZWN1cml0eSBncm91cCBhbmQgY29uZmlndXJlOlwKXAogICAgKiBTZWN1cml0eSBncm91cCBuYW1lOiBXZWIgU2VydmVyIHNlY3VyaXR5IGdyb3VwXAogICAgKiBEZXNjcmlwdGlvbjogU2VjdXJpdHkgZ3JvdXAgZm9yIG15IHdlYiBzZXJ2ZXJcClwKICAgICAgICAgQSBzZWN1cml0eSBncm91cCBhY3RzIGFzIGEgdmlydHVhbCBmaXJld2FsbCB0aGF0IGNvbnRyb2xzIHRoZSB0cmFmZmljIGZvciBvbmUgb3IgbW9yZSBpbnN0YW5jZXMuIFdoZW4geW91IGxhdW5jaCBhbiBpbnN0YW5jZSwgeW91IGFzc29jaWF0ZSBvbmUgb3IgbW9yZSBzZWN1cml0eSBncm91cHMgd2l0aCB0aGUgaW5zdGFuY2UuIFlvdSBhZGQgcnVsZXMgdG8gZWFjaCBzZWN1cml0eSBncm91cCB0aGF0IGFsbG93IHRyYWZmaWMgdG8gb3IgZnJvbSBpdHMgYXNzb2NpYXRlZCBpbnN0YW5jZXMuIFlvdSBjYW4gbW9kaWZ5IHRoZSBydWxlcyBmb3IgYSBzZWN1cml0eSBncm91cCBhdCBhbnkgdGltZTsgdGhlIG5ldyBydWxlcyBhcmUgYXV0b21hdGljYWxseSBhcHBsaWVkIHRvIGFsbCBpbnN0YW5jZXMgdGhhdCBhcmUgYXNzb2NpYXRlZCB3aXRoIHRoZSBzZWN1cml0eSBncm91cC5cClwKICAgICogVW5kZXIgSW5ib3VuZCBzZWN1cml0eSBncm91cCBydWxlcywgbm90aWNlIHRoYXQgb25lIHJ1bGUgZXhpc3RzLiBSZW1vdmUgdGhpcyBydWxlLlwKXApTdGVwIDY6IENvbmZpZ3VyZSBzdG9yYWdlXAoxLiBJbiB0aGUgQ29uZmlndXJlIHN0b3JhZ2Ugc2VjdGlvbiwga2VlcCB0aGUgZGVmYXVsdCBzZXR0aW5ncy5cClwKICAgIEFtYXpvbiBFQzIgc3RvcmVzIGRhdGEgb24gYSBuZXR3b3JrLWF0dGFjaGVkIHZpcnR1YWwgZGlzayBjYWxsZWQgRWxhc3RpYyBCbG9jayBTdG9yZS5cClwKICAgIFlvdSB3aWxsIGxhdW5jaCB0aGUgQW1hem9uIEVDMiBpbnN0YW5jZSB1c2luZyBhIGRlZmF1bHQgOCBHaUIgZGlzayB2b2x1bWUuIFRoaXMgd2lsbCBiZSB5b3VyIHJvb3Qgdm9sdW1lIChhbHNvIGtub3duIGFzIGEgJ2Jvb3QnIHZvbHVtZSkuXApcClwKU3RlcCA3OiBBZHZhbmNlZCBkZXRhaWxzXApcCjEuIEV4cGFuZCAgQWR2YW5jZWQgZGV0YWlscy5cClwKMi4gRm9yIFRlcm1pbmF0aW9uIHByb3RlY3Rpb24sIHNlbGVjdCBFbmFibGUuXApcCjMuIFdoZW4gYW4gQW1hem9uIEVDMiBpbnN0YW5jZSBpcyBubyBsb25nZXIgcmVxdWlyZWQsIGl0IGNhbiBiZSB0ZXJtaW5hdGVkLCB3aGljaCBtZWFucyB0aGF0IHRoZSBpbnN0YW5jZSBpcyBkZWxldGVkIGFuZCBpdHMgcmVzb3VyY2VzIGFyZSByZWxlYXNlZC4gQSB0ZXJtaW5hdGVkIGluc3RhbmNlIGNhbm5vdCBiZSBhY2Nlc3NlZCBhZ2FpbiBhbmQgdGhlIGRhdGEgdGhhdCB3YXMgb24gaXQgY2Fubm90IGJlIHJlY292ZXJlZC4gSWYgeW91IHdhbnQgdG8gcHJldmVudCB0aGUgaW5zdGFuY2UgZnJvbSBiZWluZyBhY2NpZGVudGFsbHkgdGVybWluYXRlZCwgeW91IGNhbiBlbmFibGUgdGVybWluYXRpb24gcHJvdGVjdGlvbiBmb3IgdGhlIGluc3RhbmNlLCB3aGljaCBwcmV2ZW50cyBpdCBmcm9tIGJlaW5nIHRlcm1pbmF0ZWQgYXMgbG9uZyBhcyB0aGlzIHNldHRpbmcgcmVtYWlucyBlbmFibGVkLlwKXAogICAgU2Nyb2xsIHRvIHRoZSBib3R0b20gb2YgdGhlIHBhZ2UgYW5kIHRoZW4gY29weSBhbmQgcGFzdGUgdGhlIGNvZGUgc2hvd24gYmVsb3cgaW50byB0aGUgVXNlciBkYXRhIGJveDpcClwKICAgIGBgYFwKICAgICMhL2Jpbi9iYXNoXAogICAgZG5mIGluc3RhbGwgLXkgaHR0cGRcCiAgICBzeXN0ZW1jdGwgZW5hYmxlIGh0dHBkXAogICAgc3lzdGVtY3RsIHN0YXJ0IGh0dHBkXAogICAgZWNobyAnPGh0bWw+PGgxPkhlbGxvIEZyb20gWW91ciBXZWIgU2VydmVyITwvaDE+PC9odG1sPicgPiAvdmFyL3d3dy9odG1sL2luZGV4Lmh0bWxcCiAgICBgYGBcClwKICAgIFdoZW4geW91IGxhdW5jaCBhbiBpbnN0YW5jZSwgeW91IGNhbiBwYXNzIHVzZXIgZGF0YSB0byB0aGUgaW5zdGFuY2UgdGhhdCBjYW4gYmUgdXNlZCB0byBwZXJmb3JtIGF1dG9tYXRlZCBpbnN0YWxsYXRpb24gYW5kIGNvbmZpZ3VyYXRpb24gdGFza3MgYWZ0ZXIgdGhlIGluc3RhbmNlIHN0YXJ0cy5cClwKICAgIFlvdXIgaW5zdGFuY2UgaXMgcnVubmluZyBBbWF6b24gTGludXggMjAyMy4gVGhlIHNoZWxsIHNjcmlwdCB5b3UgaGF2ZSBzcGVjaWZpZWQgd2lsbCBydW4gYXMgdGhlIHJvb3QgZ3Vlc3QgT1MgdXNlciB3aGVuIHRoZSBpbnN0YW5jZSBzdGFydHMuIFRoZSBzY3JpcHQgd2lsbDpcClwKICAgICogSW5zdGFsbCBhbiBBcGFjaGUgd2ViIHNlcnZlciAoaHR0cGQpXAogICAgKiBDb25maWd1cmUgdGhlIHdlYiBzZXJ2ZXIgdG8gYXV0b21hdGljYWxseSBzdGFydCBvbiBib290XAogICAgKiBSdW4gdGhlIFdlYiBzZXJ2ZXIgb25jZSBpdCBoYXMgZmluaXNoZWQgaW5zdGFsbGluZ1wKICAgICogQ3JlYXRlIGEgc2ltcGxlIHdlYiBwYWdlXApcClwKIyMjIFN0ZXAgODogTGF1bmNoIHRoZSBpbnN0YW5jZVwKXAoxLiBBdCB0aGUgYm90dG9tIG9mIHRoZSBTdW1tYXJ5IHBhbmVsIGNob29zZSBMYXVuY2ggaW5zdGFuY2VcClwKICAgIFlvdSB3aWxsIHNlZSBhIFN1Y2Nlc3MgbWVzc2FnZS5cClwKMi4gQ2hvb3NlIFZpZXcgYWxsIGluc3RhbmNlc1wKXAogICAgKiBJbiB0aGUgSW5zdGFuY2VzIGxpc3QsIHNlbGVjdCAgV2ViIFNlcnZlci4gXApcCiAgICAqIFJldmlldyB0aGUgaW5mb3JtYXRpb24gZGlzcGxheWVkIGluIHRoZSBEZXRhaWxzIHRhYi4gSXQgaW5jbHVkZXMgaW5mb3JtYXRpb24gYWJvdXQgdGhlIGluc3RhbmNlIHR5cGUsIHNlY3VyaXR5IHNldHRpbmdzIGFuZCBuZXR3b3JrIHNldHRpbmdzLlwKXAogICAgVGhlIGluc3RhbmNlIGlzIGFzc2lnbmVkIGEgUHVibGljIElQdjQgRE5TIHRoYXQgeW91IGNhbiB1c2UgdG8gY29udGFjdCB0aGUgaW5zdGFuY2UgZnJvbSB0aGUgSW50ZXJuZXQuXApcCiAgICAgVG8gdmlldyBtb3JlIGluZm9ybWF0aW9uLCBkcmFnIHRoZSB3aW5kb3cgZGl2aWRlciB1cHdhcmRzLlwKXAogICAgIEF0IGZpcnN0LCB0aGUgaW5zdGFuY2Ugd2lsbCBhcHBlYXIgaW4gYSBQZW5kaW5nIHN0YXRlLCB3aGljaCBtZWFucyBpdCBpcyBiZWluZyBsYXVuY2hlZC4gSXQgd2lsbCB0aGVuIGNoYW5nZSB0byBJbml0aWFsaXppbmcsIGFuZCBmaW5hbGx5IHRvIFJ1bm5pbmcuXApcCjMuIFdhaXQgZm9yIHlvdXIgaW5zdGFuY2UgdG8gZGlzcGxheSB0aGUgZm9sbG93aW5nOlwKXAogICAgKiBJbnN0YW5jZSBTdGF0ZTogIFJ1bm5pbmdcClwKICAgICogU3RhdHVzIENoZWNrczogICAyLzIgY2hlY2tzIHBhc3NlZFwKfQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAAIf3oGm2AQAAAAAAAAAAAAA=</rtfd>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC6LHQAAKwAAAAEAAACDHQAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHg1NDBcdHgxMDgwXHR4MTYyMFx0eDIxNjBcdHgyNzAwXHR4MzI0MFx0eDM3ODBcdHg0MzIwXHNsMjg4XHNsbXVsdDFcc2I0MFxzYTQwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczMyIFxjZjIgMS4gSW4gdGhlIEFXUyBNYW5hZ2VtZW50IENvbnNvbGUgY2hvb3NlICBTZXJ2aWNlcywgY2hvb3NlIENvbXB1dGUgYW5kIHRoZW4gY2hvb3NlIEVDMi5cClwKICAgIE5vdGU6IFZlcmlmeSB0aGF0IHlvdXIgRUMyIGNvbnNvbGUgaXMgY3VycmVudGx5IG1hbmFnaW5nIHJlc291cmNlcyBpbiB0aGUgTi4gVmlyZ2luaWEgKHVzLWVhc3QtMSkgcmVnaW9uLiAgWW91IGNhbiB2ZXJpZnkgdGhpcyBieSBsb29raW5nIGF0IHRoZSBkcm9wIGRvd24gbWVudSBhdCB0aGUgdG9wIG9mIHRoZSBzY3JlZW4sIHRvIHRoZSBsZWZ0IG9mIHlvdXIgdXNlcm5hbWUuIElmIGl0IGRvZXMgbm90IGFscmVhZHkgaW5kaWNhdGUgTi4gVmlyZ2luaWEsIGNob29zZSB0aGUgTi4gVmlyZ2luaWEgcmVnaW9uIGZyb20gdGhlIHJlZ2lvbiBtZW51IGJlZm9yZSBwcm9jZWVkaW5nIHRvIHRoZSBuZXh0IHN0ZXAuXApcCjIuIENob29zZSB0aGUgTGF1bmNoIGluc3RhbmNlIG1lbnUgYW5kIHNlbGVjdCBMYXVuY2ggaW5zdGFuY2UuXApcClwKIyMjIE5hbWUgYW5kIHRhZ3NcClwKMS4gR2l2ZSB0aGUgaW5zdGFuY2UgdGhlIG5hbWUgV2ViIFNlcnZlci5cClwKICAgIFRoZSBOYW1lIHlvdSBnaXZlIHRoaXMgaW5zdGFuY2Ugd2lsbCBiZSBzdG9yZWQgYXMgYSB0YWcuIFRhZ3MgZW5hYmxlIHlvdSB0byBjYXRlZ29yaXplIHlvdXIgQVdTIHJlc291cmNlcyBpbiBkaWZmZXJlbnQgd2F5cywgZm9yIGV4YW1wbGUsIGJ5IHB1cnBvc2UsIG93bmVyLCBvciBlbnZpcm9ubWVudC4gVGhpcyBpcyB1c2VmdWwgd2hlbiB5b3UgaGF2ZSBtYW55IHJlc291cmNlcyBvZiB0aGUgc2FtZSB0eXBlIFwnOTcgeW91IGNhbiBxdWlja2x5IGlkZW50aWZ5IGEgc3BlY2lmaWMgcmVzb3VyY2UgYmFzZWQgb24gdGhlIHRhZ3MgeW91IGhhdmUgYXNzaWduZWQgdG8gaXQuIEVhY2ggdGFnIGNvbnNpc3RzIG9mIGEgS2V5IGFuZCBhIFZhbHVlLCBib3RoIG9mIHdoaWNoIHlvdSBkZWZpbmUuIFlvdSBjYW4gZGVmaW5lIG11bHRpcGxlIHRhZ3MgdG8gYXNzb2NpYXRlIHdpdGggdGhlIGluc3RhbmNlIGlmIHlvdSB3YW50IHRvLlwKXAogICAgSW4gdGhpcyBjYXNlLCB0aGUgdGFnIHRoYXQgd2lsbCBiZSBjcmVhdGVkIHdpbGwgY29uc2lzdCBvZiBhIGtleSBjYWxsZWQgTmFtZSB3aXRoIGEgdmFsdWUgb2YgV2ViIFNlcnZlclwKXApcCiMjIyBBcHBsaWNhdGlvbiBhbmQgT1MgSW1hZ2VzIChBbWF6b24gTWFjaGluZSBJbWFnZSlcClwKMS4gSW4gdGhlIGxpc3Qgb2YgYXZhaWxhYmxlIFF1aWNrIFN0YXJ0IEFNSXMsIGtlZXAgdGhlIGRlZmF1bHQgQW1hem9uIExpbnV4IEFNSSBzZWxlY3RlZC4gXApcCjIuIEFsc28ga2VlcCB0aGUgZGVmYXVsdCBBbWF6b24gTGludXggMjAyMyBBTUkgc2VsZWN0ZWQuXApcCiAgICBBbiBBbWF6b24gTWFjaGluZSBJbWFnZSAoQU1JKSBwcm92aWRlcyB0aGUgaW5mb3JtYXRpb24gcmVxdWlyZWQgdG8gbGF1bmNoIGFuIGluc3RhbmNlLCB3aGljaCBpcyBhIHZpcnR1YWwgc2VydmVyIGluIHRoZSBjbG91ZC4gQW4gQU1JIGluY2x1ZGVzOlwKXAogICAgKiBBIHRlbXBsYXRlIGZvciB0aGUgcm9vdCB2b2x1bWUgZm9yIHRoZSBpbnN0YW5jZSAoZm9yIGV4YW1wbGUsIGFuIG9wZXJhdGluZyBzeXN0ZW0gb3IgYW4gYXBwbGljYXRpb24gc2VydmVyIHdpdGggYXBwbGljYXRpb25zKVwKXAogICAgKiBMYXVuY2ggcGVybWlzc2lvbnMgdGhhdCBjb250cm9sIHdoaWNoIEFXUyBhY2NvdW50cyBjYW4gdXNlIHRoZSBBTUkgdG8gbGF1bmNoIGluc3RhbmNlc1wKXAogICAgKiBBIGJsb2NrIGRldmljZSBtYXBwaW5nIHRoYXQgc3BlY2lmaWVzIHRoZSB2b2x1bWVzIHRvIGF0dGFjaCB0byB0aGUgaW5zdGFuY2Ugd2hlbiBpdCBpcyBsYXVuY2hlZFwKXAogICAgVGhlIFF1aWNrIFN0YXJ0IGxpc3QgY29udGFpbnMgdGhlIG1vc3QgY29tbW9ubHktdXNlZCBBTUlzLiBZb3UgY2FuIGFsc28gY3JlYXRlIHlvdXIgb3duIEFNSSBvciBzZWxlY3QgYW4gQU1JIGZyb20gdGhlIEFXUyBNYXJrZXRwbGFjZSwgYW4gb25saW5lIHN0b3JlIHdoZXJlIHlvdSBjYW4gc2VsbCBvciBidXkgc29mdHdhcmUgdGhhdCBydW5zIG9uIEFXUy5cClwKIyMjIEluc3RhbmNlIHR5cGVcClwKMS4gSW4gdGhlIEluc3RhbmNlIHR5cGUgcGFuZWwsIGtlZXAgdGhlIGRlZmF1bHQgdDIubWljcm8gc2VsZWN0ZWQuXApcCiAgICBBbWF6b24gRUMyIHByb3ZpZGVzIGEgd2lkZSBzZWxlY3Rpb24gb2YgaW5zdGFuY2UgdHlwZXMgb3B0aW1pemVkIHRvIGZpdCBkaWZmZXJlbnQgdXNlIGNhc2VzLiBJbnN0YW5jZSB0eXBlcyBjb21wcmlzZSB2YXJ5aW5nIGNvbWJpbmF0aW9ucyBvZiBDUFUsIG1lbW9yeSwgc3RvcmFnZSwgYW5kIG5ldHdvcmtpbmcgY2FwYWNpdHkgYW5kIGdpdmUgeW91IHRoZSBmbGV4aWJpbGl0eSB0byBjaG9vc2UgdGhlIGFwcHJvcHJpYXRlIG1peCBvZiByZXNvdXJjZXMgZm9yIHlvdXIgYXBwbGljYXRpb25zLiBFYWNoIGluc3RhbmNlIHR5cGUgaW5jbHVkZXMgb25lIG9yIG1vcmUgaW5zdGFuY2Ugc2l6ZXMsIGFsbG93aW5nIHlvdSB0byBzY2FsZSB5b3VyIHJlc291cmNlcyB0byB0aGUgcmVxdWlyZW1lbnRzIG9mIHlvdXIgdGFyZ2V0IHdvcmtsb2FkLlwKXAogICAgVGhlIHQyLm1pY3JvIGluc3RhbmNlIHR5cGUgaGFzIDEgdmlydHVhbCBDUFUgYW5kIDEgR2lCIG9mIG1lbW9yeS4gXApcCiAgICBOb3RlOiBZb3UgbWF5IGJlIHJlc3RyaWN0ZWQgZnJvbSB1c2luZyBvdGhlciBpbnN0YW5jZSB0eXBlcyBpbiB0aGlzIGxhYi5cClwKIyMjIEtleSBwYWlyIChsb2dpbilcClwKMS4gRm9yIEtleSBwYWlyIG5hbWUgLSByZXF1aXJlZCwgY2hvb3NlIHZvY2tleS4gXApcCiAgICBBbWF6b24gRUMyIHVzZXMgcHVibGljXCc5NmtleSBjcnlwdG9ncmFwaHkgdG8gZW5jcnlwdCBhbmQgZGVjcnlwdCBsb2dpbiBpbmZvcm1hdGlvbi4gVG8gZW5zdXJlIHlvdSB3aWxsIGJlIGFibGUgdG8gbG9nIGluIHRvIHRoZSBndWVzdCBPUyBvZiB0aGUgaW5zdGFuY2UgeW91IGNyZWF0ZSwgeW91IGlkZW50aWZ5IGFuIGV4aXN0aW5nIGtleSBwYWlyIG9yIGNyZWF0ZSBhIG5ldyBrZXkgcGFpciB3aGVuIGxhdW5jaGluZyB0aGUgaW5zdGFuY2UuIEFtYXpvbiBFQzIgdGhlbiBpbnN0YWxscyB0aGUga2V5IG9uIHRoZSBndWVzdCBPUyB3aGVuIHRoZSBpbnN0YW5jZSBpcyBsYXVuY2hlZC4gIFRoYXQgd2F5LCB3aGVuIHlvdSBhdHRlbXB0IHRvIGxvZ2luIHRvIHRoZSBpbnN0YW5jZSBhbmQgeW91IHByb3ZpZGUgdGhlIHByaXZhdGUga2V5LCB5b3Ugd2lsbCBiZSBhdXRob3JpemVkIHRvIGNvbm5lY3QgdG8gdGhlIGluc3RhbmNlLlwKXAogICAgTm90ZTogSW4gdGhpcyBsYWIgeW91IHdpbGwgbm90IGFjdHVhbGx5IHVzZSB0aGUga2V5IHBhaXIgeW91IGhhdmUgc3BlY2lmaWVkIHRvIGxvZyBpbnRvIHlvdXIgaW5zdGFuY2UuXApcCiMjIyBOZXR3b3JrIHNldHRpbmdzXApcCjEuIE5leHQgdG8gTmV0d29yayBzZXR0aW5ncywgY2hvb3NlIEVkaXQuXApcCjIuIEZvciBWUEMsIHNlbGVjdCBMYWIgVlBDLlwKXAogICAgVGhlIExhYiBWUEMgd2FzIGNyZWF0ZWQgdXNpbmcgYW4gQVdTIENsb3VkRm9ybWF0aW9uIHRlbXBsYXRlIGR1cmluZyB0aGUgc2V0dXAgcHJvY2VzcyBvZiB5b3VyIGxhYi4gVGhpcyBWUEMgaW5jbHVkZXMgdHdvIHB1YmxpYyBzdWJuZXRzIGluIHR3byBkaWZmZXJlbnQgQXZhaWxhYmlsaXR5IFpvbmVzLlwKXAogICAgTm90ZTogS2VlcCB0aGUgZGVmYXVsdCBzdWJuZXQgUHVibGljU3VibmV0MS4gVGhpcyBpcyB0aGUgc3VibmV0IGluIHdoaWNoIHRoZSBpbnN0YW5jZSB3aWxsIHJ1bi4gTm90aWNlIGFsc28gdGhhdCBieSBkZWZhdWx0LCB0aGUgaW5zdGFuY2Ugd2lsbCBiZSBhc3NpZ25lZCBhIHB1YmxpYyBJUCBhZGRyZXNzLlwKXAozLiBVbmRlciBGaXJld2FsbCAoc2VjdXJpdHkgZ3JvdXBzKSwgY2hvb3NlICBDcmVhdGUgc2VjdXJpdHkgZ3JvdXAgYW5kIGNvbmZpZ3VyZTpcClwKICAgICogU2VjdXJpdHkgZ3JvdXAgbmFtZTogV2ViIFNlcnZlciBzZWN1cml0eSBncm91cFwKICAgICogRGVzY3JpcHRpb246IFNlY3VyaXR5IGdyb3VwIGZvciBteSB3ZWIgc2VydmVyXApcCiAgICAgICAgIEEgc2VjdXJpdHkgZ3JvdXAgYWN0cyBhcyBhIHZpcnR1YWwgZmlyZXdhbGwgdGhhdCBjb250cm9scyB0aGUgdHJhZmZpYyBmb3Igb25lIG9yIG1vcmUgaW5zdGFuY2VzLiBXaGVuIHlvdSBsYXVuY2ggYW4gaW5zdGFuY2UsIHlvdSBhc3NvY2lhdGUgb25lIG9yIG1vcmUgc2VjdXJpdHkgZ3JvdXBzIHdpdGggdGhlIGluc3RhbmNlLiBZb3UgYWRkIHJ1bGVzIHRvIGVhY2ggc2VjdXJpdHkgZ3JvdXAgdGhhdCBhbGxvdyB0cmFmZmljIHRvIG9yIGZyb20gaXRzIGFzc29jaWF0ZWQgaW5zdGFuY2VzLiBZb3UgY2FuIG1vZGlmeSB0aGUgcnVsZXMgZm9yIGEgc2VjdXJpdHkgZ3JvdXAgYXQgYW55IHRpbWU7IHRoZSBuZXcgcnVsZXMgYXJlIGF1dG9tYXRpY2FsbHkgYXBwbGllZCB0byBhbGwgaW5zdGFuY2VzIHRoYXQgYXJlIGFzc29jaWF0ZWQgd2l0aCB0aGUgc2VjdXJpdHkgZ3JvdXAuXApcCiAgICAqIFVuZGVyIEluYm91bmQgc2VjdXJpdHkgZ3JvdXAgcnVsZXMsIG5vdGljZSB0aGF0IG9uZSBydWxlIGV4aXN0cy4gUmVtb3ZlIHRoaXMgcnVsZS5cClwKIyMjIENvbmZpZ3VyZSBzdG9yYWdlXAoxLiBJbiB0aGUgQ29uZmlndXJlIHN0b3JhZ2Ugc2VjdGlvbiwga2VlcCB0aGUgZGVmYXVsdCBzZXR0aW5ncy5cClwKICAgIEFtYXpvbiBFQzIgc3RvcmVzIGRhdGEgb24gYSBuZXR3b3JrLWF0dGFjaGVkIHZpcnR1YWwgZGlzayBjYWxsZWQgRWxhc3RpYyBCbG9jayBTdG9yZS5cClwKICAgIFlvdSB3aWxsIGxhdW5jaCB0aGUgQW1hem9uIEVDMiBpbnN0YW5jZSB1c2luZyBhIGRlZmF1bHQgOCBHaUIgZGlzayB2b2x1bWUuIFRoaXMgd2lsbCBiZSB5b3VyIHJvb3Qgdm9sdW1lIChhbHNvIGtub3duIGFzIGEgJ2Jvb3QnIHZvbHVtZSkuXApcClwKIyMjIEFkdmFuY2VkIGRldGFpbHNcClwKMS4gRXhwYW5kICBBZHZhbmNlZCBkZXRhaWxzLlwKXAoyLiBGb3IgVGVybWluYXRpb24gcHJvdGVjdGlvbiwgc2VsZWN0IEVuYWJsZS5cClwKMy4gV2hlbiBhbiBBbWF6b24gRUMyIGluc3RhbmNlIGlzIG5vIGxvbmdlciByZXF1aXJlZCwgaXQgY2FuIGJlIHRlcm1pbmF0ZWQsIHdoaWNoIG1lYW5zIHRoYXQgdGhlIGluc3RhbmNlIGlzIGRlbGV0ZWQgYW5kIGl0cyByZXNvdXJjZXMgYXJlIHJlbGVhc2VkLiBBIHRlcm1pbmF0ZWQgaW5zdGFuY2UgY2Fubm90IGJlIGFjY2Vzc2VkIGFnYWluIGFuZCB0aGUgZGF0YSB0aGF0IHdhcyBvbiBpdCBjYW5ub3QgYmUgcmVjb3ZlcmVkLiBJZiB5b3Ugd2FudCB0byBwcmV2ZW50IHRoZSBpbnN0YW5jZSBmcm9tIGJlaW5nIGFjY2lkZW50YWxseSB0ZXJtaW5hdGVkLCB5b3UgY2FuIGVuYWJsZSB0ZXJtaW5hdGlvbiBwcm90ZWN0aW9uIGZvciB0aGUgaW5zdGFuY2UsIHdoaWNoIHByZXZlbnRzIGl0IGZyb20gYmVpbmcgdGVybWluYXRlZCBhcyBsb25nIGFzIHRoaXMgc2V0dGluZyByZW1haW5zIGVuYWJsZWQuXApcCiAgICBTY3JvbGwgdG8gdGhlIGJvdHRvbSBvZiB0aGUgcGFnZSBhbmQgdGhlbiBjb3B5IGFuZCBwYXN0ZSB0aGUgY29kZSBzaG93biBiZWxvdyBpbnRvIHRoZSBVc2VyIGRhdGEgYm94OlwKXAogICAgYGBgXAogICAgIyEvYmluL2Jhc2hcCiAgICBkbmYgaW5zdGFsbCAteSBodHRwZFwKICAgIHN5c3RlbWN0bCBlbmFibGUgaHR0cGRcCiAgICBzeXN0ZW1jdGwgc3RhcnQgaHR0cGRcCiAgICBlY2hvICc8aHRtbD48aDE+SGVsbG8gRnJvbSBZb3VyIFdlYiBTZXJ2ZXIhPC9oMT48L2h0bWw+JyA+IC92YXIvd3d3L2h0bWwvaW5kZXguaHRtbFwKICAgIGBgYFwKXAogICAgV2hlbiB5b3UgbGF1bmNoIGFuIGluc3RhbmNlLCB5b3UgY2FuIHBhc3MgdXNlciBkYXRhIHRvIHRoZSBpbnN0YW5jZSB0aGF0IGNhbiBiZSB1c2VkIHRvIHBlcmZvcm0gYXV0b21hdGVkIGluc3RhbGxhdGlvbiBhbmQgY29uZmlndXJhdGlvbiB0YXNrcyBhZnRlciB0aGUgaW5zdGFuY2Ugc3RhcnRzLlwKXAogICAgWW91ciBpbnN0YW5jZSBpcyBydW5uaW5nIEFtYXpvbiBMaW51eCAyMDIzLiBUaGUgc2hlbGwgc2NyaXB0IHlvdSBoYXZlIHNwZWNpZmllZCB3aWxsIHJ1biBhcyB0aGUgcm9vdCBndWVzdCBPUyB1c2VyIHdoZW4gdGhlIGluc3RhbmNlIHN0YXJ0cy4gVGhlIHNjcmlwdCB3aWxsOlwKXAogICAgKiBJbnN0YWxsIGFuIEFwYWNoZSB3ZWIgc2VydmVyIChodHRwZClcCiAgICAqIENvbmZpZ3VyZSB0aGUgd2ViIHNlcnZlciB0byBhdXRvbWF0aWNhbGx5IHN0YXJ0IG9uIGJvb3RcCiAgICAqIFJ1biB0aGUgV2ViIHNlcnZlciBvbmNlIGl0IGhhcyBmaW5pc2hlZCBpbnN0YWxsaW5nXAogICAgKiBDcmVhdGUgYSBzaW1wbGUgd2ViIHBhZ2VcClwKXAojIyMgTGF1bmNoIHRoZSBpbnN0YW5jZVwKXAoxLiBBdCB0aGUgYm90dG9tIG9mIHRoZSBTdW1tYXJ5IHBhbmVsIGNob29zZSBMYXVuY2ggaW5zdGFuY2VcClwKICAgIFlvdSB3aWxsIHNlZSBhIFN1Y2Nlc3MgbWVzc2FnZS5cClwKMi4gQ2hvb3NlIFZpZXcgYWxsIGluc3RhbmNlc1wKXAogICAgKiBJbiB0aGUgSW5zdGFuY2VzIGxpc3QsIHNlbGVjdCAgV2ViIFNlcnZlci4gXApcCiAgICAqIFJldmlldyB0aGUgaW5mb3JtYXRpb24gZGlzcGxheWVkIGluIHRoZSBEZXRhaWxzIHRhYi4gSXQgaW5jbHVkZXMgaW5mb3JtYXRpb24gYWJvdXQgdGhlIGluc3RhbmNlIHR5cGUsIHNlY3VyaXR5IHNldHRpbmdzIGFuZCBuZXR3b3JrIHNldHRpbmdzLlwKXAogICAgVGhlIGluc3RhbmNlIGlzIGFzc2lnbmVkIGEgUHVibGljIElQdjQgRE5TIHRoYXQgeW91IGNhbiB1c2UgdG8gY29udGFjdCB0aGUgaW5zdGFuY2UgZnJvbSB0aGUgSW50ZXJuZXQuXApcCiAgICAgVG8gdmlldyBtb3JlIGluZm9ybWF0aW9uLCBkcmFnIHRoZSB3aW5kb3cgZGl2aWRlciB1cHdhcmRzLlwKXAogICAgIEF0IGZpcnN0LCB0aGUgaW5zdGFuY2Ugd2lsbCBhcHBlYXIgaW4gYSBQZW5kaW5nIHN0YXRlLCB3aGljaCBtZWFucyBpdCBpcyBiZWluZyBsYXVuY2hlZC4gSXQgd2lsbCB0aGVuIGNoYW5nZSB0byBJbml0aWFsaXppbmcsIGFuZCBmaW5hbGx5IHRvIFJ1bm5pbmcuXApcCjMuIFdhaXQgZm9yIHlvdXIgaW5zdGFuY2UgdG8gZGlzcGxheSB0aGUgZm9sbG93aW5nOlwKXAogICAgKiBJbnN0YW5jZSBTdGF0ZTogIFJ1bm5pbmdcClwKICAgICogU3RhdHVzIENoZWNrczogICAyLzIgY2hlY2tzIHBhc3NlZFwKfQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAACFRvWm2AQAAAAAAAAAAAAA=</rtfd>
 </item>
 <item ID="1772156191" Creator="Robert Hamrick" proto="Markdown" >
 <attribute name="Created" >2026-02-26T17:36:30-07:00</attribute>
@@ -5312,17 +5312,17 @@ Balance cost of improvement vs benefits to users.</text>
 <attribute name="Created" >2026-02-22T12:40:40-07:00</attribute>
 <attribute name="DominantLanguage" >en</attribute>
 <attribute name="Height" >3</attribute>
-<attribute name="Modified" >2026-03-14T14:51:59-07:00</attribute>
+<attribute name="Modified" >2026-03-17T06:22:59-07:00</attribute>
 <attribute name="NLOrganizations" >API;IP;Lambda;TLS;UDP</attribute>
 <attribute name="Name" >10.1 Elastic Load Balancing</attribute>
-<attribute name="Sentiment" >-0.4578947472</attribute>
-<attribute name="Sentiments" >-0.6;-1;-0.6;-0.6;-0.4;-0.2;-0.8;0.6;-0.6;0.2;-0.6;-0.4;-0.6;-0.8;0.8;-0.4;-0.4;-0.4;-0.8;-0.4;-0.8;-0.8;-0.6;-0.6;0.4;-0.6;-1;-0.8;-0.4;-0.4;-0.8;-0.6;0.2;-0.2;-0.4;-0.6;-0.8;-0.6</attribute>
+<attribute name="Sentiment" >-0.4526315888</attribute>
+<attribute name="Sentiments" >-0.6;-1;-0.4;-0.6;-0.4;-0.2;-0.8;0.6;-0.6;0.2;-0.6;-0.4;-0.6;-0.8;0.8;-0.4;-0.4;-0.4;-0.8;-0.4;-0.8;-0.8;-0.6;-0.6;0.4;-0.6;-1;-0.8;-0.4;-0.4;-0.8;-0.6;0.2;-0.2;-0.4;-0.6;-0.8;-0.6</attribute>
 <attribute name="Width" >5</attribute>
 <attribute name="Xpos" >75</attribute>
 <attribute name="Ypos" >0</attribute>
 <text >ELB distributes incoming application or network traffic across multiple targets (EC2 instances, containers, IP addresses, Lambda functions) in a single Availability Zone or across multiple Availability Zones.
 
-Scales load balancer a traffic to application changes over time.
+Scales load balancer as traffic to application changes over time.
 
 Types of load balancers:
 * application load balancer
@@ -5363,7 +5363,7 @@ Load balancer monitoring.
 * AWS CloudTrail logs:  information about calls made to load balancer API and store as log files in S3
     * capture who, what, when, and where of API interactions with AWS services
 	</text>
-<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC4tCwAAKwAAAAEAAAAlCwAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHg1NDBcdHgxMDgwXHR4MTYyMFx0eDIxNjBcdHgyNzAwXHR4MzI0MFx0eDM3ODBcdHg0MzIwXHNsMjg4XHNsbXVsdDFcc2I0MFxzYTQwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczMyIFxjZjIgRUxCIGRpc3RyaWJ1dGVzIGluY29taW5nIGFwcGxpY2F0aW9uIG9yIG5ldHdvcmsgdHJhZmZpYyBhY3Jvc3MgbXVsdGlwbGUgdGFyZ2V0cyAoRUMyIGluc3RhbmNlcywgY29udGFpbmVycywgSVAgYWRkcmVzc2VzLCBMYW1iZGEgZnVuY3Rpb25zKSBpbiBhIHNpbmdsZSBBdmFpbGFiaWxpdHkgWm9uZSBvciBhY3Jvc3MgbXVsdGlwbGUgQXZhaWxhYmlsaXR5IFpvbmVzLlwKXApTY2FsZXMgbG9hZCBiYWxhbmNlciBhIHRyYWZmaWMgdG8gYXBwbGljYXRpb24gY2hhbmdlcyBvdmVyIHRpbWUuXApcClR5cGVzIG9mIGxvYWQgYmFsYW5jZXJzOlwKKiBhcHBsaWNhdGlvbiBsb2FkIGJhbGFuY2VyXAogICAgKiBpZGVhbCBmb3IgSFRUUChTKSB0cmFmZmljXAogICAgKiByb3V0ZXMgdHJhZmZpYyB0byB0YXJnZXRzIGJhc2VkIG9uIGNvbnRlbnQgb2YgcmVxdWVzdFwKICAgICogcHJvdmlkZXMgYWR2YW5jZWQgcmVxdWVzdCByb3V0aW5nIHRhcmdldGVkIGF0IGRlbGl2ZXJ5IG9mIG1vZGVybiBhcHBsaWNhdGlvbiBhcmNoaXRlY3R1cmVzLCBpbmNsdWRpbmcgbWljcm9zZXJ2aWNlcyBhbmQgY29udGFpbmVycy5cCiAgICAqIE9TSSBsYXllciA3IChhcHBsaWNhdGlvbilcCiAgICAqIHNlY3VyaXR5OiBsYXRlc3QgU1NMLCBUTFNcCiogbmV0d29yayBsb2FkIGJhbGFuY2VyXAogICAgKiBiYWxhbmNlcyBUQ1AsIFVEUCwgYW5kIFRMUyB0cmFmZmljIHdoZXJlIGV4dHJlbWUgcGVyZm9ybWFuY2UgaXMgcmVxdWlyZWRcCiAgICAqIHJvdXRlcyB0cmFmZmljIHRvIHRhcmdldHMgYmFzZWQgb24gSVAgcHJvdG9jb2wgZGF0YVwKICAgICogY2FuIGhhbmRsZSBtaWxsaW9ucyBvZiByZXF1ZXN0cyBwZXIgc2Vjb25kLCBsb3cgbGF0ZW5jeVwKICAgICogb3B0aW1pemVkIHRvIGhhbmRsZSBzdWRkZW4gYW5kIHZvbGF0aWxlIHRyYWZmaWMgcGF0dGVybnNcCiAgICAqIE9TSSBsYXllciA0ICh0cmFuc3BvcnQpXAoqIGNsYXNzaWMgbG9hZCBiYWxhbmNlciAocHJldmlvdXMgZ2VuZXJhdGlvbilcCiAgICAqIGJhbGFuY2VzIEhUVFAsIEhUVFBTLCBUQ1AsIFNTTCB0cmFmZmljXAogICAgKiBsb2FkIGJhbGFuY2luZyBhY3Jvc3MgbXVsdGlwbGUgRUMyIGluc3RhbmNlc1wKICAgICogT1NJIGxheWVycyA3IGFuZCA0XApcCkEgbG9hZCBiYWxhbmNlciBhY2NlcHRzIGluY29taW5nIHJlcXVlc3RzIGFuZCByb3V0ZXMgcmVxdWVzdHMgdG8gaXRzIHJlZ2lzdGVyZWQgdGFyZ2V0cyBpbiBvbmUgb3IgbW9yZSBBWnMuXApDb25maWd1cmUgdG8gYWNjZXB0IGluY29taW5nIHRyYWZmaWMgYnkgc3BlY2lmeWluZyBvbmUgb3IgbW9yZSBsaXN0ZW5lcnMuXApBIGxpc3RlbmVyIGlzIGEgcHJvY2VzcyB0aGF0IGNoZWNrcyBmb3IgY29ubmVjdGlvbiByZXF1ZXN0cy5cCkEgbGlzdGVuZXIgaXMgY29uZmlndXJlZFwKKiBhIHByb3RvY29sIGxpa2UgSFRUUCBhbmQgcG9ydCBudW1iZXIgbGlrZSA4MFwKKiBhIHByb3RvY29sIGFuZCBwb3J0IG51bWJlciBmb3IgY29ubmVjdGlvbnMgZnJvbSB0aGUgbG9hZCBiYWxhbmNlcnMgdG8gdGhlIHRhcmdldHNcCiogaGVhbHRoIGNoZWNrcyB1c2VkIHRvIG1vbml0b3IgcmVnaXN0ZXJlZCB0YXJnZXRzIHNvIGxvYWQgYmFsYW5jZXIgc2VuZHMgcmVxdWVzdHMgdG8gaGVhbHRoeSBpbnN0YW5jZXNcClwKV2l0aCBhbiBhcHBsaWNhdGlvbiBvciBuZXR3b3JrIGxvYWQgYmFsYW5jZXIsIHJlZ2lzdGVyIHRhcmdldHMgaW4gdGFyZ2V0IGdyb3VwcyBhbmQgcm91dGUgdHJhZmZpYyB0byB0YXJnZXQgZ3JvdXBzLlwKV2l0aCBhIGNsYXNzaWMgbG9hZCBiYWxhbmNlciwgeW91IHJlZ2lzdGVyIGluc3RhbmNlcyB3aXRoIHRoZSBsb2FkIGJhbGFuY2VyLlwKXApMb2FkIGJhbGFuY2VyIG1vbml0b3JpbmcuXAoqIEFtYXpvbiBDbG91ZFdhdGNoIG1ldHJpY3M6ICBFTEIgcHVibGlzaGVzIGRhdGEgdG8gQ2xvdWRXYXRjaCBmb3IgbG9hZCBiYWxhbmNlcnMgYW5kIHRhcmdldHM7IGFuZCByZXRyaWV2ZSBhcyB0aW1lIHNlcmllcyBkYXRhXAogICAgKiB2ZXJpZnkgdGhhdCBzeXN0ZW0gaXMgcGVyZm9ybWluZyBhcyBleHBlY3RlZFwKICAgICogY3JlYXRlIGFuZCBhbGFybSB0byBpbml0aWF0ZSBhbiBhY3Rpb24gaWYgYSBtZXRyaWMgZ29lcyBvdXRzaWRlIGEgYWNjZXB0YWJsZSByYW5nZVwKKiBhY2Nlc3MgbG9nczogIGluZm9ybWF0aW9uIGFib3V0IHJlcXVlc3RzIG1hZGUgdG8gbG9hZCBiYWxhbmNlclwKICAgICogYW5hbHl6ZSB0cmFmZmljIHBhdHRlcm5zXAogICAgKiB0cm91Ymxlc2hvb3QgcHJvYmxlbXMgYmV0d2VlbiBsb2FkIGJhbGFuY2VyIGFuZCBiYWNrZW5kIGFwcGxpY2F0aW9uc1wKKiBBV1MgQ2xvdWRUcmFpbCBsb2dzOiAgaW5mb3JtYXRpb24gYWJvdXQgY2FsbHMgbWFkZSB0byBsb2FkIGJhbGFuY2VyIEFQSSBhbmQgc3RvcmUgYXMgbG9nIGZpbGVzIGluIFMzXAogICAgKiBjYXB0dXJlIHdobywgd2hhdCwgd2hlbiwgYW5kIHdoZXJlIG9mIEFQSSBpbnRlcmFjdGlvbnMgd2l0aCBBV1Mgc2VydmljZXNcCgl9AQAAACMAAAABAAAABwAAAFRYVC5ydGYQAAAAf9i1abYBAAAAAAAAAAAAAA==</rtfd>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC4uCwAAKwAAAAEAAAAmCwAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHg1NDBcdHgxMDgwXHR4MTYyMFx0eDIxNjBcdHgyNzAwXHR4MzI0MFx0eDM3ODBcdHg0MzIwXHNsMjg4XHNsbXVsdDFcc2I0MFxzYTQwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczMyIFxjZjIgRUxCIGRpc3RyaWJ1dGVzIGluY29taW5nIGFwcGxpY2F0aW9uIG9yIG5ldHdvcmsgdHJhZmZpYyBhY3Jvc3MgbXVsdGlwbGUgdGFyZ2V0cyAoRUMyIGluc3RhbmNlcywgY29udGFpbmVycywgSVAgYWRkcmVzc2VzLCBMYW1iZGEgZnVuY3Rpb25zKSBpbiBhIHNpbmdsZSBBdmFpbGFiaWxpdHkgWm9uZSBvciBhY3Jvc3MgbXVsdGlwbGUgQXZhaWxhYmlsaXR5IFpvbmVzLlwKXApTY2FsZXMgbG9hZCBiYWxhbmNlciBhcyB0cmFmZmljIHRvIGFwcGxpY2F0aW9uIGNoYW5nZXMgb3ZlciB0aW1lLlwKXApUeXBlcyBvZiBsb2FkIGJhbGFuY2VyczpcCiogYXBwbGljYXRpb24gbG9hZCBiYWxhbmNlclwKICAgICogaWRlYWwgZm9yIEhUVFAoUykgdHJhZmZpY1wKICAgICogcm91dGVzIHRyYWZmaWMgdG8gdGFyZ2V0cyBiYXNlZCBvbiBjb250ZW50IG9mIHJlcXVlc3RcCiAgICAqIHByb3ZpZGVzIGFkdmFuY2VkIHJlcXVlc3Qgcm91dGluZyB0YXJnZXRlZCBhdCBkZWxpdmVyeSBvZiBtb2Rlcm4gYXBwbGljYXRpb24gYXJjaGl0ZWN0dXJlcywgaW5jbHVkaW5nIG1pY3Jvc2VydmljZXMgYW5kIGNvbnRhaW5lcnMuXAogICAgKiBPU0kgbGF5ZXIgNyAoYXBwbGljYXRpb24pXAogICAgKiBzZWN1cml0eTogbGF0ZXN0IFNTTCwgVExTXAoqIG5ldHdvcmsgbG9hZCBiYWxhbmNlclwKICAgICogYmFsYW5jZXMgVENQLCBVRFAsIGFuZCBUTFMgdHJhZmZpYyB3aGVyZSBleHRyZW1lIHBlcmZvcm1hbmNlIGlzIHJlcXVpcmVkXAogICAgKiByb3V0ZXMgdHJhZmZpYyB0byB0YXJnZXRzIGJhc2VkIG9uIElQIHByb3RvY29sIGRhdGFcCiAgICAqIGNhbiBoYW5kbGUgbWlsbGlvbnMgb2YgcmVxdWVzdHMgcGVyIHNlY29uZCwgbG93IGxhdGVuY3lcCiAgICAqIG9wdGltaXplZCB0byBoYW5kbGUgc3VkZGVuIGFuZCB2b2xhdGlsZSB0cmFmZmljIHBhdHRlcm5zXAogICAgKiBPU0kgbGF5ZXIgNCAodHJhbnNwb3J0KVwKKiBjbGFzc2ljIGxvYWQgYmFsYW5jZXIgKHByZXZpb3VzIGdlbmVyYXRpb24pXAogICAgKiBiYWxhbmNlcyBIVFRQLCBIVFRQUywgVENQLCBTU0wgdHJhZmZpY1wKICAgICogbG9hZCBiYWxhbmNpbmcgYWNyb3NzIG11bHRpcGxlIEVDMiBpbnN0YW5jZXNcCiAgICAqIE9TSSBsYXllcnMgNyBhbmQgNFwKXApBIGxvYWQgYmFsYW5jZXIgYWNjZXB0cyBpbmNvbWluZyByZXF1ZXN0cyBhbmQgcm91dGVzIHJlcXVlc3RzIHRvIGl0cyByZWdpc3RlcmVkIHRhcmdldHMgaW4gb25lIG9yIG1vcmUgQVpzLlwKQ29uZmlndXJlIHRvIGFjY2VwdCBpbmNvbWluZyB0cmFmZmljIGJ5IHNwZWNpZnlpbmcgb25lIG9yIG1vcmUgbGlzdGVuZXJzLlwKQSBsaXN0ZW5lciBpcyBhIHByb2Nlc3MgdGhhdCBjaGVja3MgZm9yIGNvbm5lY3Rpb24gcmVxdWVzdHMuXApBIGxpc3RlbmVyIGlzIGNvbmZpZ3VyZWRcCiogYSBwcm90b2NvbCBsaWtlIEhUVFAgYW5kIHBvcnQgbnVtYmVyIGxpa2UgODBcCiogYSBwcm90b2NvbCBhbmQgcG9ydCBudW1iZXIgZm9yIGNvbm5lY3Rpb25zIGZyb20gdGhlIGxvYWQgYmFsYW5jZXJzIHRvIHRoZSB0YXJnZXRzXAoqIGhlYWx0aCBjaGVja3MgdXNlZCB0byBtb25pdG9yIHJlZ2lzdGVyZWQgdGFyZ2V0cyBzbyBsb2FkIGJhbGFuY2VyIHNlbmRzIHJlcXVlc3RzIHRvIGhlYWx0aHkgaW5zdGFuY2VzXApcCldpdGggYW4gYXBwbGljYXRpb24gb3IgbmV0d29yayBsb2FkIGJhbGFuY2VyLCByZWdpc3RlciB0YXJnZXRzIGluIHRhcmdldCBncm91cHMgYW5kIHJvdXRlIHRyYWZmaWMgdG8gdGFyZ2V0IGdyb3Vwcy5cCldpdGggYSBjbGFzc2ljIGxvYWQgYmFsYW5jZXIsIHlvdSByZWdpc3RlciBpbnN0YW5jZXMgd2l0aCB0aGUgbG9hZCBiYWxhbmNlci5cClwKTG9hZCBiYWxhbmNlciBtb25pdG9yaW5nLlwKKiBBbWF6b24gQ2xvdWRXYXRjaCBtZXRyaWNzOiAgRUxCIHB1Ymxpc2hlcyBkYXRhIHRvIENsb3VkV2F0Y2ggZm9yIGxvYWQgYmFsYW5jZXJzIGFuZCB0YXJnZXRzOyBhbmQgcmV0cmlldmUgYXMgdGltZSBzZXJpZXMgZGF0YVwKICAgICogdmVyaWZ5IHRoYXQgc3lzdGVtIGlzIHBlcmZvcm1pbmcgYXMgZXhwZWN0ZWRcCiAgICAqIGNyZWF0ZSBhbmQgYWxhcm0gdG8gaW5pdGlhdGUgYW4gYWN0aW9uIGlmIGEgbWV0cmljIGdvZXMgb3V0c2lkZSBhIGFjY2VwdGFibGUgcmFuZ2VcCiogYWNjZXNzIGxvZ3M6ICBpbmZvcm1hdGlvbiBhYm91dCByZXF1ZXN0cyBtYWRlIHRvIGxvYWQgYmFsYW5jZXJcCiAgICAqIGFuYWx5emUgdHJhZmZpYyBwYXR0ZXJuc1wKICAgICogdHJvdWJsZXNob290IHByb2JsZW1zIGJldHdlZW4gbG9hZCBiYWxhbmNlciBhbmQgYmFja2VuZCBhcHBsaWNhdGlvbnNcCiogQVdTIENsb3VkVHJhaWwgbG9nczogIGluZm9ybWF0aW9uIGFib3V0IGNhbGxzIG1hZGUgdG8gbG9hZCBiYWxhbmNlciBBUEkgYW5kIHN0b3JlIGFzIGxvZyBmaWxlcyBpbiBTM1wKICAgICogY2FwdHVyZSB3aG8sIHdoYXQsIHdoZW4sIGFuZCB3aGVyZSBvZiBBUEkgaW50ZXJhY3Rpb25zIHdpdGggQVdTIHNlcnZpY2VzXAoJfQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAALNVuWm2AQAAAAAAAAAAAAA=</rtfd>
 </item>
 <item ID="1771792848" Creator="Robert Hamrick" proto="Markdown" >
 <attribute name="Created" >2026-02-22T12:40:47-07:00</attribute>
@@ -5417,7 +5417,7 @@ alarms have
 <attribute name="Created" >2026-02-22T12:40:57-07:00</attribute>
 <attribute name="DominantLanguage" >en</attribute>
 <attribute name="Height" >3</attribute>
-<attribute name="Modified" >2026-03-14T16:06:57-07:00</attribute>
+<attribute name="Modified" >2026-03-17T06:33:22-07:00</attribute>
 <attribute name="NLOrganizations" >Amazon;ELB</attribute>
 <attribute name="Name" >10.3 Amazon EC2 Auto Scaling</attribute>
 <attribute name="Sentiment" >-0.505000012</attribute>
@@ -5474,10 +5474,9 @@ One common scenario for dynamic scaling:
 * create a CloudWatch alarm based on performance data from instances or load balancers, e.g. 60% cpu utilization for 5 minutes
 * trigger an automatic scaling event to scale instances out or in
 * Auto Scaling makes a call to ELB to register instances
-* load balancer  health checks, distributes traffic
-
+* load balancer, health checks, distributes traffic
 </text>
-<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC5sCQAAKwAAAAEAAABkCQAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHg1NDBcdHgxMDgwXHR4MTYyMFx0eDIxNjBcdHgyNzAwXHR4MzI0MFx0eDM3ODBcdHg0MzIwXHNsMjg4XHNsbXVsdDFcc2I0MFxzYTQwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczMyIFxjZjIgcmVkdWNlIG9yIGluY3JlYXNlIHRoZSBjb21wdXRlIGNhcGFjaXR5IG9mIHlvdXIgYXBwbGljYXRpb25cClwKYXV0b21hdGljYWxseSBhZGQgb3IgcmVtb3ZlIEVDMiBpbnN0YW5jZXMgYWNjb3JkaW5nIHRvIGNvbmRpdGlvbnMgdGhhdCB5b3UgZGVmaW5lXApcCmZsZWV0IG1hbmFnZW1lbnQgZmVhdHVyZXNcClwKYWRkIG9yIHJlbW92ZSBpbnN0YW5jZXMgbWFudWFsbHksIG9uIGEgc2NoZWR1bGUsIGR5bmFtaWNhbGx5IGluIHJlc3BvbnNlIHRvIGNoYW5naW5nIGRlbWFuZCwgcHJlZGljdGl2ZSB3aXRoIEF1dG8gU2NhbGluZ1wKXApBbiBhdXRvc2NhbGluZyBncm91cCBpcyBhIGNvbGxlY3Rpb24gb2YgRUMyIGluc3RhbmNlcyB0aGF0IGFyZSB0cmVhdGVkIGFzIGEgbG9naWNhbCBncm91cGluZy5cCkNvbmZpZ3VyZSBudW1iZXIgb2YgaW5zdGFuY2VzIGlzIGRlc2lyZWQgY2FwYWNpdHkuXApBZGp1c3QgbnVtYmVyIG1hbnVhbGx5IG9yIHdpdGggYXV0b21hdGljIHNjYWxpbmcuXApcCiogU3BlY2lmeSB0aGUgbWluaW11bSBudW1iZXIgb2YgaW5zdGFuY2VzLlwKKiBTcGVjaWZ5IHRoZSBtYXhpbXVtIG51bWJlciBvZiBpbnN0YW5jZXMuXAoqIElmIHNwZWNpZnkgZGVzaXJlZCBjYXBhY2l0eSwgYXV0b3NjYWxpbmcgd2l0aCBhZGp1c3Qgc2l6ZSBvZiBncm91cCBzbyBpdCBoYXMgc3BlY2lmaWVkIG51bWJlci5cCiogSWYgc3BlY2lmeSBhdXRvc2NhbGluZyBwb2xpY2llcywgRUMyIGF1dG9zY2FsaW5nIGNhbiBsYXVuY2ggb3IgdGVybWluYXRlLlwKXApGb3IgZXhhbXBsZSwgY29uZmlndXJlIGF1dG9zY2FsaW5nIGdyb3VwOlwKKiBtaW5pbXVtIHNpemU6IDFcCiogbWF4aW11bSBzaXplOiA0XAoqIGRlc2lyZWQgY2FwYWNpdHk6IDJcClBvbGljaWVzIGFkanVzdCBudW1iZXIgb2YgaW5zdGFuY2VzLlwKXAoqIHNjYWxpbmcgb3V0OiAgbGF1bmNoIGluc3RhbmNlc1wKKiBzY2FsaW5nIGluOiAgdGVybWluYXRlIGluc3RhbmNlc1wKXApUbyBsYXVuY2ggaW5zdGFuY2VzLCBhdXRvIHNjYWxpbmcgZ3JvdXAgdXNlcyBhIGxhdW5jaCBjb25maWd1cmF0aW9uIChhIHRlbXBsYXRlKS5cCiogQU1JIGlkXAoqIGluc3RhbmNlIHR5cGVcCiogSUFNIHJvbGVcCiogc2VjdXJpdHkgZ3JvdXBzXAoqIEVCUyB2b2x1bWVzXApcClNwZWNpZnkgd2hlcmUgdG8gc2NhbGU6XAoqIGRlZmluZSBtaW5pbXVtLCBtYXhpbXVtLCBkZXNpcmVkIGNhcGFjaXR5XAoqIGxhdW5jaCBhdXRvIHNjYWxpbmcgZ3JvdXAgaW4gc3VibmV0IHdpdGhpbiBWUENcCiogaW50ZWdyYXRlIHdpdGggbG9hZCBiYWxhbmNpbmc6ICBhdHRhY2ggbG9hZCBiYWxhbmNlciB0byBhdXRvIHNjYWxpbmcgZ3JvdXA7IGxvYWQgYmFsYW5jZXIgYXV0b21hdGljYWxseSByZWdpc3RlcnMgaW5zdGFuY2VzIGluIGdyb3VwXApcClNwZWNpZnkgd2hlbiB0byBzY2FsZTpcCiogaGVhbHRoIGNoZWNrOiAgdGVybWluYXRlIGluc3RhbmNlIGFuZCByZXBsYWNlXAoqIG1hbnVhbCwgc2NoZWR1bGVkXAoqIGR5bmFtaWM6ICBkZWZpbmUgcGFyYW1ldGVycy5cCiAgICAqIHVzZSBDbG91ZFdhdGNoIHRvIGNoZWNrIGZvciBDUFUgdXRpbGl6YXRpb25cCiogcHJlZGljdGl2ZTogIHVzZSBBdXRvIFNjYWxpbmcgd2l0aCBBV1MgU2NhbGluZy4gIGNhcGFjaXR5IHNjYWxlcyB3aXRoIHByZWRpY3RpdmUgZGVtYW5kLiAgdXNlcyBNTCBsZWFybmluZyBtb2RlbHMuXApcCk9uZSBjb21tb24gc2NlbmFyaW8gZm9yIGR5bmFtaWMgc2NhbGluZzpcCiogY3JlYXRlIGEgQ2xvdWRXYXRjaCBhbGFybSBiYXNlZCBvbiBwZXJmb3JtYW5jZSBkYXRhIGZyb20gaW5zdGFuY2VzIG9yIGxvYWQgYmFsYW5jZXJzLCBlLmcuIDYwJSBjcHUgdXRpbGl6YXRpb24gZm9yIDUgbWludXRlc1wKKiB0cmlnZ2VyIGFuIGF1dG9tYXRpYyBzY2FsaW5nIGV2ZW50IHRvIHNjYWxlIGluc3RhbmNlcyBvdXQgb3IgaW5cCiogQXV0byBTY2FsaW5nIG1ha2VzIGEgY2FsbCB0byBFTEIgdG8gcmVnaXN0ZXIgaW5zdGFuY2VzXAoqIGxvYWQgYmFsYW5jZXIgIGhlYWx0aCBjaGVja3MsIGRpc3RyaWJ1dGVzIHRyYWZmaWNcClwKfQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAABHqtWm2AQAAAAAAAAAAAAA=</rtfd>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC5qCQAAKwAAAAEAAABiCQAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHg1NDBcdHgxMDgwXHR4MTYyMFx0eDIxNjBcdHgyNzAwXHR4MzI0MFx0eDM3ODBcdHg0MzIwXHNsMjg4XHNsbXVsdDFcc2I0MFxzYTQwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczMyIFxjZjIgcmVkdWNlIG9yIGluY3JlYXNlIHRoZSBjb21wdXRlIGNhcGFjaXR5IG9mIHlvdXIgYXBwbGljYXRpb25cClwKYXV0b21hdGljYWxseSBhZGQgb3IgcmVtb3ZlIEVDMiBpbnN0YW5jZXMgYWNjb3JkaW5nIHRvIGNvbmRpdGlvbnMgdGhhdCB5b3UgZGVmaW5lXApcCmZsZWV0IG1hbmFnZW1lbnQgZmVhdHVyZXNcClwKYWRkIG9yIHJlbW92ZSBpbnN0YW5jZXMgbWFudWFsbHksIG9uIGEgc2NoZWR1bGUsIGR5bmFtaWNhbGx5IGluIHJlc3BvbnNlIHRvIGNoYW5naW5nIGRlbWFuZCwgcHJlZGljdGl2ZSB3aXRoIEF1dG8gU2NhbGluZ1wKXApBbiBhdXRvc2NhbGluZyBncm91cCBpcyBhIGNvbGxlY3Rpb24gb2YgRUMyIGluc3RhbmNlcyB0aGF0IGFyZSB0cmVhdGVkIGFzIGEgbG9naWNhbCBncm91cGluZy5cCkNvbmZpZ3VyZSBudW1iZXIgb2YgaW5zdGFuY2VzIGlzIGRlc2lyZWQgY2FwYWNpdHkuXApBZGp1c3QgbnVtYmVyIG1hbnVhbGx5IG9yIHdpdGggYXV0b21hdGljIHNjYWxpbmcuXApcCiogU3BlY2lmeSB0aGUgbWluaW11bSBudW1iZXIgb2YgaW5zdGFuY2VzLlwKKiBTcGVjaWZ5IHRoZSBtYXhpbXVtIG51bWJlciBvZiBpbnN0YW5jZXMuXAoqIElmIHNwZWNpZnkgZGVzaXJlZCBjYXBhY2l0eSwgYXV0b3NjYWxpbmcgd2l0aCBhZGp1c3Qgc2l6ZSBvZiBncm91cCBzbyBpdCBoYXMgc3BlY2lmaWVkIG51bWJlci5cCiogSWYgc3BlY2lmeSBhdXRvc2NhbGluZyBwb2xpY2llcywgRUMyIGF1dG9zY2FsaW5nIGNhbiBsYXVuY2ggb3IgdGVybWluYXRlLlwKXApGb3IgZXhhbXBsZSwgY29uZmlndXJlIGF1dG9zY2FsaW5nIGdyb3VwOlwKKiBtaW5pbXVtIHNpemU6IDFcCiogbWF4aW11bSBzaXplOiA0XAoqIGRlc2lyZWQgY2FwYWNpdHk6IDJcClBvbGljaWVzIGFkanVzdCBudW1iZXIgb2YgaW5zdGFuY2VzLlwKXAoqIHNjYWxpbmcgb3V0OiAgbGF1bmNoIGluc3RhbmNlc1wKKiBzY2FsaW5nIGluOiAgdGVybWluYXRlIGluc3RhbmNlc1wKXApUbyBsYXVuY2ggaW5zdGFuY2VzLCBhdXRvIHNjYWxpbmcgZ3JvdXAgdXNlcyBhIGxhdW5jaCBjb25maWd1cmF0aW9uIChhIHRlbXBsYXRlKS5cCiogQU1JIGlkXAoqIGluc3RhbmNlIHR5cGVcCiogSUFNIHJvbGVcCiogc2VjdXJpdHkgZ3JvdXBzXAoqIEVCUyB2b2x1bWVzXApcClNwZWNpZnkgd2hlcmUgdG8gc2NhbGU6XAoqIGRlZmluZSBtaW5pbXVtLCBtYXhpbXVtLCBkZXNpcmVkIGNhcGFjaXR5XAoqIGxhdW5jaCBhdXRvIHNjYWxpbmcgZ3JvdXAgaW4gc3VibmV0IHdpdGhpbiBWUENcCiogaW50ZWdyYXRlIHdpdGggbG9hZCBiYWxhbmNpbmc6ICBhdHRhY2ggbG9hZCBiYWxhbmNlciB0byBhdXRvIHNjYWxpbmcgZ3JvdXA7IGxvYWQgYmFsYW5jZXIgYXV0b21hdGljYWxseSByZWdpc3RlcnMgaW5zdGFuY2VzIGluIGdyb3VwXApcClNwZWNpZnkgd2hlbiB0byBzY2FsZTpcCiogaGVhbHRoIGNoZWNrOiAgdGVybWluYXRlIGluc3RhbmNlIGFuZCByZXBsYWNlXAoqIG1hbnVhbCwgc2NoZWR1bGVkXAoqIGR5bmFtaWM6ICBkZWZpbmUgcGFyYW1ldGVycy5cCiAgICAqIHVzZSBDbG91ZFdhdGNoIHRvIGNoZWNrIGZvciBDUFUgdXRpbGl6YXRpb25cCiogcHJlZGljdGl2ZTogIHVzZSBBdXRvIFNjYWxpbmcgd2l0aCBBV1MgU2NhbGluZy4gIGNhcGFjaXR5IHNjYWxlcyB3aXRoIHByZWRpY3RpdmUgZGVtYW5kLiAgdXNlcyBNTCBsZWFybmluZyBtb2RlbHMuXApcCk9uZSBjb21tb24gc2NlbmFyaW8gZm9yIGR5bmFtaWMgc2NhbGluZzpcCiogY3JlYXRlIGEgQ2xvdWRXYXRjaCBhbGFybSBiYXNlZCBvbiBwZXJmb3JtYW5jZSBkYXRhIGZyb20gaW5zdGFuY2VzIG9yIGxvYWQgYmFsYW5jZXJzLCBlLmcuIDYwJSBjcHUgdXRpbGl6YXRpb24gZm9yIDUgbWludXRlc1wKKiB0cmlnZ2VyIGFuIGF1dG9tYXRpYyBzY2FsaW5nIGV2ZW50IHRvIHNjYWxlIGluc3RhbmNlcyBvdXQgb3IgaW5cCiogQXV0byBTY2FsaW5nIG1ha2VzIGEgY2FsbCB0byBFTEIgdG8gcmVnaXN0ZXIgaW5zdGFuY2VzXAoqIGxvYWQgYmFsYW5jZXIsIGhlYWx0aCBjaGVja3MsIGRpc3RyaWJ1dGVzIHRyYWZmaWNcCn0BAAAAIwAAAAEAAAAHAAAAVFhULnJ0ZhAAAAAiWLlptgEAAAAAAAAAAAAA</rtfd>
 </item>
 <item ID="1773529625" Creator="Robert Hamrick" proto="Markdown" >
 <attribute name="Created" >2026-03-14T16:07:04-07:00</attribute>
@@ -5887,7 +5886,7 @@ One common scenario for dynamic scaling:
 <attribute name="Created" >2026-02-07T10:26:27-07:00</attribute>
 <attribute name="IsComposite" >false</attribute>
 <attribute name="Modified" >2026-02-07T10:26:27-07:00</attribute>
-<attribute name="Name" >AWS Services</attribute>
+<attribute name="Name" >AWS Services and Tools</attribute>
 <attribute name="OnAdd" >$Prototype=&quot;AWSService&quot;;
 </attribute>
 <attribute name="ScreenHeight" >80</attribute>
@@ -5946,32 +5945,60 @@ One common scenario for dynamic scaling:
 <text >establish dedicated private connection between your network and one of the direct connect locations.  Can have better bandwidth, throughput than internet based connections.  Uses 802.1q virtual local area networks.</text>
 <rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC5EAgAAKwAAAAEAAAA8AgAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHg1NDBcdHgxMDgwXHR4MTYyMFx0eDIxNjBcdHgyNzAwXHR4MzI0MFx0eDM3ODBcdHg0MzIwXHNsMjg4XHNsbXVsdDFcc2I0MFxzYTQwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczMyIFxjZjIgZXN0YWJsaXNoIGRlZGljYXRlZCBwcml2YXRlIGNvbm5lY3Rpb24gYmV0d2VlbiB5b3VyIG5ldHdvcmsgYW5kIG9uZSBvZiB0aGUgZGlyZWN0IGNvbm5lY3QgbG9jYXRpb25zLiAgQ2FuIGhhdmUgYmV0dGVyIGJhbmR3aWR0aCwgdGhyb3VnaHB1dCB0aGFuIGludGVybmV0IGJhc2VkIGNvbm5lY3Rpb25zLiAgVXNlcyA4MDIuMXEgdmlydHVhbCBsb2NhbCBhcmVhIG5ldHdvcmtzLn0BAAAAIwAAAAEAAAAHAAAAVFhULnJ0ZhAAAADCu51ptgEAAAAAAAAAAAAA</rtfd>
 </item>
+<item ID="1773755023" Creator="Robert Hamrick" proto="AWSService" >
+<attribute name="Created" >2026-03-17T06:43:42-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-03-17T06:43:42-07:00</attribute>
+<attribute name="Name" >Batch</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >112.5</attribute>
+<attribute name="Ypos" >2.98</attribute>
+</item>
 <item ID="1770732040" Creator="Robert Hamrick" proto="AWSService" >
 <attribute name="Created" >2026-02-10T05:59:25-07:00</attribute>
-<attribute name="DominantLanguage" >fr</attribute>
+<attribute name="DominantLanguage" >en</attribute>
 <attribute name="Height" >2.48</attribute>
-<attribute name="Modified" >2026-02-16T08:15:34-07:00</attribute>
+<attribute name="Modified" >2026-03-17T07:07:43-07:00</attribute>
 <attribute name="Name" >CloudFront</attribute>
-<attribute name="Sentiments" >0</attribute>
+<attribute name="Sentiment" >-0.3333333433</attribute>
+<attribute name="Sentiments" >0;-0.6;-0.4</attribute>
 <attribute name="Width" >4</attribute>
 <attribute name="Xpos" >99</attribute>
 <attribute name="Ypos" >0</attribute>
-<text >CDN</text>
-<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC5GAQAAKwAAAAEAAAA+AQAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzYjYwXHNhNjBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMAoKXGYwXGZzMzIgXGNmMiBDRE59AQAAACMAAAABAAAABwAAAFRYVC5ydGYQAAAApkKTabYBAAAAAAAAAAAAAA==</rtfd>
+<text >CloudFront is AWS&apos;s content delivery network (CDN).
+CloudFront maintains caches at edge locations around the world.</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC63AQAAKwAAAAEAAACvAQAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzYjYwXHNhNjBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMAoKXGYwXGZzMzIgXGNmMiBDbG91ZEZyb250IGlzIEFXUydzIGNvbnRlbnQgZGVsaXZlcnkgbmV0d29yayAoQ0ROKS5cCkNsb3VkRnJvbnQgbWFpbnRhaW5zIGNhY2hlcyBhdCBlZGdlIGxvY2F0aW9ucyBhcm91bmQgdGhlIHdvcmxkLn0BAAAAIwAAAAEAAAAHAAAAVFhULnJ0ZhAAAAAvYLlptgEAAAAAAAAAAAAA</rtfd>
+</item>
+<item ID="1773754017" Creator="Robert Hamrick" proto="AWSService" >
+<attribute name="Created" >2026-03-17T06:26:56-07:00</attribute>
+<attribute name="DominantLanguage" >en</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-03-17T06:28:37-07:00</attribute>
+<attribute name="NLOrganizations" >API</attribute>
+<attribute name="Name" >CloudTrail</attribute>
+<attribute name="Sentiment" >-0.6000000015</attribute>
+<attribute name="Sentiments" >-0.2;-1</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >157.5</attribute>
+<attribute name="Ypos" >0</attribute>
+<text >AWS CloudTrail is a governance and auditing service that records user activity and API calls across AWS infrastructure.</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC6wAQAAKwAAAAEAAACoAQAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwCgpcZjBcZnMzMiBcY2YyIEFXUyBDbG91ZFRyYWlsIGlzIGEgZ292ZXJuYW5jZSBhbmQgYXVkaXRpbmcgc2VydmljZSB0aGF0IHJlY29yZHMgdXNlciBhY3Rpdml0eSBhbmQgQVBJIGNhbGxzIGFjcm9zcyBBV1MgaW5mcmFzdHJ1Y3R1cmUufQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAAAVXuWm2AQAAAAAAAAAAAAA=</rtfd>
 </item>
 <item ID="1772078174" Creator="Robert Hamrick" proto="AWSService" >
 <attribute name="Created" >2026-02-25T19:56:13-07:00</attribute>
 <attribute name="DominantLanguage" >en</attribute>
 <attribute name="Height" >2.48</attribute>
-<attribute name="Modified" >2026-03-14T14:54:07-07:00</attribute>
+<attribute name="Modified" >2026-03-17T06:31:06-07:00</attribute>
 <attribute name="Name" >CloudWatch</attribute>
-<attribute name="Sentiment" >-0.4000000134</attribute>
-<attribute name="Sentiments" >-0.6;-0.2</attribute>
+<attribute name="Sentiment" >-0.1000000052</attribute>
+<attribute name="Sentiments" >-0.6;0.2;0.6;-0.6</attribute>
 <attribute name="Width" >4</attribute>
 <attribute name="Xpos" >103.5</attribute>
 <attribute name="Ypos" >2.98</attribute>
-<text >monitoring and observability</text>
-<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC5fAQAAKwAAAAEAAABXAQAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzYjYwXHNhNjBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMAoKXGYwXGZzMzIgXGNmMiBtb25pdG9yaW5nIGFuZCBvYnNlcnZhYmlsaXR5fQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAAP/YtWm2AQAAAAAAAAAAAAA=</rtfd>
+<text >monitoring and observability:
+CloudWatch monitors resource performance and application health (CPU, memory, logs, metrics) for operational visibility
+create CloudWatch alarms</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC5tAgAAKwAAAAEAAABlAgAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzYjYwXHNhNjBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMAoKXGYwXGZzMzIgXGNmMiBtb25pdG9yaW5nIGFuZCBvYnNlcnZhYmlsaXR5OlwKQ2xvdWRXYXRjaCBtb25pdG9ycyByZXNvdXJjZSBwZXJmb3JtYW5jZSBhbmQgYXBwbGljYXRpb24gaGVhbHRoIChDUFUsIG1lbW9yeSwgbG9ncywgbWV0cmljcykgZm9yIG9wZXJhdGlvbmFsIHZpc2liaWxpdHlcClxwYXJkXHR4NTQwXHR4MTA4MFx0eDE2MjBcdHgyMTYwXHR4MjcwMFx0eDMyNDBcdHgzNzgwXHR4NDMyMFxzbDI4OFxzbG11bHQxXHNiNDBcc2E0MFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwClxjZjIgY3JlYXRlIENsb3VkV2F0Y2ggYWxhcm1zfQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAAJpXuWm2AQAAAAAAAAAAAAA=</rtfd>
 </item>
 <item ID="1770580491" Creator="Robert Hamrick" proto="AWSService" >
 <attribute name="Created" >2026-02-08T11:54:50-07:00</attribute>
@@ -5996,6 +6023,21 @@ One common scenario for dynamic scaling:
 <text >audit configuration of AWS resources</text>
 <rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC6SAQAAKwAAAAEAAACKAQAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHg1NDBcdHgxMDgwXHR4MTYyMFx0eDIxNjBcdHgyNzAwXHR4MzI0MFx0eDM3ODBcdHg0MzIwXHNsMjg4XHNsbXVsdDFcc2I0MFxzYTQwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczMyIFxjZjIgYXVkaXQgY29uZmlndXJhdGlvbiBvZiBBV1MgcmVzb3VyY2VzfQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAAHVmk2m2AQAAAAAAAAAAAAA=</rtfd>
 </item>
+<item ID="1773755456" Creator="Robert Hamrick" proto="AWSService" >
+<attribute name="Created" >2026-03-17T06:50:55-07:00</attribute>
+<attribute name="DominantLanguage" >en</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-03-17T06:51:37-07:00</attribute>
+<attribute name="NLOrganizations" >Amazon Web Services</attribute>
+<attribute name="Name" >Cost Explorer</attribute>
+<attribute name="Sentiment" >-0.7000000179</attribute>
+<attribute name="Sentiments" >-0.6;-0.8</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >162</attribute>
+<attribute name="Ypos" >0</attribute>
+<text >AWS Cost Explorer is a tool in the Amazon Web Services (AWS) console that allows users to visualize, understand, and manage AWS costs and usage over time. </text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC7UAQAAKwAAAAEAAADMAQAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwCgpcZjBcZnMzMiBcY2YyIEFXUyBDb3N0IEV4cGxvcmVyIGlzIGEgdG9vbCBpbiB0aGUgQW1hem9uIFdlYiBTZXJ2aWNlcyAoQVdTKSBjb25zb2xlIHRoYXQgYWxsb3dzIHVzZXJzIHRvIHZpc3VhbGl6ZSwgdW5kZXJzdGFuZCwgYW5kIG1hbmFnZSBBV1MgY29zdHMgYW5kIHVzYWdlIG92ZXIgdGltZS4gfQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAAGlcuWm2AQAAAAAAAAAAAAA=</rtfd>
+</item>
 <item ID="1771174025" Creator="Robert Hamrick" proto="AWSService" >
 <attribute name="Created" >2026-02-15T08:47:04-07:00</attribute>
 <attribute name="DominantLanguage" >es</attribute>
@@ -6009,6 +6051,15 @@ One common scenario for dynamic scaling:
 <attribute name="Ypos" >0</attribute>
 <text >no-SQL database</text>
 <rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC5IAQAAKwAAAAEAAABAAQAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwCgpcZjBcZnMzMiBcY2YyIG5vLVNRTCBkYXRhYmFzZX0BAAAAIwAAAAEAAAAHAAAAVFhULnJ0ZhAAAAC4ZbFptgEAAAAAAAAAAAAA</rtfd>
+</item>
+<item ID="1773756112" Creator="Robert Hamrick" proto="AWSService" >
+<attribute name="Created" >2026-03-17T07:01:51-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-03-17T07:01:51-07:00</attribute>
+<attribute name="Name" >EC2 Autoscaling</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >166.5</attribute>
+<attribute name="Ypos" >0</attribute>
 </item>
 <item ID="1772030344" Creator="Robert Hamrick" proto="AWSService" >
 <attribute name="Created" >2026-02-25T06:39:03-07:00</attribute>
@@ -6077,8 +6128,8 @@ One common scenario for dynamic scaling:
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-02-25T18:27:26-07:00</attribute>
 <attribute name="Name" >Elastic File System (EFS)</attribute>
-<attribute name="Sentiment" >-0.8000000119</attribute>
-<attribute name="Sentiments" >-0.8</attribute>
+<attribute name="Sentiment" >-0.6000000238</attribute>
+<attribute name="Sentiments" >-0.6</attribute>
 <attribute name="Width" >4</attribute>
 <attribute name="Xpos" >153</attribute>
 <attribute name="Ypos" >0</attribute>
@@ -6124,14 +6175,38 @@ One common scenario for dynamic scaling:
 <text >managed ECS cluster</text>
 <rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC5WAQAAKwAAAAEAAABOAQAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzYjYwXHNhNjBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMAoKXGYwXGZzMzIgXGNmMiBtYW5hZ2VkIEVDUyBjbHVzdGVyfQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAAPypoWm2AQAAAAAAAAAAAAA=</rtfd>
 </item>
+<item ID="1773756501" Creator="Robert Hamrick" proto="AWSService" >
+<attribute name="Created" >2026-03-17T07:08:20-07:00</attribute>
+<attribute name="DominantLanguage" >en</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-03-17T07:09:29-07:00</attribute>
+<attribute name="NLOrganizations" >Amazon</attribute>
+<attribute name="Name" >Global Accelerator</attribute>
+<attribute name="Sentiments" >0.4;-0.4</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >171</attribute>
+<attribute name="Ypos" >0</attribute>
+<text >Global Accelerator routes user traffic to the optimal regional endpoint using the AWS global edge network.  Rather than having traffic traverse the public internet the entire way, it enters the AWS network at the nearest PoP and travels over Amazon&apos;s private backbone, improving performance and consistency.
+</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC6eAgAAKwAAAAEAAACWAgAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDBcZ3JlZW4wXGJsdWUwO30Ke1wqXGV4cGFuZGVkY29sb3J0Ymw7O1xjc3B0aHJlZVxjMFxjMFxjMDtcY3NwdGhyZWVcYzBcYzBcYzA7fQpccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczMyIFxjZjIgR2xvYmFsIEFjY2VsZXJhdG9yIHJvdXRlcyB1c2VyIHRyYWZmaWMgdG8gdGhlIG9wdGltYWwgcmVnaW9uYWwgZW5kcG9pbnQgXGNmMyB1c2luZyB0aGUgQVdTIGdsb2JhbCBlZGdlIG5ldHdvcmsuXGNmMiAgIFJhdGhlciB0aGFuIGhhdmluZyB0cmFmZmljIHRyYXZlcnNlIHRoZSBwdWJsaWMgaW50ZXJuZXQgdGhlIGVudGlyZSB3YXksIGl0IGVudGVycyB0aGUgQVdTIG5ldHdvcmsgYXQgdGhlIG5lYXJlc3QgUG9QIGFuZCB0cmF2ZWxzIG92ZXIgQW1hem9uJ3MgcHJpdmF0ZSBiYWNrYm9uZSwgaW1wcm92aW5nIHBlcmZvcm1hbmNlIGFuZCBjb25zaXN0ZW5jeS5cCn0BAAAAIwAAAAEAAAAHAAAAVFhULnJ0ZhAAAACZYLlptgEAAAAAAAAAAAAA</rtfd>
+</item>
 <item ID="1770572656" Creator="Robert Hamrick" proto="AWSService" >
 <attribute name="Created" >2026-02-08T09:44:15-07:00</attribute>
+<attribute name="DominantLanguage" >en</attribute>
 <attribute name="Height" >2.48</attribute>
-<attribute name="Modified" >2026-02-08T09:44:15-07:00</attribute>
+<attribute name="Modified" >2026-03-17T07:15:10-07:00</attribute>
+<attribute name="NLOrganizations" >API;IAM</attribute>
 <attribute name="Name" >Identity and Access Management (IAM)</attribute>
+<attribute name="Sentiment" >-0.2666666706</attribute>
+<attribute name="Sentiments" >-0.8;-0.8;0.8</attribute>
 <attribute name="Width" >4</attribute>
 <attribute name="Xpos" >54</attribute>
 <attribute name="Ypos" >0</attribute>
+<text >Identity and Access Management (IAM) the authentication and authorization layer for your AWS environment.  Virtually every API call is evaluated against IAM policies to determine whether it should be permitted.
+
+Create and manage users, groups, and roles, and assign fine-grained permissions through policies that define exactly which actions are allowed or denied on which resources.
+</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC7tAgAAKwAAAAEAAADlAgAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDBcZ3JlZW4wXGJsdWUwO30Ke1wqXGV4cGFuZGVkY29sb3J0Ymw7O1xjc3B0aHJlZVxjMFxjMFxjMDtcY3NwdGhyZWVcYzBcYzBcYzA7fQpccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczMyIFxjZjIgSWRlbnRpdHkgYW5kIEFjY2VzcyBNYW5hZ2VtZW50IChJQU0pIFxjZjMgdGhlIGF1dGhlbnRpY2F0aW9uIGFuZCBhdXRob3JpemF0aW9uIGxheWVyIGZvciB5b3VyIEFXUyBlbnZpcm9ubWVudC4gIFZpcnR1YWxseSBldmVyeSBBUEkgY2FsbCBpcyBldmFsdWF0ZWQgYWdhaW5zdCBJQU0gcG9saWNpZXMgdG8gZGV0ZXJtaW5lIHdoZXRoZXIgaXQgc2hvdWxkIGJlIHBlcm1pdHRlZC5cY2YyIFwKXApDcmVhdGUgYW5kIG1hbmFnZSB1c2VycywgZ3JvdXBzLCBhbmQgcm9sZXMsIGFuZCBhc3NpZ24gZmluZS1ncmFpbmVkIHBlcm1pc3Npb25zIHRocm91Z2ggcG9saWNpZXMgdGhhdCBkZWZpbmUgZXhhY3RseSB3aGljaCBhY3Rpb25zIGFyZSBhbGxvd2VkIG9yIGRlbmllZCBvbiB3aGljaCByZXNvdXJjZXMuXAp9AQAAACMAAAABAAAABwAAAFRYVC5ydGYQAAAA7mG5abYBAAAAAAAAAAAAAA==</rtfd>
 </item>
 <item ID="1770580327" Creator="Robert Hamrick" proto="AWSService" >
 <attribute name="Created" >2026-02-08T11:52:06-07:00</attribute>
@@ -6200,16 +6275,17 @@ Amazon Lightsail offers easy-to-use virtual private server (VPS) instances, cont
 <attribute name="Created" >2026-02-10T05:59:14-07:00</attribute>
 <attribute name="DominantLanguage" >en</attribute>
 <attribute name="Height" >2.48</attribute>
-<attribute name="Modified" >2026-02-16T07:51:11-07:00</attribute>
-<attribute name="NLOrganizations" >DNS</attribute>
+<attribute name="Modified" >2026-03-17T07:11:17-07:00</attribute>
+<attribute name="NLOrganizations" >AWS&apos;s DNS</attribute>
 <attribute name="Name" >Route 53</attribute>
-<attribute name="Sentiment" >-0.400000006</attribute>
-<attribute name="Sentiments" >-0.4;-0.4</attribute>
+<attribute name="Sentiment" >-0.6000000139</attribute>
+<attribute name="Sentiments" >-0.4;-0.8;-0.6</attribute>
 <attribute name="Width" >4</attribute>
 <attribute name="Xpos" >94.5</attribute>
 <attribute name="Ypos" >0</attribute>
-<text >DNS, routing</text>
-<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC5PAQAAKwAAAAEAAABHAQAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzYjYwXHNhNjBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMAoKXGYwXGZzMzIgXGNmMiBETlMsIHJvdXRpbmd9AQAAACMAAAABAAAABwAAAFRYVC5ydGYQAAAA7zyTabYBAAAAAAAAAAAAAA==</rtfd>
+<text >Route 53 is AWS&apos;s DNS service.
+It answers DNS queries from the edge location (PoP) closest to the user.</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC6rAQAAKwAAAAEAAACjAQAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzYjYwXHNhNjBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMAoKXGYwXGZzMzIgXGNmMiBSb3V0ZSA1MyBpcyBBV1MncyBETlMgc2VydmljZS5cCkl0IGFuc3dlcnMgRE5TIHF1ZXJpZXMgZnJvbSB0aGUgZWRnZSBsb2NhdGlvbiAoUG9QKSBjbG9zZXN0IHRvIHRoZSB1c2VyLn0BAAAAIwAAAAEAAAAHAAAAVFhULnJ0ZhAAAAAFYblptgEAAAAAAAAAAAAA</rtfd>
 </item>
 <item ID="1770580655" Creator="Robert Hamrick" proto="AWSService" >
 <attribute name="Created" >2026-02-08T11:57:34-07:00</attribute>
@@ -6276,10 +6352,10 @@ Amazon Lightsail offers easy-to-use virtual private server (VPS) instances, cont
 <attribute name="Created" >2026-02-15T08:11:54-07:00</attribute>
 <attribute name="DominantLanguage" >en</attribute>
 <attribute name="IsComposite" >false</attribute>
-<attribute name="Modified" >2026-02-25T06:34:15-07:00</attribute>
+<attribute name="Modified" >2026-03-17T06:53:59-07:00</attribute>
 <attribute name="Name" >AWS Locus, scope</attribute>
-<attribute name="Sentiment" >-0.2500000075</attribute>
-<attribute name="Sentiments" >0;-0.2;-0.4;-0.6;0;-0.4;0.2;-0.6</attribute>
+<attribute name="Sentiment" >-0.3111111191</attribute>
+<attribute name="Sentiments" >0;-0.2;-0.4;-0.6;0;-0.4;0.2;-0.8;-0.6</attribute>
 <attribute name="Xpos" >45</attribute>
 <attribute name="Ypos" >0</attribute>
 <text >Does each service have a “locus”?
@@ -6288,8 +6364,10 @@ organization
 region
 availability zone
 datacenter
-global (none)?</text>
-<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC64AQAAKwAAAAEAAACwAQAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzYjYwXHNhNjBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMAoKXGYwXGZzMzIgXGNmMiBEb2VzIGVhY2ggc2VydmljZSBoYXZlIGEgXCc5M2xvY3VzXCc5ND9cCmFjY291bnRcCm9yZ2FuaXphdGlvblwKcmVnaW9uXAphdmFpbGFiaWxpdHkgem9uZVwKZGF0YWNlbnRlclwKZ2xvYmFsIChub25lKT99AQAAACMAAAABAAAABwAAAFRYVC5ydGYQAAAAZwifabYBAAAAAAAAAAAAAA==</rtfd>
+global (none)?
+
+points of presence (cdn)</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC7UAQAAKwAAAAEAAADMAQAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzYjYwXHNhNjBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMAoKXGYwXGZzMzIgXGNmMiBEb2VzIGVhY2ggc2VydmljZSBoYXZlIGEgXCc5M2xvY3VzXCc5ND9cCmFjY291bnRcCm9yZ2FuaXphdGlvblwKcmVnaW9uXAphdmFpbGFiaWxpdHkgem9uZVwKZGF0YWNlbnRlclwKZ2xvYmFsIChub25lKT9cClwKcG9pbnRzIG9mIHByZXNlbmNlIChjZG4pfQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAAPdcuWm2AQAAAAAAAAAAAAA=</rtfd>
 </item>
 <item ID="1771172216" Creator="Robert Hamrick" >
 <attribute name="Associates" ></attribute>
@@ -6305,6 +6383,50 @@ global (none)?</text>
 <attribute name="Name" >Elastic network interface</attribute>
 <attribute name="Xpos" >54</attribute>
 <attribute name="Ypos" >0</attribute>
+</item>
+<item ID="1773755528" Creator="Robert Hamrick" >
+<attribute name="Created" >2026-03-17T06:52:07-07:00</attribute>
+<attribute name="DominantLanguage" >en</attribute>
+<attribute name="Modified" >2026-03-17T06:58:40-07:00</attribute>
+<attribute name="Name" >Region</attribute>
+<attribute name="Sentiment" >-0.2500000075</attribute>
+<attribute name="Sentiments" >0;-0.8;0.4;-0.6</attribute>
+<attribute name="Xpos" >58.5</attribute>
+<attribute name="Ypos" >0</attribute>
+<text >An AWS region is a separate, isolated geographic location designed to be completely independent from other regions, which provides fault tolerance and stability.
+There is also the &quot;gov cloud&quot; region, which isn&apos;t geographically defined but is isolated for sensitive data.
+A region includes one or more Availability Zones.
+</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC7WAgAAKwAAAAEAAADOAgAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzYjYwXHNhNjBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMAoKXGYwXGZzMzIgXGNmMiBBbiBBV1MgcmVnaW9uIGlzIGEgc2VwYXJhdGUsIGlzb2xhdGVkIGdlb2dyYXBoaWMgbG9jYXRpb24gZGVzaWduZWQgdG8gYmUgY29tcGxldGVseSBpbmRlcGVuZGVudCBmcm9tIG90aGVyIHJlZ2lvbnMsIHdoaWNoIHByb3ZpZGVzIGZhdWx0IHRvbGVyYW5jZSBhbmQgc3RhYmlsaXR5LlwKVGhlcmUgaXMgYWxzbyB0aGUgImdvdiBjbG91ZCIgcmVnaW9uLCB3aGljaCBpc24ndCBnZW9ncmFwaGljYWxseSBkZWZpbmVkIGJ1dCBpcyBpc29sYXRlZCBmb3Igc2Vuc2l0aXZlIGRhdGEuXApccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNiNjBcc2E2MFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwClxjZjIgQSByZWdpb24gaW5jbHVkZXMgb25lIG9yIG1vcmUgQXZhaWxhYmlsaXR5IFpvbmVzLlwKfQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAABBeuWm2AQAAAAAAAAAAAAA=</rtfd>
+</item>
+<item ID="1773755532" Creator="Robert Hamrick" >
+<attribute name="Created" >2026-03-17T06:52:11-07:00</attribute>
+<attribute name="DominantLanguage" >en</attribute>
+<attribute name="Modified" >2026-03-17T06:57:22-07:00</attribute>
+<attribute name="Name" >Availability Zone (AZ)</attribute>
+<attribute name="Sentiment" >-0.6000000089</attribute>
+<attribute name="Sentiments" >-0.4;-0.8</attribute>
+<attribute name="Xpos" >63</attribute>
+<attribute name="Ypos" >0</attribute>
+<text >Each region consists of multiple Availability Zones (AZs), which are one or more discrete data centers within that region, each with redundant power, networking, and connectivity.</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC7sAQAAKwAAAAEAAADkAQAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwCgpcZjBcZnMzMiBcY2YyIEVhY2ggcmVnaW9uIGNvbnNpc3RzIG9mIG11bHRpcGxlIEF2YWlsYWJpbGl0eSBab25lcyAoQVpzKSwgd2hpY2ggYXJlIG9uZSBvciBtb3JlIGRpc2NyZXRlIGRhdGEgY2VudGVycyB3aXRoaW4gdGhhdCByZWdpb24sIGVhY2ggd2l0aCByZWR1bmRhbnQgcG93ZXIsIG5ldHdvcmtpbmcsIGFuZCBjb25uZWN0aXZpdHkufQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAAMJduWm2AQAAAAAAAAAAAAA=</rtfd>
+</item>
+<item ID="1773756238" Creator="Robert Hamrick" >
+<attribute name="Created" >2026-03-17T07:03:57-07:00</attribute>
+<attribute name="DominantLanguage" >en</attribute>
+<attribute name="Modified" >2026-03-17T07:10:10-07:00</attribute>
+<attribute name="Name" >Points of Presence (PoPs)</attribute>
+<attribute name="Sentiment" >-0.2800000042</attribute>
+<attribute name="Sentiments" >-0.2;-0.6;-1;0;0.4</attribute>
+<attribute name="Xpos" >67.5</attribute>
+<attribute name="Ypos" >0</attribute>
+<text >AWS edge locations that sit outside of the region and Availability Zone infrastructure.
+Their primary purpose is to bring content and services closer to end users to reduce latency.
+
+They&apos;re most relevant to CloudFront, Global Accelerator, and Route 53.
+
+Regions and AZs are where you run your compute, store your data, and deploy your applications, while PoPs are about delivering content and optimizing network paths to get things to your users faster. They&apos;re part of the &quot;last mile&quot; optimization strategy rather than core infrastructure hosting.</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC5jAwAAKwAAAAEAAABbAwAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODIyClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlclF1YXR0cm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7fQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO30KXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwCgpcZjBcZnMzMiBcY2YyIEFXUyBlZGdlIGxvY2F0aW9ucyB0aGF0IHNpdCBvdXRzaWRlIG9mIHRoZSByZWdpb24gYW5kIEF2YWlsYWJpbGl0eSBab25lIGluZnJhc3RydWN0dXJlLlwKVGhlaXIgcHJpbWFyeSBwdXJwb3NlIGlzIHRvIGJyaW5nIGNvbnRlbnQgYW5kIHNlcnZpY2VzIGNsb3NlciB0byBlbmQgdXNlcnMgdG8gcmVkdWNlIGxhdGVuY3kuXApcClRoZXkncmUgbW9zdCByZWxldmFudCB0byBDbG91ZEZyb250LCBHbG9iYWwgQWNjZWxlcmF0b3IsIGFuZCBSb3V0ZSA1My5cClwKUmVnaW9ucyBhbmQgQVpzIGFyZSB3aGVyZSB5b3UgcnVuIHlvdXIgY29tcHV0ZSwgc3RvcmUgeW91ciBkYXRhLCBhbmQgZGVwbG95IHlvdXIgYXBwbGljYXRpb25zLCB3aGlsZSBQb1BzIGFyZSBhYm91dCBkZWxpdmVyaW5nIGNvbnRlbnQgYW5kIG9wdGltaXppbmcgbmV0d29yayBwYXRocyB0byBnZXQgdGhpbmdzIHRvIHlvdXIgdXNlcnMgZmFzdGVyLiBUaGV5J3JlIHBhcnQgb2YgdGhlICJsYXN0IG1pbGUiIG9wdGltaXphdGlvbiBzdHJhdGVneSByYXRoZXIgdGhhbiBjb3JlIGluZnJhc3RydWN0dXJlIGhvc3RpbmcufQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAAMJguWm2AQAAAAAAAAAAAAA=</rtfd>
 </item>
 </item>
 <item ID="1770573719" Creator="Robert Hamrick" >
@@ -7656,32 +7778,31 @@ Visualizations from plotly, mermaid, chart.js and other sources have worked well
 <link name="prototype" sourceid="1770240595" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770240594" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770261594" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770262015" destcreator="Robert Hamrick" color="normal"  />
-<link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770260221" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770266246" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770260221" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770262861" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770266979" destcreator="Robert Hamrick" color="normal"  />
-<link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770262480" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770262872" destcreator="Robert Hamrick" color="normal"  />
-<link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770262844" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770262480" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770266418" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770262844" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770266612" destcreator="Robert Hamrick" color="normal"  />
-<link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770262264" destcreator="Robert Hamrick" color="normal"  />
-<link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770267395" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770266633" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770350474" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770352077" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770262264" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240176" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770265751" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770353373" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770391150" destcreator="Robert Hamrick" color="normal"  />
-<link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770349864" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240595" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770478250" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240595" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770478251" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770349864" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240595" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770478280" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770478839" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770478455" destcreator="Robert Hamrick" color="normal"  />
-<link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770391284" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770478839" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770261386" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770478839" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770240306" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770478839" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770349850" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770391284" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770572687" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770488794" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770572687" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770572656" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770352766" destcreator="Robert Hamrick" color="normal"  />
@@ -7689,9 +7810,9 @@ Visualizations from plotly, mermaid, chart.js and other sources have worked well
 <link name="prototype" sourceid="1770240176" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770572905" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770478839" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770572508" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770572954" destcreator="Robert Hamrick" color="normal"  />
-<link name="prototype" sourceid="1770240193" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770576222" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770573962" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770577459" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1770240193" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770576222" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770572687" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770579495" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770572687" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770580327" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770572687" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770580491" destcreator="Robert Hamrick" color="normal"  />
@@ -7705,12 +7826,12 @@ Visualizations from plotly, mermaid, chart.js and other sources have worked well
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770479076" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770572687" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770583359" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770580768" destcreator="Robert Hamrick" color="normal"  />
-<link name="prototype" sourceid="1770572687" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770732039" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770572687" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770732040" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770478839" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770597468" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770597486" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770732702" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770734622" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1770572687" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770732039" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770734637" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770734644" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1770734652" destcreator="Robert Hamrick" color="normal"  />
@@ -7721,12 +7842,12 @@ Visualizations from plotly, mermaid, chart.js and other sources have worked well
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1771270515" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1771271287" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1771271564" destcreator="Robert Hamrick" color="normal"  />
-<link name="*untitled" sourceid="1771275295" sourcecreator="Robert Hamrick" sstart="0" slen="50" style="0" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="0" destcreator="" color="normal" URL="https://933242006134.signin.aws.amazon.com/console" destDoc="" sourceDoc="C52D021E-4986-475F-B329-811E8AF165EB"  />
+<link name="*untitled" sourceid="1771275295" sourcecreator="Robert Hamrick" sstart="0" slen="50" style="0" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1774014495" destcreator="rph" color="normal" URL="https://933242006134.signin.aws.amazon.com/console"  />
 <link name="prototype" sourceid="1770478839" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1771792387" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770478839" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1771792426" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1770478839" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1771792451" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770478839" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1771792430" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770478839" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1771792442" destcreator="Robert Hamrick" color="normal"  />
-<link name="prototype" sourceid="1770478839" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1771792451" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1771792491" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1771792504" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1771792524" destcreator="Robert Hamrick" color="normal"  />
@@ -7736,11 +7857,11 @@ Visualizations from plotly, mermaid, chart.js and other sources have worked well
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1771792567" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1771792594" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1771792648" destcreator="Robert Hamrick" color="normal"  />
-<link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1771792666" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1771792675" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1771792666" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1771792684" destcreator="Robert Hamrick" color="normal"  />
-<link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1771792703" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1771792716" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1771792703" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1771792728" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1771792744" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1771792769" destcreator="Robert Hamrick" color="normal"  />
@@ -7752,19 +7873,19 @@ Visualizations from plotly, mermaid, chart.js and other sources have worked well
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1771792818" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1771792825" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1771792841" destcreator="Robert Hamrick" color="normal"  />
-<link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1771792848" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1771792858" destcreator="Robert Hamrick" color="normal"  />
-<link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1771795177" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1771798526" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1771798704" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1771799278" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1771801170" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1771801338" destcreator="Robert Hamrick" color="normal"  />
-<link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1771942943" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1771795177" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1771942949" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770572687" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1771944672" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770572687" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1772030344" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770572687" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1772030357" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1771792848" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1771942943" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770572687" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1772030441" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770572687" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1772030465" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770572687" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1772030497" destcreator="Robert Hamrick" color="normal"  />
@@ -7791,16 +7912,16 @@ Visualizations from plotly, mermaid, chart.js and other sources have worked well
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1772239945" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770572687" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1772465771" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770572687" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1772598653" destcreator="Robert Hamrick" color="normal"  />
-<link name="*untitled" sourceid="1771792666" sourcecreator="Robert Hamrick" sstart="1040" slen="47" style="0" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="0" destcreator="" color="normal" URL="https://s3.ap-northeast-1.amazonaws/bucket-name" destDoc="" sourceDoc="C52D021E-4986-475F-B329-811E8AF165EB"  />
-<link name="*untitled" sourceid="1771792666" sourcecreator="Robert Hamrick" sstart="1126" slen="51" style="0" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="0" destcreator="" color="normal" URL="https://bucket-name.s3-ap-northeast-1.amazonaws.com" destDoc="" sourceDoc="C52D021E-4986-475F-B329-811E8AF165EB"  />
+<link name="*untitled" sourceid="1771792666" sourcecreator="Robert Hamrick" sstart="1040" slen="47" style="0" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1774014495" destcreator="rph" color="normal" URL="https://s3.ap-northeast-1.amazonaws/bucket-name"  />
+<link name="*untitled" sourceid="1771792666" sourcecreator="Robert Hamrick" sstart="1126" slen="51" style="0" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1774014495" destcreator="rph" color="normal" URL="https://bucket-name.s3-ap-northeast-1.amazonaws.com"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1772895562" destcreator="Robert Hamrick" color="normal"  />
-<link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1772895841" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1772895873" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1772895841" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1772895945" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1772895956" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1772895981" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1772896004" destcreator="Robert Hamrick" color="normal"  />
-<link name="*untitled" sourceid="1771792648" sourcecreator="Robert Hamrick" sstart="754" slen="26" style="0" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="0" destcreator="" color="normal" URL="https://aws.amazon.com/ebs/" destDoc="" sourceDoc="C52D021E-4986-475F-B329-811E8AF165EB"  />
+<link name="*untitled" sourceid="1771792648" sourcecreator="Robert Hamrick" sstart="754" slen="26" style="0" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1774014495" destcreator="rph" color="normal" URL="https://aws.amazon.com/ebs/"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1773000154" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770572687" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1773233565" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770572687" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1773233601" destcreator="Robert Hamrick" color="normal"  />
@@ -7816,6 +7937,11 @@ Visualizations from plotly, mermaid, chart.js and other sources have worked well
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1773529677" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1773529684" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1770240442" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1773529692" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1770572687" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1773754017" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1770572687" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1773755023" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1770572687" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1773755456" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1770572687" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1773756112" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1770572687" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1773756501" destcreator="Robert Hamrick" color="normal"  />
 </links>
 <macros >
 </macros>
@@ -7898,9 +8024,10 @@ Visualizations from plotly, mermaid, chart.js and other sources have worked well
 <WarnEditingDefault > 1</WarnEditingDefault>
 <WarnDuplicateName > 1</WarnDuplicateName>
 <RunScriptsAutomatically > 1</RunScriptsAutomatically>
-<Version > version 11.5.2</Version>
+<Version > version 11.6.0</Version>
 <PreferencePane > 0</PreferencePane>
 <LastBadgeFamily > 1</LastBadgeFamily>
+<SearchMode > 1</SearchMode>
 <TipWindowX > 300</TipWindowX>
 <TipWindowY > 50</TipWindowY>
 <RegUserName > Robert Hamrick</RegUserName>
@@ -7936,8 +8063,8 @@ Visualizations from plotly, mermaid, chart.js and other sources have worked well
 <FindWindowY > 100</FindWindowY>
 <RenameWindowX > -1</RenameWindowX>
 <RenameWindowY > -1</RenameWindowY>
-<InspectorX > 144</InspectorX>
-<InspectorY > 254</InspectorY>
+<InspectorX > 0</InspectorX>
+<InspectorY > 0</InspectorY>
 <EnterKeyAction > 0</EnterKeyAction>
 <UpdateViewShown > </UpdateViewShown>
 <TimelineScale > 1000</TimelineScale>
@@ -7984,26 +8111,26 @@ Visualizations from plotly, mermaid, chart.js and other sources have worked well
 <LastNewsItem > 1152 and Displayed Attributes.html</LastNewsItem>
 </preferences>
 <windows >
-<window bounds="Rect[ 0 0 1512 915]" ruler="0" toolbar="0" >
+<window bounds="Rect[ 0 0 1512 944]" ruler="0" toolbar="0" >
 <tabs >
-<tab selected="0" name="" subtitle="" viewType="0" usingRoadmap="0" hideBreadcrumbs="0" hideLinkWidgets="0" linkStubs="1" animateLinks="1" scale="32" ID="1770731932" scrollX="377" scrollY="428.5" mapscrollX="291.5" mapscrollY="406" selection="" expanded="" textTab="0" splitRatio="0.5" xattribute="Name" xattribute2="Height" xdisplayattribute="DisplayName" xbarattribute="OutlineOrder" xcontainer="" xquery="" xqueryLabel="" xbins="5" xunlimited="0" xbins2="5" xunlimited2="0" xheatmap="0" xReportStyle="0" spacing="0.35" aspect="2" hyperbolicScale="1" path="" focus="1770652809" crosslinks="1" spread="0.5" treepaths="" crosslinkpaths="" hasBorder="0" isVertical="0" isCentered="1" lineType="0" itemWidth="220" xspace="10" yspace="10" showColumns="0" usingCheckboxes="0" columnString="" oldColumnString="" treemapExpression="" treemapColorExpression="" treemapBorderColorExpression="$Color" treemapColorStart="#fffef9100" treemapColorEnd="#ccd5bf100" treemapDepth="0" attribute="" container="" bins="10" sortAttribute="" sortDirections="0" summaryAttribute="" summaryMethod="" query="" queryLabel="" action="" actionLabel="" fontSize="16" showFilter="0" filterString="" filterName="" tableParent="1770652809" tableFontSize="12" force="" gaudiSize="0" gaudiFontSize="16" roundness="10" grout="10" cameraPosition="5 2.5 -5" cameraDirection="0 0 0" focalLength="0"  />
-<tab selected="1" name="" subtitle="" viewType="1" usingRoadmap="0" hideBreadcrumbs="0" hideLinkWidgets="0" linkStubs="1" animateLinks="1" scale="32" ID="1770731932" scrollX="280.5" scrollY="1026.91" mapscrollX="240.75" mapscrollY="391.503" selection="1773529653 " expanded="1770240195 1770262821 1770262861 1770262872 1770478455 1771270205 1771798526 1772155739 1772231922 1771792566 1771792426 1772895562 1771792430 1773234491 1771792451 1770488788 1771172216 1770573719 1770240175 1770240593 1770478250 " textTab="0" splitRatio="0.627646" xattribute="Name" xattribute2="Height" xdisplayattribute="DisplayName" xbarattribute="OutlineOrder" xcontainer="" xquery="" xqueryLabel="" xbins="5" xunlimited="0" xbins2="5" xunlimited2="0" xheatmap="0" xReportStyle="0" spacing="0.35" aspect="2" hyperbolicScale="1" path="" focus="1770652809" crosslinks="1" spread="0.5" treepaths="" crosslinkpaths="" hasBorder="0" isVertical="0" isCentered="1" lineType="0" itemWidth="220" xspace="10" yspace="10" showColumns="0" usingCheckboxes="0" columnString="" oldColumnString="" treemapExpression="" treemapColorExpression="" treemapBorderColorExpression="$Color" treemapColorStart="#fffef9100" treemapColorEnd="#ccd5bf100" treemapDepth="0" attribute="" container="" bins="10" sortAttribute="" sortDirections="0" summaryAttribute="" summaryMethod="" query="" queryLabel="" action="" actionLabel="" fontSize="16" showFilter="0" filterString="" filterName="" tableParent="1770652809" tableFontSize="12" force="" gaudiSize="0" gaudiFontSize="16" roundness="10" grout="10" cameraPosition="5 2.5 -5" cameraDirection="0 0 0" focalLength="0"  />
+<tab selected="0" name="" subtitle="" viewType="0" usingRoadmap="0" hideBreadcrumbs="0" hideLinkWidgets="0" linkStubs="1" animateLinks="1" scale="32" ID="1774014495" scrollX="377" scrollY="428.5" mapscrollX="377" mapscrollY="428.5" selection="" expanded="" textTab="0" splitRatio="0.5" xattribute="Name" xattribute2="Height" xdisplayattribute="DisplayName" xbarattribute="OutlineOrder" xcontainer="" xquery="" xqueryLabel="" xbins="5" xunlimited="0" xbins2="5" xunlimited2="0" xheatmap="0" xReportStyle="0" spacing="0.35" aspect="2" hyperbolicScale="1" path="" focus="1774014466" crosslinks="1" spread="0.5" treepaths="" crosslinkpaths="" hasBorder="0" isVertical="0" isCentered="1" lineType="0" itemWidth="220" xspace="10" yspace="10" showColumns="0" usingCheckboxes="0" columnString="" oldColumnString="" treemapExpression="" treemapColorExpression="" treemapBorderColorExpression="$Color" treemapColorStart="#fffef9100" treemapColorEnd="#ccd5bf100" treemapDepth="0" attribute="" container="" bins="10" sortAttribute="" sortDirections="0" summaryAttribute="" summaryMethod="" query="" queryLabel="" action="" actionLabel="" fontSize="16" showFilter="0" filterString="" filterName="" tableParent="1774014466" tableFontSize="12" force="" gaudiSize="0" gaudiFontSize="16" roundness="10" grout="10" cameraPosition="5 2.5 -5" cameraDirection="0 0 0" focalLength="0"  />
+<tab selected="1" name="" subtitle="" viewType="1" usingRoadmap="0" hideBreadcrumbs="0" hideLinkWidgets="0" linkStubs="1" animateLinks="1" scale="32" ID="1774014495" scrollX="273" scrollY="1262.31" mapscrollX="280.5" mapscrollY="217.102" selection="1771792524 " expanded="1770240195 1770478455 1770572508 1771270205 1770597468 1771798526 1771942943 1771792387 1772155739 1772231922 1771792566 1771792426 1772895562 1773234491 1771792451 1773529625 1770488788 1771172216 1770573719 1770240175 1770240593 1770478250 " textTab="0" splitRatio="0.627646" xattribute="Name" xattribute2="Height" xdisplayattribute="DisplayName" xbarattribute="OutlineOrder" xcontainer="" xquery="" xqueryLabel="" xbins="5" xunlimited="0" xbins2="5" xunlimited2="0" xheatmap="0" xReportStyle="0" spacing="0.35" aspect="2" hyperbolicScale="1" path="" focus="1774014466" crosslinks="1" spread="0.5" treepaths="" crosslinkpaths="" hasBorder="0" isVertical="0" isCentered="1" lineType="0" itemWidth="220" xspace="10" yspace="10" showColumns="0" usingCheckboxes="0" columnString="" oldColumnString="" treemapExpression="" treemapColorExpression="" treemapBorderColorExpression="$Color" treemapColorStart="#fffef9100" treemapColorEnd="#ccd5bf100" treemapDepth="0" attribute="" container="" bins="10" sortAttribute="" sortDirections="0" summaryAttribute="" summaryMethod="" query="" queryLabel="" action="" actionLabel="" fontSize="16" showFilter="0" filterString="" filterName="" tableParent="1774014466" tableFontSize="12" force="" gaudiSize="0" gaudiFontSize="16" roundness="10" grout="10" cameraPosition="5 2.5 -5" cameraDirection="0 0 0" focalLength="0"  />
 </tabs>
 </window>
 </windows>
 <utilityWindows >
 </utilityWindows>
 <searches >
-<search>route</search>
-<search>sqs</search>
-<search>streams</search>
-<search>pending</search>
-<search>compute optimized</search>
+<search>spot instance</search>
+<search>cloud adoption framework</search>
+<search>peering</search>
 <search>direct connect</search>
-<search>load balancing</search>
-<search>elb</search>
-<search>security group</search>
-<search>lambda</search>
+<search>cloudtrail</search>
+<search>cloud trail</search>
+<search>storage gateway</search>
+<search>dedicated host</search>
+<search>dedicated</search>
+<search>snowball</search>
 </searches>
 <filters >
 </filters>

@@ -10,8 +10,8 @@ Notes and course materials from Spring semester 2026.
 
 ## Repository layout
 
-* [Syllabus](./comsc_175_5630_sp26.pdf)
+* [Syllabus](./comsc_175_5630_sp26.pdf) [pdf]
 * [Class notes](./COMSC-175.tbx) [Tinderbox file]
-* Diagrams from labs
+* Supporting materials
     * [lab 5](./lab5)
     * [lab 6](./lab6)
